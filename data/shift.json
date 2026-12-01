@@ -1,7 +1,7 @@
 {
- "tanggal": "2026-11-30",
+ "tanggal": "2026-12-01",
  "jam": "15:00 WIB",
- "status": "sebagian",
+ "status": "selesai",
  "model": "gemini-3.6-flash",
  "agents": {
   "gendol": {
@@ -12,22 +12,22 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "The 60-Second Microdrama: The Whispering Lighthouse",
-      "sudut": "Horor atmosferik format mikro (microdrama) sudut pandang pertama (POV) dengan narasi bahasa Inggris, audio binaural yang mencekam, serta visual sinematik mercusuar tua tanpa menampilkan wajah.",
-      "kenapa_nonton": "Memanfaatkan tren microdrama dan populernya konten horor di YouTube Shorts yang memberikan sensasi merinding instan bagi penonton global.",
+      "judul_kerja": "The Midnight Radio: Episode 1 - The Unfinished Frequency",
+      "sudut": "Serial micro-horror 9:16 berformat found-footage suara radio vintage dengan visual ruangan gelap atmosferik dan narasi bahasa Inggris tanpa wajah.",
+      "kenapa_nonton": "Mengadaptasi tren 'Microdramas' di YouTube menjadi format cerita horor berseri yang memicu rasa penasaran penonton global.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "Creepy History: The Vanishing of Roanoke Colony",
-      "sudut": "Kisah sejarah singkat misterius hilangnya Koloni Roanoke, dipadu audio ambience hujan malam hari dan visual peta tua serta rekaman arsip tanpa host di kamera.",
-      "kenapa_nonton": "Menggabungkan misteri sejarah populer luar negeri dengan elemen ambience yang menenangkan sekaligus mengerikan, cocok untuk retensi penonton internasional.",
+      "judul_kerja": "The Dancing Plague of 1518: When Mass Hysteria Took Over",
+      "sudut": "Kisah sejarah singkat nan misterius tentang fenomena perilaku massal masa lalu, dibawakan dengan narasi bahasa Inggris yang mencekam dan visual gambar arsip klasik.",
+      "kenapa_nonton": "Menghubungkan topik fenomena budaya massal ('Is Monoculture Back?') dengan fakta sejarah aneh yang memikat audiens internasional.",
+      "sumber": "berita"
+     },
+     {
+      "judul_kerja": "3 AM Rain at the Abandoned Gothic Monastery",
+      "sudut": "Konten audio-visual ambience 9:16 yang menggabungkan visual estetika gothic mencekam, suara hujan imersif, serta bisikan narasi horor halus (ASMR horror).",
+      "kenapa_nonton": "Menyasar ceruk penonton luar negeri yang menyukai konten relaksasi berunsur horor atmosferik tanpa perlu kehadiran figur manusia di kamera.",
       "sumber": "lab"
-     },
-     {
-      "judul_kerja": "Sound of the Abyss: The 1997 'Bloop' Mystery",
-      "sudut": "Penceritaan fenomena sejarah rekaman suara misterius di laut dalam dengan efek suara ambience kedalaman samudra dan narasi bahasa Inggris yang berfokus pada ketegangan atmosferik.",
-      "kenapa_nonton": "Tren konten horor dan audio misteri di YouTube Shorts memiliki daya tarik tinggi untuk audiens luar negeri yang menyukai misteri sains/sejarah.",
-      "sumber": "berita"
      }
     ]
    }
@@ -37,45 +37,40 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "They told me the lighthouse was abandoned... so who's breathing behind me?",
+    "hook": "If you hear static at 3:33 AM, do NOT tune in.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "They told me the lighthouse was abandoned... so who's breathing behind me?",
-      "teks_layar": "[Atas: 'by Agung' - Small Fade In] ABANDONED LIGHTHOUSE [Glitch & Chromatic Aberration Effect]"
+      "narasi": "If you hear static at 3:33 AM, do NOT tune in.",
+      "teks_layar": "[Top Overlay: by Agung - Fade In]\n[Glitch Effect] 3:33 AM - DO NOT TUNE IN"
      },
      {
-      "detik": "3-8",
-      "narasi": "I was hired to fix the lantern room on North Cliff. Just endless storm waves below.",
-      "teks_layar": "[Atas: 'by Agung'] MIDNIGHT SHIFT [Typewriter Effect with Fog Glow]"
+      "detik": "3-9",
+      "narasi": "Last night, a forgotten radio frequency broadcasted a message... using my exact voice.",
+      "teks_layar": "[Top Overlay: by Agung]\n[Typewriter Effect] FREQUENCY 104.9 MHz"
      },
      {
-      "detik": "8-15",
-      "narasi": "At 3 AM, the fog thickened. Then the old iron stairs started creaking... from the bottom up.",
-      "teks_layar": "[Atas: 'by Agung'] CREAKING STAIRS... [Text Shake & Red Glow Effect]"
+      "detik": "9-17",
+      "narasi": "It wasn't a recording. It was describing what I was doing in my dark room... step by step.",
+      "teks_layar": "[Top Overlay: by Agung]\n[Slide In Animation] 'He is sitting alone...'"
      },
      {
-      "detik": "15-22",
-      "narasi": "Step... step... A heavy, wet sound pulling itself up right behind my back.",
-      "teks_layar": "[Atas: 'by Agung'] IT IS CLIMBING UP [Slow Zoom & Blur Reveal Effect]"
+      "detik": "17-25",
+      "narasi": "Then the voice stopped, whispered tomorrow's date, and started a silent countdown.",
+      "teks_layar": "[Top Overlay: by Agung]\n[Red Pulse Glow] COUNTDOWN STARTED"
      },
      {
-      "detik": "22-29",
-      "narasi": "I slammed and locked the heavy door. But a cold voice whispered my name right through the keyhole.",
-      "teks_layar": "[Atas: 'by Agung'] 'IT KNOWS MY NAME' [Neon Pulse Flicker Effect]"
+      "detik": "25-33",
+      "narasi": "I unplugged the radio from the wall... but the speaker kept breathing.",
+      "teks_layar": "[Top Overlay: by Agung]\n[Screen Shake Text] IT HAS NO POWER"
      },
      {
-      "detik": "29-35",
-      "narasi": "It didn't ask to enter. It just rasped: 'You are the keeper now... forever.'",
-      "teks_layar": "[Atas: 'by Agung'] 'YOU ARE THE KEEPER NOW' [Shatter Text & Flash Effect]"
-     },
-     {
-      "detik": "35-40",
-      "narasi": "Would you open that door, or wait for a morning that never comes?",
-      "teks_layar": "[Atas: 'by Agung'] WOULD YOU OPEN THE DOOR? [Fade In-Out Wave Effect]"
+      "detik": "33-40",
+      "narasi": "The signal is getting closer. What would you do if the radio called your real name?",
+      "teks_layar": "[Top Overlay: by Agung]\n[Zoom & Fade Out] WOULD YOU ANSWER?"
      }
     ],
-    "cta": "Would you open that door, or wait for a morning that never comes?",
+    "cta": "What would you do if the radio called your real name tonight?",
     "durasi_detik": 40
    }
   },
@@ -87,64 +82,56 @@
     "shot": [
      {
       "detik": "0-3",
-      "visual": "Cinematic dark shot of a tall isolated lighthouse on a cliff at night with lightning flashes in the background.",
-      "teks": "ABANDONED LIGHTHOUSE",
-      "animasi_teks": "Glitch & Chromatic Aberration Effect (Durasi: 0.5s masuk, jitter halus sepanjang shot)",
-      "transisi": "Flash Black Cut",
-      "sfx": "Thunderclap sound + Heavy Glitch SFX"
+      "visual": "Close-up jam digital menunjukkan angka 03:32 berganti ke 03:33 dengan efek noise analog dan layar berkedip samar.",
+      "teks": "3:33 AM - DO NOT TUNE IN",
+      "animasi_teks": "Glitch Effect (durasi 0.5 detik, 3x flicker di awal)",
+      "transisi": "Flash Cut to Black",
+      "sfx": "Radio static burst keras dan suara detak jam dinding"
      },
      {
-      "detik": "3-8",
-      "visual": "First-person POV walking up spiraling stairs, raging ocean waves visible through narrow arched windows.",
-      "teks": "MIDNIGHT SHIFT",
-      "animasi_teks": "Typewriter Effect dengan Fog Glow (Durasi: 1.5s pengetikan)",
-      "transisi": "Slow Zoom Blur",
-      "sfx": "Raging ocean waves + howling wind"
+      "detik": "3-9",
+      "visual": "Kamera zoom out perlahan memperlihatkan radio tua di atas meja kayu dalam kamar yang remang-remang.",
+      "teks": "FREQUENCY 104.9 MHz",
+      "animasi_teks": "Typewriter Effect (durasi 2 detik, ketikan cepat)",
+      "transisi": "Whip Pan ke Kanan",
+      "sfx": "Frekuensi radio berderik halus dan suara ketikan mesin tik"
      },
      {
-      "detik": "8-15",
-      "visual": "Thick white fog rolling inside rusty iron spiral stairs, looking down into pitch black darkness.",
-      "teks": "CREAKING STAIRS...",
-      "animasi_teks": "Text Shake & Red Glow Effect (Durasi: 2.0s pulse & guncangan berulang)",
-      "transisi": "Directional Blur Down",
-      "sfx": "Loud rusty metal creaking sound (ritmis dari bawah ke atas) + low horror drone"
+      "detik": "9-17",
+      "visual": "Sudut pandang POV seseorang duduk sendirian di sudut kamar gelap, hanya diterangi cahaya biru redup.",
+      "teks": "'He is sitting alone...'",
+      "animasi_teks": "Slide In dari Kiri ke Tengah (durasi 1 detik, ease-out)",
+      "transisi": "Dissolve Cepat",
+      "sfx": "Whisper ambience horror dan dengung frekuensi rendah (low hum)"
      },
      {
-      "detik": "15-22",
-      "visual": "Close-up POV backing up rapidly; wet dark footprints appearing step-by-step on the metal stairs.",
-      "teks": "IT IS CLIMBING UP",
-      "animasi_teks": "Slow Zoom & Blur Reveal Effect (Durasi: 2.5s membesar perlahan)",
-      "transisi": "Camera Shake Hard Cut",
-      "sfx": "Heavy wet squelching footsteps + wet deep breathing near mic"
+      "detik": "17-25",
+      "visual": "Layar radio berubah warna menjadi merah redup, menampilkan grafik frekuensi yang bergetar tidak teratur.",
+      "teks": "COUNTDOWN STARTED",
+      "animasi_teks": "Red Pulse Glow (looping per 1 detik, durasi total 8 detik)",
+      "transisi": "Zoom Blur Transisi",
+      "sfx": "Sub-bass drop berat dan bisikan samar menyebutkan tanggal"
      },
      {
-      "detik": "22-29",
-      "visual": "POV slamming a heavy metal door shut, turning a rusty deadbolt lock, extreme macro shot of the keyhole.",
-      "teks": "'IT KNOWS MY NAME'",
-      "animasi_teks": "Neon Pulse Flicker Effect (Durasi: 1.8s kedip neon berkesinambungan)",
-      "transisi": "Flicker Black Out",
-      "sfx": "Heavy door slam + loud lock mechanical click + eerie cold whisper"
+      "detik": "25-33",
+      "visual": "Tangan mencabut kabel daya radio dari stopkontak dinding, namun lampu indikator radio tetap menyala terang.",
+      "teks": "IT HAS NO POWER",
+      "animasi_teks": "Screen Shake Text (durasi 1.5 detik, intensitas tinggi)",
+      "transisi": "Glitch Cut",
+      "sfx": "Suara petikan listrik (spark) diikuti rekaman suara napas berat dari speaker"
      },
      {
-      "detik": "29-35",
-      "visual": "Dark keyhole perspective; a shadowy glowing eye suddenly aligns on the other side of the keyhole.",
-      "teks": "'YOU ARE THE KEEPER NOW'",
-      "animasi_teks": "Shatter Text & Flash Effect (Durasi: 1.2s teks pecah lalu menyatu kembali)",
-      "transisi": "Glitch Dissolve",
-      "sfx": "Distorted raspy metallic voice + Sub-bass drop"
-     },
-     {
-      "detik": "35-40",
-      "visual": "Slow camera pull-back from the dark wooden door fading slowly into pitch-black void.",
-      "teks": "WOULD YOU OPEN THE DOOR?",
-      "animasi_teks": "Fade In-Out Wave Effect (Durasi: 3.0s gelombang redup terbit)",
-      "transisi": "Fade to Black (Durasi 1.0s)",
-      "sfx": "Heartbeat slowing down + wind breeze fade out"
+      "detik": "33-40",
+      "visual": "Extreme Close-Up ke speaker radio tua yang bergetar pelan, latar belakang bertransisi menjadi serba hitam.",
+      "teks": "WOULD YOU ANSWER?",
+      "animasi_teks": "Zoom In & Fade Out (durasi 3 detik, scale 100% ke 140%)",
+      "transisi": "Fade to Black (durasi 2 detik di akhir)",
+      "sfx": "Jump scare sting halus diakhiri sinyal radio melengking yang mendadak putus"
      }
     ],
-    "musik": "Dark Ambient Horror Synth Drone, tempo lambat bertekanan tinggi, crescendo di detik 29, fade out detik 38-40.",
-    "safe_area": "Format Vertikal 9:16 (1080x1920). Seluruh teks utama dipertahankan pada area tengah 80% agar tidak tertutup UI TikTok/Reels.",
-    "by_agung": "Posisi teratas tengah (Top Center), font Sans-Serif kecil, warna putih semi-transparan (Opacity 40%), selalu tampil konstan dari detik 0 hingga 40."
+    "musik": "Dark Ambient Horror Synth Pad dengan tempo perlahan menaik (build-up) dari detik 00:00 hingga puncak di 00:35, disusul keheningan total pada detik 00:38.",
+    "safe_area": "Top 15% khusus overlay 'by Agung', Bottom 20% untuk subtitle/caption bawaan platform, Center 65% untuk fokus visual utama dan animasi teks.",
+    "by_agung": "Teks kecil 'by Agung' ditempatkan di Top-Center (margin atas 5%), warna putih opasitas 75%, font Sans-Serif bersih, animasi Fade In (durasi 0.5s di detik 0-3) dan tetap bertahan hingga video selesai."
    }
   },
   "botak": {
@@ -155,38 +142,38 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Manajemen Penyimpanan Internal Raksasa untuk Asset Konten 4K",
-      "masalah_penonton": "Sering kehabisan ruang simpan saat mengeksplorasi pengambilan video mentah berukuran besar.",
-      "produk": "Apple iPhone Duo 256GB-2TB",
-      "hook": "Capek tiap mau simpan rekaman video cinematic malah muncul notifikasi penyimpanan hampir penuh?",
+      "topik": "Efisiensi Suhu Pengisian Daya Cepat Saat Persiapan Pagi Hari",
+      "masalah_penonton": "Baterai HP perlu diisi cepat sebelum berangkat kerja tanpa membuat bodi perangkat terasa panas berlebih.",
+      "produk": "Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone",
+      "hook": "Masih sering panik lihat baterai merah pas mau berangkat kerja tapi takut HP panas kalau dicas cepat?",
       "sumber": "lab"
      },
      {
-      "topik": "Pengorganisasian Layout Kerja Digital saat Mobilitas Tinggi",
-      "masalah_penonton": "Layar smartphone terlalu sempit untuk membaca draft naskah dan memeriksa file kerja bersamaan.",
-      "produk": "Tablet Infinix XPAD 16GB+1024GB",
-      "hook": "Buka belasan file dokumen sambil cek outline konten di jalan tanpa perlu pusing bawa laptop berat.",
+      "topik": "Integrasi Animasi Pop-Up MagSafe dengan Proteksi Bahan Silikon Modis",
+      "masalah_penonton": "Ingin perlindungan casing silikon yang pas di genggaman sekaligus menampilkan respon animasi khas saat ditempelkan.",
+      "produk": "Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max",
+      "hook": "Bosan pakai pelindung HP yang tebal tapi respon fitur magnetiknya sering tidak terdeteksi?",
       "sumber": "berita"
      },
      {
-      "topik": "Peredaman Bising Lingkungan untuk Evaluasi Audio Hasil Rekaman",
-      "masalah_penonton": "Kebisingan area publik mengganggu konsentrasi saat mendengarkan ulang detail voiceover.",
-      "produk": "Earbuds Anker soundcore R50i NC",
-      "hook": "Suara bising kafe langsung senyap seketika pas mau fokus dengerin detail hasil rekaman suara.",
+      "topik": "Pemanfaatan Fitur Kamera 48MP dan Dynamic Island untuk Alur Kerja Kreator",
+      "masalah_penonton": "Membutuhkan akses ke ekosistem perekaman video flagship dan fleksibilitas port Type-C untuk kemudahan transfer berkas.",
+      "produk": "iPhone 15 / 15 Plus second",
+      "hook": "Mau alur kerja ngonten kamu lebih praktis pakai integrasi Dynamic Island dan port Type-C universal?",
       "sumber": "lab"
      },
      {
-      "topik": "Pendukung Konsentrasi Kerja Malam di Area Desk Setup",
-      "masalah_penonton": "Rasa kantuk melanda saat lembur menyusun laporan riset produk tetapi malas keluar rumah.",
-      "produk": "Mesin kopi AZKO Kris",
-      "hook": "Solusi bikin mata tetap segar saat ngejar deadline riset malam tanpa perlu nunggu layanan antar.",
+      "topik": "Mobilitas Perekaman Video Outdoor Tanpa Gangguan Kabel Menjuntai",
+      "masalah_penonton": "Kabel pengisi daya sering tersangkut atau mengganggu posisi tangan saat melakukan live streaming di luar ruangan.",
+      "produk": "Power bank wireless RAPAtech 10.000mAh Qi2.2 35W",
+      "hook": "Lagi asyik live streaming outdoor tapi tangan ribet gara-gara kabel daya menjuntai ke mana-mana?",
       "sumber": "berita"
      },
      {
-      "topik": "Visibilitas Layar Bebas Pantulan Cahaya untuk Monitoring Kamera Outdoor",
-      "masalah_penonton": "Pantulan sinar matahari pada layar smartphone menyulitkan evaluasi pencahayaan saat pengambilan gambar outdoor.",
-      "produk": "Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17",
-      "hook": "Layar silau kena matahari bikin kening berkerut pas lagi cek preview hasil pengambilan gambar outdoor?",
+      "topik": "Kelancaran Pemrosesan Perekaman 5G dan Manajemen Memori Lapangan",
+      "masalah_penonton": "Aplikasi editing sering tertutup sendiri dan penyimpanan cepat penuh saat mengolah aset video berukuran besar.",
+      "produk": "VIVO V70 5G 8GB/256GB",
+      "hook": "Sering sewot sendiri gara-gara aplikasi edit video mendadak closed pas lagi proses render konten?",
       "sumber": "lab"
      }
     ]
@@ -199,68 +186,68 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Manajemen Penyimpanan Internal Raksasa untuk Asset Konten 4K",
-      "produk": "Apple iPhone Duo 256GB-2TB",
-      "tiktok": "Notifikasi ruang simpan penuh sering bikin proses produksi konten terhambat. Untuk kebutuhan simpan asset video berukuran besar, Apple iPhone Duo 256GB-2TB bisa jadi sarana penyimpanan yang lega. Yuk, cek detailnya di keranjang kuning!",
-      "threads": "Ngecek file mentah video berukuran besar memang butuh kapasitas ekstra biar ngga perlu bolak-balik hapus data. Kehadiran Apple iPhone Duo 256GB-2TB membantu menampung lebih banyak berkas konten harian. Informasi lengkap ada di tautan berikut (link afiliasi)",
-      "facebook": "Proses dokumentasi video beresolusi tinggi kerap terkendala oleh kapasitas penyimpanan perangkat yang terbatas. Bagi pencipta konten yang rutin mengeksplorasi file footage berukuran besar, Apple iPhone Duo 256GB-2TB menawarkan pilihan kapasitas dari 256GB hingga 2TB untuk kelancaran alur kerja digital.",
+      "topik": "Efisiensi Suhu Pengisian Daya Cepat Saat Persiapan Pagi Hari",
+      "produk": "Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone",
+      "tiktok": "Masih sering panik lihat baterai merah pas mau berangkat kerja? Pengisian daya saat persiapan pagi bisa dimaksimalkan dengan Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone. Klik keranjang kuning di bawah untuk detail produknya!",
+      "threads": "Dilema pagi hari biasanya soal persiapan waktu pengisian daya baterai. Pilihan Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone bisa jadi pertimbangan kebutuhan harianmu. Cek info selengkapnya di sini (link afiliasi)",
+      "facebook": "Persiapan di pagi hari sering kali terburu-buru, terutama saat menyadari daya baterai perangkat masih rendah. Penggunaan aksesoris pengisi daya yang tepat menjadi hal penting untuk efisiensi waktu. Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone hadir untuk membantu proses pengisian daya perangkat iPhone kamu secara efisien.",
       "hashtag": [
-       "#AppleiPhoneDuo",
-       "#PenyimpananKonten",
-       "#AssetVideo",
-       "#ProduksiKonten"
+       "#RAPAtech",
+       "#ChargerGaN",
+       "#iPhoneCharger",
+       "#AksesorisHP"
       ]
      },
      {
-      "topik": "Pengorganisasian Layout Kerja Digital saat Mobilitas Tinggi",
-      "produk": "Tablet Infinix XPAD 16GB+1024GB",
-      "tiktok": "Sulit baca draft naskah di layar sempit saat mobilitas tinggi? Tablet Infinix XPAD 16GB+1024GB siap bantu mempermudah tampilan berkas kerja. Klik keranjang kuning sekarang!",
-      "threads": "Buka banyak dokumen naskah dan outline sekaligus saat di jalan kadang melelahkan kalau layarnya kekecilan. Tablet Infinix XPAD 16GB+1024GB memberi ruang layar yang lebih leluasa untuk aktivitas kerja harian. Cek detailnya di sini (link afiliasi)",
-      "facebook": "Bekerja di luar kantor sering kali membutuhkan perangkat pendukung yang fleksibel untuk memeriksa naskah dan file kerja secara bersamaan. Tablet Infinix XPAD 16GB+1024GB hadir memberikan keluasan tampilan layar serta kapasitas besar untuk mendukung produktivitas kerja saat bepergian.",
+      "topik": "Integrasi Animasi Pop-Up MagSafe dengan Proteksi Bahan Silikon Modis",
+      "produk": "Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max",
+      "tiktok": "Bosan pakai pelindung HP yang tebal tapi respon magnetiknya sering bermasalah? Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max hadir memberikan perlindungan silikon dengan respon animasi. Dapatkan produknya di keranjang kuning sekarang!",
+      "threads": "Buat pemakai iPhone 18 Pro atau Pro Max yang nyari pelindung bahan silikon dengan fitur pendukung animasi MagSafe, produk ini layak dilirik. Langsung aja cek detailnya (link afiliasi)",
+      "facebook": "Memilih pelindung ponsel yang tepat tidak hanya soal estetika, tetapi juga kesesuaian fitur pendukungnya. Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max dirancang dengan material silikon serta mendukung tampilan respon animasi MagSafe saat dipasangkan.",
       "hashtag": [
-       "#TabletInfinixXPAD",
-       "#InfinixXPAD",
-       "#LayoutKerja",
-       "#KerjaMobilitas"
+       "#SiliconeCase",
+       "#MagSafeAnimation",
+       "#iPhone18Pro",
+       "#iPhone18ProMax"
       ]
      },
      {
-      "topik": "Peredaman Bising Lingkungan untuk Evaluasi Audio Hasil Rekaman",
-      "produk": "Earbuds Anker soundcore R50i NC",
-      "tiktok": "Suara bising sekitar bikin evaluasi detail audio terganggu? Pakai Earbuds Anker soundcore R50i NC untuk bantu fokus dengar rekaman. Dapatkan lewat keranjang kuning!",
-      "threads": "Mendengarkan ulang detail voiceover di tempat umum memang butuh ketenangan ekstra dari suara sekitar. Earbuds Anker soundcore R50i NC dapat membantu mempermudah proses cek audio kapan saja. Intip produknya lewat tautan berikut (link afiliasi)",
-      "facebook": "Kebisingan lingkungan di area publik sering kali menjadi kendala saat harus melakukan evaluasi ulang hasil rekaman suara. Earbuds Anker soundcore R50i NC menjadi salah satu opsi perangkat audio untuk mendengarkan detail materi voiceover secara lebih terfokus.",
+      "topik": "Pemanfaatan Fitur Kamera 48MP dan Dynamic Island untuk Alur Kerja Kreator",
+      "produk": "iPhone 15 / 15 Plus second",
+      "tiktok": "Mau alur kerja ngonten kamu lebih praktis? Kamu bisa mempertimbangkan iPhone 15 / 15 Plus second untuk mendukung kebutuhan produksi videomu. Cek stok unit second ini di keranjang kuning ya!",
+      "threads": "Kebutuhan alur kerja kreator memang butuh perangkat yang sesuai. Kalau lagi cari opsi perangkat bekas, iPhone 15 / 15 Plus second bisa masuk daftar incaranmu. Cek di sini (link afiliasi)",
+      "facebook": "Bagi para pembuat konten, kenyamanan alur kerja perekaman hingga transfer berkas merupakan pertimbangan utama. Perangkat iPhone 15 / 15 Plus second menjadi salah satu opsi unit bekas yang dapat dipertimbangkan untuk mendukung aktivitas kreatif harian kamu.",
       "hashtag": [
-       "#AnkerSoundcoreR50iNC",
-       "#EarbudsAnker",
-       "#EvaluasiAudio",
-       "#SoundcoreR50iNC"
+       "#iPhone15",
+       "#iPhone15Plus",
+       "#iPhoneSecond",
+       "#HPBekas"
       ]
      },
      {
-      "topik": "Pendukung Konsentrasi Kerja Malam di Area Desk Setup",
-      "produk": "Mesin kopi AZKO Kris",
-      "tiktok": "Lembur susun laporan riset malam-malam bikin mata cepat mengantuk? Sediakan Mesin kopi AZKO Kris di area desk setup kamu. Langsung cek keranjang kuning!",
-      "threads": "Menjaga konsentrasi saat harus menyelesaikan riset malam hari kadang butuh sajian hangat tanpa perlu keluar rumah. Mesin kopi AZKO Kris hadir melengkapi meja kerja untuk menemani sesi lembur. Cek info produknya di sini (link afiliasi)",
-      "facebook": "Aktivitas lembur menyusun riset di area meja kerja sering membutuhkan pendukung agar fokus tetap terjaga. Menyediakan Mesin kopi AZKO Kris di sudut desk setup bisa menjadi solusi praktis untuk menyeduh minuman hangat kapan saja tanpa mengganggu alur kerja malam.",
+      "topik": "Mobilitas Perekaman Video Outdoor Tanpa Gangguan Kabel Menjuntai",
+      "produk": "Power bank wireless RAPAtech 10.000mAh Qi2.2 35W",
+      "tiktok": "Lagi asyik live streaming outdoor tapi tangan ribet gara-gara kabel daya menjuntai? Solusinya bisa pakai Power bank wireless RAPAtech 10.000mAh Qi2.2 35W tanpa repot kabel. Klik keranjang kuning buat checkout!",
+      "threads": "Aktivitas perekaman video di luar ruangan memang lebih nyaman tanpa gangguan kabel. Power bank wireless RAPAtech 10.000mAh Qi2.2 35W ini siap menemani mobilitas outdoor kamu. Info lengkap ada di (link afiliasi)",
+      "facebook": "Perekaman video atau live streaming di luar ruangan membutuhkan keleluasaan gerak tangan. Kehadiran Power bank wireless RAPAtech 10.000mAh Qi2.2 35W memberikan kemudahan pengisian daya nirkabel dengan kapasitas 10.000mAh dan daya 35W standar Qi2.2 untuk mendukung mobilitas kamu.",
       "hashtag": [
-       "#MesinKopiAZKOKris",
-       "#AZKOKris",
-       "#DeskSetup",
-       "#TemanLembur"
+       "#PowerBankWireless",
+       "#RAPAtech",
+       "#PowerBank10000mAh",
+       "#Qi22"
       ]
      },
      {
-      "topik": "Visibilitas Layar Bebas Pantulan Cahaya untuk Monitoring Kamera Outdoor",
-      "produk": "Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17",
-      "tiktok": "Pantulan sinar matahari bikin preview layar kamera outdoor tidak kelihatan? Gunakan Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17. Klik keranjang kuning!",
-      "threads": "Evaluasi pencahayaan saat pengambilan gambar di luar ruangan sering kali terhalang silau matahari pada layar. Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17 membantu menjaga visibilitas layar tetap jelas. Tautan lengkapnya ada di bawah (link afiliasi)",
-      "facebook": "Pengambilan gambar di area outdoor membutuhkan pemantauan layar yang jelas tanpa terganggu pantulan sinar matahari. Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17 dirancang untuk membantu meminimalkan pantulan cahaya sehingga proses monitoring kamera saat shooting menjadi lebih optimal.",
+      "topik": "Kelancaran Pemrosesan Perekaman 5G dan Manajemen Memori Lapangan",
+      "produk": "VIVO V70 5G 8GB/256GB",
+      "tiktok": "Sering sewot sendiri gara-gara aplikasi edit video mendadak closed pas proses render? Saatnya lirik VIVO V70 5G 8GB/256GB untuk kelancaran pemrosesan video dan memori lega! Buruan cek keranjang kuning!",
+      "threads": "Kendala memori penuh atau aplikasi terhenti saat pengolahan berkas video memang menyita waktu. VIVO V70 5G 8GB/256GB hadir sebagai opsi perangkat pintar dengan kapasitas RAM 8GB dan memori 256GB. Cek selengkapnya (link afiliasi)",
+      "facebook": "Pemrosesan video berukuran besar dan aktivitas perekaman jaringan 5G membutuhkan kapasitas memori serta performa sistem yang memadai. VIVO V70 5G 8GB/256GB menyediakan dukungan jaringan 5G beserta kombinasi memori 8GB/256GB untuk mendukung manajemen berkas di lapangan.",
       "hashtag": [
-       "#RAPAtechICE",
-       "#KacaPelindungAR",
-       "#iPhone17",
-       "#MonitoringOutdoor"
+       "#VIVOV705G",
+       "#VIVOV70",
+       "#HP5G",
+       "#VIVO"
       ]
      }
     ]
@@ -271,9 +258,57 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "gagal": "batas waktu shift tercapai, agent ini dilewati"
-   },
-   "error": "batas waktu shift tercapai, agent ini dilewati"
+    "laporan_ceo": "Selamat malam Pak Gembi. Laporan malam ini menunjukkan seluruh tim bekerja optimal: Gendol (trend hunter), Paero (naskah), Bonyek (editor video), Botak (riset produk), dan Mahim (caption) semuanya telah menyelesaikan tugas 100%. Tidak ada pekerjaan yang gagal atau tertunda. Semua draf konten lokal (affiliate) dan internasional (Shorts) sudah siap Bapak tinjau.",
+    "perlu_dicek": [
+     "Kesesuaian visual dan efek suara untuk materi Shorts Inggris dengan hook: 'If you hear static at 3:33 AM, do NOT tune in.'",
+     "Persetujuan final untuk 5 naskah caption affiliate lokal sebelum dimasukkan ke jadwal rilis.",
+     "Penetapan tautan produk affiliate yang akan disematkan pada masing-masing postingan."
+    ],
+    "antrean": [
+     {
+      "hari": "Hari 1",
+      "jam_wib": "12:00 WIB",
+      "platform": "TikTok / Instagram Reels (Affiliate ID)",
+      "isi": "Efisiensi Suhu Pengisian Daya Cepat Saat Persiapan Pagi Hari",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 1",
+      "jam_wib": "21:00 WIB",
+      "platform": "YouTube Shorts (US/EU)",
+      "isi": "Hook: If you hear static at 3:33 AM, do NOT tune in.",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
+      "jam_wib": "12:30 WIB",
+      "platform": "TikTok / Instagram Reels (Affiliate ID)",
+      "isi": "Integrasi Animasi Pop-Up MagSafe dengan Proteksi Bahan Silikon Modis",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
+      "jam_wib": "19:00 WIB",
+      "platform": "TikTok / Instagram Reels (Affiliate ID)",
+      "isi": "Pemanfaatan Fitur Kamera 48MP dan Dynamic Island untuk Alur Kerja Kreator",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "12:00 WIB",
+      "platform": "TikTok / Instagram Reels (Affiliate ID)",
+      "isi": "Mobilitas Perekaman Video Outdoor Tanpa Gangguan Kabel Menjuntai",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "19:30 WIB",
+      "platform": "TikTok / Instagram Reels (Affiliate ID)",
+      "isi": "Kelancaran Pemrosesan Perekaman 5G dan Manajemen Memori Lapangan",
+      "status": "nunggu persetujuan CEO"
+     }
+    ]
+   }
   }
  },
  "log": [
@@ -282,7 +317,7 @@
   "Bonyek editor video selesai",
   "Botak riset produk selesai",
   "Mahim caption selesai",
-  "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
+  "Rahma sekretaris ceo selesai"
  ],
- "error": "1 agent gagal: batas waktu shift tercapai, agent ini dilewati"
+ "error": null
 }

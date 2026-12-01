@@ -1,5 +1,328 @@
 [
  {
+  "tanggal": "2026-12-01",
+  "jam": "15:00 WIB",
+  "status": "selesai",
+  "model": "gemini-3.6-flash",
+  "agents": {
+   "gendol": {
+    "nama": "Gendol",
+    "divisi": "Shorts & Editor",
+    "peran": "Trend hunter",
+    "catatan": "12 judul terbaca dari RSS",
+    "hasil": {
+     "ide": [
+      {
+       "judul_kerja": "The Midnight Radio: Episode 1 - The Unfinished Frequency",
+       "sudut": "Serial micro-horror 9:16 berformat found-footage suara radio vintage dengan visual ruangan gelap atmosferik dan narasi bahasa Inggris tanpa wajah.",
+       "kenapa_nonton": "Mengadaptasi tren 'Microdramas' di YouTube menjadi format cerita horor berseri yang memicu rasa penasaran penonton global.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "The Dancing Plague of 1518: When Mass Hysteria Took Over",
+       "sudut": "Kisah sejarah singkat nan misterius tentang fenomena perilaku massal masa lalu, dibawakan dengan narasi bahasa Inggris yang mencekam dan visual gambar arsip klasik.",
+       "kenapa_nonton": "Menghubungkan topik fenomena budaya massal ('Is Monoculture Back?') dengan fakta sejarah aneh yang memikat audiens internasional.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "3 AM Rain at the Abandoned Gothic Monastery",
+       "sudut": "Konten audio-visual ambience 9:16 yang menggabungkan visual estetika gothic mencekam, suara hujan imersif, serta bisikan narasi horor halus (ASMR horror).",
+       "kenapa_nonton": "Menyasar ceruk penonton luar negeri yang menyukai konten relaksasi berunsur horor atmosferik tanpa perlu kehadiran figur manusia di kamera.",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "paero": {
+    "nama": "Paero",
+    "divisi": "Shorts & Editor",
+    "peran": "Naskah",
+    "hasil": {
+     "hook": "If you hear static at 3:33 AM, do NOT tune in.",
+     "naskah": [
+      {
+       "detik": "0-3",
+       "narasi": "If you hear static at 3:33 AM, do NOT tune in.",
+       "teks_layar": "[Top Overlay: by Agung - Fade In]\n[Glitch Effect] 3:33 AM - DO NOT TUNE IN"
+      },
+      {
+       "detik": "3-9",
+       "narasi": "Last night, a forgotten radio frequency broadcasted a message... using my exact voice.",
+       "teks_layar": "[Top Overlay: by Agung]\n[Typewriter Effect] FREQUENCY 104.9 MHz"
+      },
+      {
+       "detik": "9-17",
+       "narasi": "It wasn't a recording. It was describing what I was doing in my dark room... step by step.",
+       "teks_layar": "[Top Overlay: by Agung]\n[Slide In Animation] 'He is sitting alone...'"
+      },
+      {
+       "detik": "17-25",
+       "narasi": "Then the voice stopped, whispered tomorrow's date, and started a silent countdown.",
+       "teks_layar": "[Top Overlay: by Agung]\n[Red Pulse Glow] COUNTDOWN STARTED"
+      },
+      {
+       "detik": "25-33",
+       "narasi": "I unplugged the radio from the wall... but the speaker kept breathing.",
+       "teks_layar": "[Top Overlay: by Agung]\n[Screen Shake Text] IT HAS NO POWER"
+      },
+      {
+       "detik": "33-40",
+       "narasi": "The signal is getting closer. What would you do if the radio called your real name?",
+       "teks_layar": "[Top Overlay: by Agung]\n[Zoom & Fade Out] WOULD YOU ANSWER?"
+      }
+     ],
+     "cta": "What would you do if the radio called your real name tonight?",
+     "durasi_detik": 40
+    }
+   },
+   "bonyek": {
+    "nama": "Bonyek",
+    "divisi": "Shorts & Editor",
+    "peran": "Editor video",
+    "hasil": {
+     "shot": [
+      {
+       "detik": "0-3",
+       "visual": "Close-up jam digital menunjukkan angka 03:32 berganti ke 03:33 dengan efek noise analog dan layar berkedip samar.",
+       "teks": "3:33 AM - DO NOT TUNE IN",
+       "animasi_teks": "Glitch Effect (durasi 0.5 detik, 3x flicker di awal)",
+       "transisi": "Flash Cut to Black",
+       "sfx": "Radio static burst keras dan suara detak jam dinding"
+      },
+      {
+       "detik": "3-9",
+       "visual": "Kamera zoom out perlahan memperlihatkan radio tua di atas meja kayu dalam kamar yang remang-remang.",
+       "teks": "FREQUENCY 104.9 MHz",
+       "animasi_teks": "Typewriter Effect (durasi 2 detik, ketikan cepat)",
+       "transisi": "Whip Pan ke Kanan",
+       "sfx": "Frekuensi radio berderik halus dan suara ketikan mesin tik"
+      },
+      {
+       "detik": "9-17",
+       "visual": "Sudut pandang POV seseorang duduk sendirian di sudut kamar gelap, hanya diterangi cahaya biru redup.",
+       "teks": "'He is sitting alone...'",
+       "animasi_teks": "Slide In dari Kiri ke Tengah (durasi 1 detik, ease-out)",
+       "transisi": "Dissolve Cepat",
+       "sfx": "Whisper ambience horror dan dengung frekuensi rendah (low hum)"
+      },
+      {
+       "detik": "17-25",
+       "visual": "Layar radio berubah warna menjadi merah redup, menampilkan grafik frekuensi yang bergetar tidak teratur.",
+       "teks": "COUNTDOWN STARTED",
+       "animasi_teks": "Red Pulse Glow (looping per 1 detik, durasi total 8 detik)",
+       "transisi": "Zoom Blur Transisi",
+       "sfx": "Sub-bass drop berat dan bisikan samar menyebutkan tanggal"
+      },
+      {
+       "detik": "25-33",
+       "visual": "Tangan mencabut kabel daya radio dari stopkontak dinding, namun lampu indikator radio tetap menyala terang.",
+       "teks": "IT HAS NO POWER",
+       "animasi_teks": "Screen Shake Text (durasi 1.5 detik, intensitas tinggi)",
+       "transisi": "Glitch Cut",
+       "sfx": "Suara petikan listrik (spark) diikuti rekaman suara napas berat dari speaker"
+      },
+      {
+       "detik": "33-40",
+       "visual": "Extreme Close-Up ke speaker radio tua yang bergetar pelan, latar belakang bertransisi menjadi serba hitam.",
+       "teks": "WOULD YOU ANSWER?",
+       "animasi_teks": "Zoom In & Fade Out (durasi 3 detik, scale 100% ke 140%)",
+       "transisi": "Fade to Black (durasi 2 detik di akhir)",
+       "sfx": "Jump scare sting halus diakhiri sinyal radio melengking yang mendadak putus"
+      }
+     ],
+     "musik": "Dark Ambient Horror Synth Pad dengan tempo perlahan menaik (build-up) dari detik 00:00 hingga puncak di 00:35, disusul keheningan total pada detik 00:38.",
+     "safe_area": "Top 15% khusus overlay 'by Agung', Bottom 20% untuk subtitle/caption bawaan platform, Center 65% untuk fokus visual utama dan animasi teks.",
+     "by_agung": "Teks kecil 'by Agung' ditempatkan di Top-Center (margin atas 5%), warna putih opasitas 75%, font Sans-Serif bersih, animasi Fade In (durasi 0.5s di detik 0-3) dan tetap bertahan hingga video selesai."
+    }
+   },
+   "botak": {
+    "nama": "Botak",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Riset produk",
+    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
+    "hasil": {
+     "ide": [
+      {
+       "topik": "Efisiensi Suhu Pengisian Daya Cepat Saat Persiapan Pagi Hari",
+       "masalah_penonton": "Baterai HP perlu diisi cepat sebelum berangkat kerja tanpa membuat bodi perangkat terasa panas berlebih.",
+       "produk": "Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone",
+       "hook": "Masih sering panik lihat baterai merah pas mau berangkat kerja tapi takut HP panas kalau dicas cepat?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Integrasi Animasi Pop-Up MagSafe dengan Proteksi Bahan Silikon Modis",
+       "masalah_penonton": "Ingin perlindungan casing silikon yang pas di genggaman sekaligus menampilkan respon animasi khas saat ditempelkan.",
+       "produk": "Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max",
+       "hook": "Bosan pakai pelindung HP yang tebal tapi respon fitur magnetiknya sering tidak terdeteksi?",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Pemanfaatan Fitur Kamera 48MP dan Dynamic Island untuk Alur Kerja Kreator",
+       "masalah_penonton": "Membutuhkan akses ke ekosistem perekaman video flagship dan fleksibilitas port Type-C untuk kemudahan transfer berkas.",
+       "produk": "iPhone 15 / 15 Plus second",
+       "hook": "Mau alur kerja ngonten kamu lebih praktis pakai integrasi Dynamic Island dan port Type-C universal?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Mobilitas Perekaman Video Outdoor Tanpa Gangguan Kabel Menjuntai",
+       "masalah_penonton": "Kabel pengisi daya sering tersangkut atau mengganggu posisi tangan saat melakukan live streaming di luar ruangan.",
+       "produk": "Power bank wireless RAPAtech 10.000mAh Qi2.2 35W",
+       "hook": "Lagi asyik live streaming outdoor tapi tangan ribet gara-gara kabel daya menjuntai ke mana-mana?",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Kelancaran Pemrosesan Perekaman 5G dan Manajemen Memori Lapangan",
+       "masalah_penonton": "Aplikasi editing sering tertutup sendiri dan penyimpanan cepat penuh saat mengolah aset video berukuran besar.",
+       "produk": "VIVO V70 5G 8GB/256GB",
+       "hook": "Sering sewot sendiri gara-gara aplikasi edit video mendadak closed pas lagi proses render konten?",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "mahim": {
+    "nama": "Mahim",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Caption",
+    "hasil": {
+     "paket": [
+      {
+       "topik": "Efisiensi Suhu Pengisian Daya Cepat Saat Persiapan Pagi Hari",
+       "produk": "Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone",
+       "tiktok": "Masih sering panik lihat baterai merah pas mau berangkat kerja? Pengisian daya saat persiapan pagi bisa dimaksimalkan dengan Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone. Klik keranjang kuning di bawah untuk detail produknya!",
+       "threads": "Dilema pagi hari biasanya soal persiapan waktu pengisian daya baterai. Pilihan Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone bisa jadi pertimbangan kebutuhan harianmu. Cek info selengkapnya di sini (link afiliasi)",
+       "facebook": "Persiapan di pagi hari sering kali terburu-buru, terutama saat menyadari daya baterai perangkat masih rendah. Penggunaan aksesoris pengisi daya yang tepat menjadi hal penting untuk efisiensi waktu. Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone hadir untuk membantu proses pengisian daya perangkat iPhone kamu secara efisien.",
+       "hashtag": [
+        "#RAPAtech",
+        "#ChargerGaN",
+        "#iPhoneCharger",
+        "#AksesorisHP"
+       ]
+      },
+      {
+       "topik": "Integrasi Animasi Pop-Up MagSafe dengan Proteksi Bahan Silikon Modis",
+       "produk": "Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max",
+       "tiktok": "Bosan pakai pelindung HP yang tebal tapi respon magnetiknya sering bermasalah? Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max hadir memberikan perlindungan silikon dengan respon animasi. Dapatkan produknya di keranjang kuning sekarang!",
+       "threads": "Buat pemakai iPhone 18 Pro atau Pro Max yang nyari pelindung bahan silikon dengan fitur pendukung animasi MagSafe, produk ini layak dilirik. Langsung aja cek detailnya (link afiliasi)",
+       "facebook": "Memilih pelindung ponsel yang tepat tidak hanya soal estetika, tetapi juga kesesuaian fitur pendukungnya. Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max dirancang dengan material silikon serta mendukung tampilan respon animasi MagSafe saat dipasangkan.",
+       "hashtag": [
+        "#SiliconeCase",
+        "#MagSafeAnimation",
+        "#iPhone18Pro",
+        "#iPhone18ProMax"
+       ]
+      },
+      {
+       "topik": "Pemanfaatan Fitur Kamera 48MP dan Dynamic Island untuk Alur Kerja Kreator",
+       "produk": "iPhone 15 / 15 Plus second",
+       "tiktok": "Mau alur kerja ngonten kamu lebih praktis? Kamu bisa mempertimbangkan iPhone 15 / 15 Plus second untuk mendukung kebutuhan produksi videomu. Cek stok unit second ini di keranjang kuning ya!",
+       "threads": "Kebutuhan alur kerja kreator memang butuh perangkat yang sesuai. Kalau lagi cari opsi perangkat bekas, iPhone 15 / 15 Plus second bisa masuk daftar incaranmu. Cek di sini (link afiliasi)",
+       "facebook": "Bagi para pembuat konten, kenyamanan alur kerja perekaman hingga transfer berkas merupakan pertimbangan utama. Perangkat iPhone 15 / 15 Plus second menjadi salah satu opsi unit bekas yang dapat dipertimbangkan untuk mendukung aktivitas kreatif harian kamu.",
+       "hashtag": [
+        "#iPhone15",
+        "#iPhone15Plus",
+        "#iPhoneSecond",
+        "#HPBekas"
+       ]
+      },
+      {
+       "topik": "Mobilitas Perekaman Video Outdoor Tanpa Gangguan Kabel Menjuntai",
+       "produk": "Power bank wireless RAPAtech 10.000mAh Qi2.2 35W",
+       "tiktok": "Lagi asyik live streaming outdoor tapi tangan ribet gara-gara kabel daya menjuntai? Solusinya bisa pakai Power bank wireless RAPAtech 10.000mAh Qi2.2 35W tanpa repot kabel. Klik keranjang kuning buat checkout!",
+       "threads": "Aktivitas perekaman video di luar ruangan memang lebih nyaman tanpa gangguan kabel. Power bank wireless RAPAtech 10.000mAh Qi2.2 35W ini siap menemani mobilitas outdoor kamu. Info lengkap ada di (link afiliasi)",
+       "facebook": "Perekaman video atau live streaming di luar ruangan membutuhkan keleluasaan gerak tangan. Kehadiran Power bank wireless RAPAtech 10.000mAh Qi2.2 35W memberikan kemudahan pengisian daya nirkabel dengan kapasitas 10.000mAh dan daya 35W standar Qi2.2 untuk mendukung mobilitas kamu.",
+       "hashtag": [
+        "#PowerBankWireless",
+        "#RAPAtech",
+        "#PowerBank10000mAh",
+        "#Qi22"
+       ]
+      },
+      {
+       "topik": "Kelancaran Pemrosesan Perekaman 5G dan Manajemen Memori Lapangan",
+       "produk": "VIVO V70 5G 8GB/256GB",
+       "tiktok": "Sering sewot sendiri gara-gara aplikasi edit video mendadak closed pas proses render? Saatnya lirik VIVO V70 5G 8GB/256GB untuk kelancaran pemrosesan video dan memori lega! Buruan cek keranjang kuning!",
+       "threads": "Kendala memori penuh atau aplikasi terhenti saat pengolahan berkas video memang menyita waktu. VIVO V70 5G 8GB/256GB hadir sebagai opsi perangkat pintar dengan kapasitas RAM 8GB dan memori 256GB. Cek selengkapnya (link afiliasi)",
+       "facebook": "Pemrosesan video berukuran besar dan aktivitas perekaman jaringan 5G membutuhkan kapasitas memori serta performa sistem yang memadai. VIVO V70 5G 8GB/256GB menyediakan dukungan jaringan 5G beserta kombinasi memori 8GB/256GB untuk mendukung manajemen berkas di lapangan.",
+       "hashtag": [
+        "#VIVOV705G",
+        "#VIVOV70",
+        "#HP5G",
+        "#VIVO"
+       ]
+      }
+     ]
+    }
+   },
+   "rahma": {
+    "nama": "Rahma",
+    "divisi": "Sekretariat",
+    "peran": "Sekretaris CEO",
+    "hasil": {
+     "laporan_ceo": "Selamat malam Pak Gembi. Laporan malam ini menunjukkan seluruh tim bekerja optimal: Gendol (trend hunter), Paero (naskah), Bonyek (editor video), Botak (riset produk), dan Mahim (caption) semuanya telah menyelesaikan tugas 100%. Tidak ada pekerjaan yang gagal atau tertunda. Semua draf konten lokal (affiliate) dan internasional (Shorts) sudah siap Bapak tinjau.",
+     "perlu_dicek": [
+      "Kesesuaian visual dan efek suara untuk materi Shorts Inggris dengan hook: 'If you hear static at 3:33 AM, do NOT tune in.'",
+      "Persetujuan final untuk 5 naskah caption affiliate lokal sebelum dimasukkan ke jadwal rilis.",
+      "Penetapan tautan produk affiliate yang akan disematkan pada masing-masing postingan."
+     ],
+     "antrean": [
+      {
+       "hari": "Hari 1",
+       "jam_wib": "12:00 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Efisiensi Suhu Pengisian Daya Cepat Saat Persiapan Pagi Hari",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 1",
+       "jam_wib": "21:00 WIB",
+       "platform": "YouTube Shorts (US/EU)",
+       "isi": "Hook: If you hear static at 3:33 AM, do NOT tune in.",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "12:30 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Integrasi Animasi Pop-Up MagSafe dengan Proteksi Bahan Silikon Modis",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "19:00 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Pemanfaatan Fitur Kamera 48MP dan Dynamic Island untuk Alur Kerja Kreator",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "12:00 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Mobilitas Perekaman Video Outdoor Tanpa Gangguan Kabel Menjuntai",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "19:30 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Kelancaran Pemrosesan Perekaman 5G dan Manajemen Memori Lapangan",
+       "status": "nunggu persetujuan CEO"
+      }
+     ]
+    }
+   }
+  },
+  "log": [
+   "Gendol trend hunter selesai",
+   "Paero naskah selesai",
+   "Bonyek editor video selesai",
+   "Botak riset produk selesai",
+   "Mahim caption selesai",
+   "Rahma sekretaris ceo selesai"
+  ],
+  "error": null
+ },
+ {
   "tanggal": "2026-11-30",
   "jam": "15:00 WIB",
   "status": "sebagian",
@@ -1666,282 +1989,5 @@
    "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
   ],
   "error": "2 agent gagal: semua model gagal; terakhir: TimeoutError (gemini-3.5-flash): The read operation timed out"
- },
- {
-  "tanggal": "2026-11-24",
-  "jam": "03:59 WIB",
-  "status": "sebagian",
-  "model": "gemini-3.6-flash",
-  "agents": {
-   "gendol": {
-    "nama": "Gendol",
-    "divisi": "Shorts & Editor",
-    "peran": "Trend hunter",
-    "catatan": "12 judul terbaca dari RSS",
-    "hasil": {
-     "ide": [
-      {
-       "judul_kerja": "Micro-Horror Drama: The Whispering Well of 1920",
-       "sudut": "Format mikro-drama horor atmosferik 60 detik yang memanfaatkan potongan foto arsip vintage, animasi gerak halus, dan narasi bahasa Inggris bernuansa mencekam tanpa memperlihatkan wajah.",
-       "kenapa_nonton": "Mengambil tren 'Microdramas on YouTube Shorts' dari berita minggu ini, mengemas cerita horor sejarah singkat yang membuat penonton penasaran dan ingin menonton episode lanjutannya.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "3 AM Ambient Lore: The Lost Radio Frequency of Station 7",
-       "sudut": "Pengalaman audio-visual atmosferik horor murni, menampilkan animasi loop sinematik TV analog tua di tengah hutan malam hari dengan perpaduan suara ambient hujan, radio static, dan narasi kisah misteri singkat.",
-       "kenapa_nonton": "Menyasar penikmat audio ambience dan creepy aesthetic di luar negeri; format loop yang mulus terbukti efektif menaikkan retensi penonton Shorts.",
-       "sumber": "lab"
-      },
-      {
-       "judul_kerja": "Real Dark History: The Dancing Plague of 1518",
-       "sudut": "Kisah nyata sejarah kelam yang dikemas ala dokumenter horor singkat menggunakan lukisan klasik yang didigitalkan (pan-and-scan), efek suara atmosferik, dan narasi cerita sejarah misterius.",
-       "kenapa_nonton": "Merujuk pada tren perubahan durasi dan kebiasaan penonton yang menyukai konten fakta sejarah bernuansa misteri tanpa perlu interaksi wajah pembuat konten.",
-       "sumber": "berita"
-      }
-     ]
-    }
-   },
-   "paero": {
-    "nama": "Paero",
-    "divisi": "Shorts & Editor",
-    "peran": "Naskah",
-    "hasil": {
-     "hook": "In 1920, an entire village disappeared... leaving only a whispering well.",
-     "naskah": [
-      {
-       "detik": "0-3",
-       "narasi": "In 1920, an entire village disappeared... leaving only a whispering well.",
-       "teks_layar": "[Top frame: small text 'by Agung'] [Glitch & Fade In Animation] 1920: The Vanishing Village"
-      },
-      {
-       "detik": "3-10",
-       "narasi": "Locals claimed the well didn't hold water. It held voices of the forgotten.",
-       "teks_layar": "[Top frame: small text 'by Agung'] [Typewriter Animation] It didn't hold water..."
-      },
-      {
-       "detik": "10-18",
-       "narasi": "When young Clara looked inside, she didn't see her reflection.",
-       "teks_layar": "[Top frame: small text 'by Agung'] [Blur Reveal Animation] No reflection in the dark."
-      },
-      {
-       "detik": "18-28",
-       "narasi": "Instead, hands reached out from the deep, whispering a secret name she had never told a living soul.",
-       "teks_layar": "[Top frame: small text 'by Agung'] [Creepy Flicker & Shake Animation] IT KNEW HER NAME."
-      },
-      {
-       "detik": "28-35",
-       "narasi": "By morning, Clara was gone. Only her small shoes remained at the edge... facing down into the abyss.",
-       "teks_layar": "[Top frame: small text 'by Agung'] [Slow Dissolve Animation] Left facing downward..."
-      },
-      {
-       "detik": "35-40",
-       "narasi": "If a dark well whispered your secret name... would you dare to look inside?",
-       "teks_layar": "[Top frame: small text 'by Agung'] [Pulse & Glow Text Animation] Would you look inside?"
-      }
-     ],
-     "cta": "If a dark well whispered your secret name... would you dare to look inside?",
-     "durasi_detik": 40
-    }
-   },
-   "bonyek": {
-    "nama": "Bonyek",
-    "divisi": "Shorts & Editor",
-    "peran": "Editor video",
-    "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
-   },
-   "botak": {
-    "nama": "Botak",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Riset produk",
-    "catatan": "12 judul berita, 5 produk afiliasi terdaftar",
-    "hasil": {
-     "ide": [
-      {
-       "topik": "Bahaya Fluktuasi Arus Colokan Mobil dan Solusi Charger GaN 60W Stabil",
-       "masalah_penonton": "Sering ngecas HP di colokan lighter mobil yang arusnya tidak stabil sehingga merusak kesehatan baterai HP.",
-       "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
-       "hook": "Stop ngecas HP langsung di colokan mobil kalau gak mau battery health kamu terjun bebas!",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Penyebab Kabel Rusak dan iPhone Lama Panas Akibat Charger Non-Sertifikasi",
-       "masalah_penonton": "Menggunakan kepala charger dan kabel abal-abal pada iPhone seri lama yang membuat suhu HP melonjak dan kabel mudah terkoyak.",
-       "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
-       "hook": "Sering ngalamin kabel charger cepet kelupas dan HP mendadak panas banget pas dicolok?",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Visualisasi Status Pengisian Daya untuk Mencegah Kebiasaan Overcharging Ditinggal Tidur",
-       "masalah_penonton": "Khawatir daya listrik terus mengalir berlebihan saat HP ditinggal ngecas semalaman tanpa ada indikator visual penanda arus penuh.",
-       "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
-       "hook": "Gimana caranya tahu charger kamu udah selesai ngisi tanpa perlu bolak-balik nyalain layar HP?",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Overheating Kepala Charger Akibat Pengisian Daya Tinggi Tanpa Fitur Pendingin Pasif",
-       "masalah_penonton": "Kepala adapter terasa sangat panas seperti setrikaan saat menyalurkan daya besar 45W secara terus-menerus.",
-       "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
-       "hook": "Pernah gak ngerasa kepala charger kamu panasnya udah ekstrem banget pas lagi pengisian cepat?",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Mendiagnosa Fast Charging yang Tidak Aktif Akibat Malfungsi Protokol Daya",
-       "masalah_penonton": "Bingung kenapa pengisian daya terasa lambat padahal sudah menggunakan adaptor fast charging, tanpa tahu berapa watt riil yang masuk.",
-       "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
-       "hook": "Fast charging kamu tiba-tiba berubah jadi lambat padahal HP dan kabelnya udah mendukung?",
-       "sumber": "berita"
-      }
-     ]
-    }
-   },
-   "mahim": {
-    "nama": "Mahim",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Caption",
-    "hasil": {
-     "paket": [
-      {
-       "topik": "Bahaya Fluktuasi Arus Colokan Mobil dan Solusi Charger GaN 60W Stabil",
-       "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
-       "tiktok": "Stop ngecas HP langsung di colokan mobil kalau gak mau battery health kamu terjun bebas! Arus colokan mobil itu sering gak stabil dan riskan merusak komponen baterai. Biar aman, pakai Charger GaN 60W RAPAtech ION PRO yang punya daya stabil untuk fast charging iPhone dan Samsung kamu. Buruan amankan di keranjang kuning!",
-       "threads": "Jujur deh, siapa yang masih sering colok kabel casan langsung ke lighter mobil tanpa adapter berkualitas? Pantesan aja kesehatan baterai HP cepet drop. Sekarang gua beralih ke RAPAtech ION PRO 60W GaN, pengisian daya jadi jauh lebih stabil dan nggak bikin HP panas berlebih selama perjalanan.",
-       "facebook": "Pernah mikir gak kenapa kesehatan baterai smartphone kamu makin hari makin cepat berkurang? Salah satu penyebab tersembunyi yang sering diabaikan adalah kebiasaan mengecas di colokan mobil. Arus kelistrikan kendaraan tergolong fluktuatif sehingga bisa memberi tekanan berlebih pada komponen baterai.\n\nUntuk menjaga keawetan gadget kesayangan, kamu butuh pengaman ekstra seperti Charger GaN 60W RAPAtech ION PRO. Dilengkapi teknologi GaN mutakhir, adapter ini mampu menstabilkan arus output hingga 60W sehingga aman untuk fast charging iPhone maupun Samsung kamu selama berkendara. Lindungi baterai HP kamu mulai dari sekarang!",
-       "hashtag": [
-        "#ChargerMobil",
-        "#RAPAtech",
-        "#GaNCharger",
-        "#TipsGadget",
-        "#FastCharging"
-       ]
-      },
-      {
-       "topik": "Penyebab Kabel Rusak dan iPhone Lama Panas Akibat Charger Non-Sertifikasi",
-       "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
-       "tiktok": "Sering ngalamin kabel charger cepet kelupas dan HP mendadak panas banget pas dicolok? Itu tanda kamu pakai charger abal-abal! Beralih ke Charger UGREEN 20W GaN MFi Type-C ke Lightning. Dijamin aman buat iPhone lama kamu dan gak bikin panas berlebih. Cek keranjang kuning sekarang ya!",
-       "threads": "Bahaya banget kalau masih bertahan pakai kepala charger dan kabel abal-abal cuma gara-gara murah. HP panasnya udah kayak setrikaan, ujung kabelnya baru sebulan udah terkoyak. Akhirnya ganti ke UGREEN 20W GaN MFi, beda banget rasanya. Pengisian stabil dan kabelnya kokoh.",
-       "facebook": "Mengapa iPhone lama kamu terasa sangat panas saat diisi daya? Atau kabel pengisi daya kamu sering sekali terkelupas di bagian ujungnya? Penyebab utamanya adalah penggunaan kepala charger dan kabel abal-abal yang belum bersertifikasi resmi.\n\nPenggunaan aksesoris tanpa sertifikasi tidak hanya merusak fisik kabel, tetapi juga berpotensi merusak chipset pengisian daya pada HP. Solusi terbaiknya adalah beralih ke Charger UGREEN 20W GaN MFi Type-C ke Lightning. Dilengkapi teknologi GaN yang efisien dan sertifikasi MFi resmi, proses pengisian daya iPhone lama kamu jadi lebih dingin, stabil, dan awet.",
-       "hashtag": [
-        "#UGREEN",
-        "#MFiCertified",
-        "#iPhoneTips",
-        "#ChargeriPhone",
-        "#GaNTechnology"
-       ]
-      },
-      {
-       "topik": "Visualisasi Status Pengisian Daya untuk Mencegah Kebiasaan Overcharging Ditinggal Tidur",
-       "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
-       "tiktok": "Gimana caranya tahu charger kamu udah selesai ngisi tanpa perlu bolak-balik nyalain layar HP? Pakai Charger TORRAS Big Eye 60W! Ada layar ekspresi wajah lucu yang ngasih tahu status daya HP kamu. Nggak perlu cemas overcharging pas ditinggal tidur semalaman. Klik keranjang kuning sekarang!",
-       "threads": "Kebiasaan ngecas HP ditinggal tidur emang bikin khawatir overcharging ya. Tapi charger TORRAS Big Eye 60W ini lucu banget, ada indikator ekspresi wajah yang berubah pas baterai penuh. Jadi gak perlu repot nyalain layar HP cuma buat cek status baterai.",
-       "facebook": "Kebiasaan mengecas smartphone semalaman sambil ditinggal tidur sering kali menimbulkan rasa khawatir akan bahaya overcharging dan arus berlebih. Apalagi jika kita malas untuk terus-menerus mengecek layar HP hanya untuk memastikan apakah baterai sudah penuh.\n\nKini ada cara yang lebih praktis untuk memantau pengisian daya. Charger TORRAS Big Eye 60W hadir dengan layar ekspresi wajah unik yang memberikan petunjuk visual langsung mengenai status pengisian. Selain mendukung daya hingga 60W, visualisasinya membantu kamu mengetahui kondisi pengisian secara instant. Mengecas jadi lebih tenang sepanjang malam!",
-       "hashtag": [
-        "#TORRAS",
-        "#BigEye60W",
-        "#ChargerUnik",
-        "#OverchargingProtection",
-        "#TechGadgets"
-       ]
-      },
-      {
-       "topik": "Overheating Kepala Charger Akibat Pengisian Daya Tinggi Tanpa Fitur Pendingin Pasif",
-       "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
-       "tiktok": "Pernah gak ngerasa kepala charger kamu panasnya udah ekstrem banget pas lagi pengisian cepat? Bahaya lho kalau dibiarin berlarut-larut! Solusinya ganti ke Charger GaN 45W RAPAtech ION. Udah ada fitur pendingin pasif dan layar daya real-time. Pengisian aman dan tenang, checkout di keranjang kuning!",
-       "threads": "Seram banget gak sih kalau nemu kepala casan yang panasnya nyengat banget pas lagi fast charging 45W? Makanya gua cari yang ada sistem pendingin pasifnya, ketemu Charger GaN 45W RAPAtech ION. Ada layar watt-nya juga, jadi tahu persis daya yang masuk tanpa worry overheating.",
-       "facebook": "Fenomena adapter pengisi daya yang terasa sangat panas saat menyalurkan daya besar adalah masalah yang sering ditemui. Pengisian daya tinggi tanpa sistem pelepas panas yang baik bisa memperpendek umur adapter dan merusak komponen di dalamnya.\n\nUntuk mengatasi masalah ini, Charger GaN 45W RAPAtech ION dirancang khusus dengan fitur pendingin pasif untuk meredam suhu panas secara efektif. Tidak hanya itu, terpasang juga layar digital yang menampilkan besaran daya secara akurat. Pengisian daya tinggi 45W kini tetap aman, dingin, dan terpantau jelas.",
-       "hashtag": [
-        "#RAPAtech",
-        "#ChargerGaN",
-        "#CoolingTechnology",
-        "#FastCharging45W",
-        "#AksesorisHP"
-       ]
-      },
-      {
-       "topik": "Mendiagnosa Fast Charging yang Tidak Aktif Akibat Malfungsi Protokol Daya",
-       "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
-       "tiktok": "Fast charging kamu tiba-tiba berubah jadi lambat padahal HP dan kabelnya udah mendukung? Jangan bingung dulu! Pakai Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif. Kamu bisa langsung pantau output watt riil secara akurat. Yuk amankan produknya di keranjang kuning!",
-       "threads": "Kadang kesel banget kalau merasa ngecas kok lama banget padahal klaimnya fast charging. Ternyata protokol dayanya gak berjalan optimal. Untung pakai TORRAS FlashEyes GaN 45W, dari layarnya kelihatan riil berapa watt yang masuk. Gak ada lagi tebak-tebakan daya lambat.",
-       "facebook": "Apakah kamu pernah merasa pengisian daya smartphone kamu berjalan sangat lambat, padahal sudah menggunakan adaptor dan kabel yang mendukung pengisian cepat? Masalah ini sering kali disebabkan oleh malfungsi protokol daya atau ketidaksesuaian penyaluran arus.\n\nTanpa indikator yang jelas, kamu tidak akan tahu berapa watt riil yang benar-benar masuk ke HP. Solusi terbaik untuk mendiagnosis hal ini adalah Charger TORRAS FlashEyes GaN 45W. Dilengkapi dengan layar digital interaktif, kamu dapat melihat angka watt aktual secara real-time. Teknologi GaN 45W memastikan pengisian daya berjalan optimal dan transparan!",
-       "hashtag": [
-        "#TORRASFlashEyes",
-        "#GaN45W",
-        "#FastChargingInfo",
-        "#LayarDigital",
-        "#GadgetReview"
-       ]
-      }
-     ]
-    }
-   },
-   "rahma": {
-    "nama": "Rahma",
-    "divisi": "Sekretariat",
-    "peran": "Sekretaris CEO",
-    "hasil": {
-     "laporan_ceo": "Selamat malam Bos Gembi. Berikut laporan pekerjaan tim malam ini: Gendol (trend hunter), Paero (naskah), Botak (riset produk), dan Mahim (caption) telah menyelesaikan tugasnya. Namun, Bonyek mengalami kegagalan pada semua model dengan error terakhir HTTP 503 (gemini-3.5-flash). Antrean jadwal posting 3 hari ke depan sudah saya susun untuk ditinjau.",
-     "perlu_dicek": [
-      "Kendala teknis Bonyek (HTTP 503 - gemini-3.5-flash)",
-      "Draft naskah Shorts Inggris ('In 1920, an entire village disappeared...')",
-      "5 opsi caption produk affiliate buatan Mahim"
-     ],
-     "antrean": [
-      {
-       "hari": "Hari 1",
-       "jam_wib": "12:00 WIB",
-       "platform": "TikTok / Shopee Video (Affiliate)",
-       "isi": "Bahaya Fluktuasi Arus Colokan Mobil dan Solusi Charger GaN 60W Stabil",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "19:00 WIB",
-       "platform": "Instagram Reels (Affiliate)",
-       "isi": "Penyebab Kabel Rusak dan iPhone Lama Panas Akibat Charger Non-Sertifikasi",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "21:00 WIB",
-       "platform": "YouTube Shorts (US/EU)",
-       "isi": "Hook: In 1920, an entire village disappeared... leaving only a whispering well.",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "12:30 WIB",
-       "platform": "TikTok / Shopee Video (Affiliate)",
-       "isi": "Visualisasi Status Pengisian Daya untuk Mencegah Kebiasaan Overcharging Ditinggal Tidur",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "19:30 WIB",
-       "platform": "Instagram Reels (Affiliate)",
-       "isi": "Overheating Kepala Charger Akibat Pengisian Daya Tinggi Tanpa Fitur Pendingin Pasif",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 3",
-       "jam_wib": "19:00 WIB",
-       "platform": "TikTok / IG Reels (Affiliate)",
-       "isi": "Mendiagnosa Fast Charging yang Tidak Aktif Akibat Malfungsi Protokol Daya",
-       "status": "nunggu persetujuan CEO"
-      }
-     ]
-    }
-   }
-  },
-  "log": [
-   "Gendol trend hunter selesai",
-   "Paero naskah selesai",
-   "Bonyek gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
-   "Botak riset produk selesai",
-   "Mahim caption selesai",
-   "Rahma sekretaris ceo selesai"
-  ],
-  "error": "1 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
  }
 ]
