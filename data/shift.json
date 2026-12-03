@@ -1,6 +1,6 @@
 {
  "tanggal": "2026-12-03",
- "jam": "15:00 WIB",
+ "jam": "19:00 WIB",
  "status": "gagal",
  "model": "gemini-3.8-flash",
  "agents": {
@@ -19,18 +19,18 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
    },
-   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   },
   "bonyek": {
    "nama": "Bonyek",
    "divisi": "Shorts & Editor",
    "peran": "Editor video",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
    },
-   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   },
   "botak": {
    "nama": "Botak",
@@ -56,18 +56,18 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
    },
-   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   }
  },
  "log": [
   "Gendol gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
-  "Paero gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
-  "Bonyek gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Paero gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+  "Bonyek gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
   "Botak gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
   "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
-  "Rahma gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+  "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
  ],
  "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
 }
