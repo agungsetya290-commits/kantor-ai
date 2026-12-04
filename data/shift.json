@@ -1,8 +1,8 @@
 {
- "tanggal": "2026-12-03",
- "jam": "23:00 WIB",
+ "tanggal": "2026-12-04",
+ "jam": "07:00 WIB",
  "status": "sebagian",
- "model": "gemini-3.5-flash",
+ "model": "gemini-3.8-flash",
  "agents": {
   "gendol": {
    "nama": "Gendol",
@@ -12,21 +12,21 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "The Forgotten 1918 Ghost Ship of Lake Michigan",
-      "sudut": "Micro-drama sejarah singkat berformat 9:16 menggunakan foto arsip vintage yang dianimasikan halus, efek suara angin liar, dan narasi bahasa Inggris yang kelam (faceless voiceover). Memanfaatkan tren mikro-drama & komodifikasi konten sejarah singkat.",
-      "kenapa_nonton": "Menyajikan misteri nyata bernuansa horor sejarah dengan tempo cepat namun atmosferik, langsung memikat penonton luar negeri penikmat urban legend/sejarah kelam.",
+      "judul_kerja": "The Fire Lookout: Shift 3",
+      "sudut": "Microdrama horor atmosferik berformat rekaman radio vintage (analog audio) tahun 1970-an tentang penjaga menara hutan yang mendengar suara langkah di atas atap saat badai salju. Faceless, hanya menampilkan visual kabut, siluet pinus, dan transkrip teletype berkedip.",
+      "kenapa_nonton": "Memanfaatkan tren microdrama YouTube 2026; penonton global sangat terikat pada narasi horor episodik berbasis audio imersif tanpa perlu visual wajah.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "3 A.M. Abandoned Victorian Asylum Ambience & Dark History",
-      "sudut": "Menggabungkan audio ambience binaural yang mencekam (suara hujan & gema lorong kosong) dengan visual cinematic footage tanpa wajah, menyelipkan 3 fakta sejarah paling mengerikan tentang suaka era Victoria.",
-      "kenapa_nonton": "Memenuhi tren ceruk budaya spesifik (niche feed) yang mengawinkan relaksasi ambience gelap dengan rasa penasaran pada horor sejarah nyata.",
+      "judul_kerja": "The 1987 Broadcast Nobody Can Explain",
+      "sudut": "Kisah sejarah kelam/aneh seputar fenomena siaran bajakan masa lalu (monoculture broadcast hijacking). Menampilkan visual distorsi CRT TV, rekaman arsip monokrom, dan narasi dingin tentang malam ketika ribuan rumah menerima sinyal misterius yang sama.",
+      "kenapa_nonton": "Tren 'monoculture' dan nostalgia media analog sedang dicari penonton luar; menyajikan rasa ngeri kolektif yang nyata lewat arsip sejarah.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "The Curse of the Paris Catacombs: Lost Tape 1993",
-      "sudut": "Pendekatan found-footage gaya VHS era 90-an tanpa penampakan wajah host, menceritakan rekaman penjelajah yang hilang di Katakombe Paris beriringan dengan latar belakang sejarah lorong tulang tersebut.",
-      "kenapa_nonton": "Estetika VHS retro dan storytelling bertekanan tinggi memicu ketakutan claustrophobic secara instan serta dorongan membagikan video di kolom komentar.",
+      "judul_kerja": "Why Medieval Bells Kept Ringing in the Empty Forest",
+      "sudut": "Eksplorasi ambience sejarah gelap tentang desa terkutuk abad ke-14 yang mengunci gerbangnya sendiri karena wabah. Visual slow pan reruntuhan batu berlapis lumut, suara dentang lonceng sayup di tengah hujan deras, tanpa jumpscare.",
+      "kenapa_nonton": "Audiens internasional menyukai 'slow-burn dark history' yang memadukan ASMR ambient menenangkan dengan cerita misteri sejarah yang mencekam.",
       "sumber": "lab"
      }
     ]
@@ -37,18 +37,115 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-   },
-   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    "hook": "Shift 3, 02:14 AM. Something just stepped onto the roof.",
+    "naskah": [
+     {
+      "detik": "0-3",
+      "narasi": "Shift 3, 02:14 AM. Something just stepped onto the roof.",
+      "teks_layar": "[Atas: 'by Agung' - Static subtle] | [Efek Teletype Glitch] LOG 02:14 AM: MOVEMENT ON ROOF"
+     },
+     {
+      "detik": "3-9",
+      "narasi": "The blizzard is howling at sixty miles an hour, but those footsteps... they're slow. Heavy. Deliberate.",
+      "teks_layar": "[Atas: 'by Agung' - Static subtle] | [Efek Analog CRT Flicker] BLIZZARD 60 MPH // FOOTSTEPS DETECTED"
+     },
+     {
+      "detik": "9-16",
+      "narasi": "I grabbed the emergency radio. No signal. Just static... and a faint breathing coming through the speaker.",
+      "teks_layar": "[Atas: 'by Agung' - Static subtle] | [Efek Text Typewriter Wave] RADIO FREQUENCY: DEAD / BREATHING AUDIBLE"
+     },
+     {
+      "detik": "16-24",
+      "narasi": "I stared up at the ceiling hatch. The heavy iron deadbolts are slowly turning... from the outside.",
+      "teks_layar": "[Atas: 'by Agung' - Static subtle] | [Efek Shake & Red Glow] WARNING: CEILING HATCH UNLOCKING"
+     },
+     {
+      "detik": "24-33",
+      "narasi": "Three heavy thuds right above my head. The air in this cabin just dropped to absolute freezing.",
+      "teks_layar": "[Atas: 'by Agung' - Static subtle] | [Efek Frost Dissolve] TEMPERATURE DROPPING // CRITICAL"
+     },
+     {
+      "detik": "33-40",
+      "narasi": "The hatch is lifting. If anyone finds this audio tape... do not take the night shift at Lookout 4.",
+      "teks_layar": "[Atas: 'by Agung' - Static subtle] | [Efek Signal Glitch Out] TRANSMISSION ENDING // DO NOT ANSWER SHIFT 4"
+     },
+     {
+      "detik": "40-42",
+      "narasi": "If you heard heavy footsteps above your ceiling right now, would you look up?",
+      "teks_layar": "[Atas: 'by Agung' - Static subtle] | [Efek Pulse Blink] WOULD YOU LOOK UP?"
+     }
+    ],
+    "cta": "If you heard heavy footsteps above your ceiling right now, would you look up?",
+    "durasi_detik": 42
+   }
   },
   "bonyek": {
    "nama": "Bonyek",
    "divisi": "Shorts & Editor",
    "peran": "Editor video",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-   },
-   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    "shot": [
+     {
+      "detik": "0-3",
+      "visual": "POV kamera gemetar di dalam kabin pos penjagaan remang-remang, sudut pandang mengarah ke langit-langit kayu.",
+      "teks": "LOG 02:14 AM: MOVEMENT ON ROOF",
+      "animasi_teks": "Teletype Glitch (Durasi: 0.5s masuk, 0.3s keluar)",
+      "transisi": "Cut to / Glitch Flash",
+      "sfx": "Suara derak berat langkah kaki di atap kayu dan static radio tipis"
+     },
+     {
+      "detik": "3-9",
+      "visual": "Close-up jendela kabin berembun es dengan badai salju hebat di luar, kilatan petir gelap samar-samar.",
+      "teks": "BLIZZARD 60 MPH // FOOTSTEPS DETECTED",
+      "animasi_teks": "Analog CRT Flicker (Durasi: 0.8s masuk, 0.5s keluar)",
+      "transisi": "Whip Zoom Out",
+      "sfx": "Deru angin kencang 60mph bercampur hentakan langkah berat berulang"
+     },
+     {
+      "detik": "9-16",
+      "visual": "Tangan gemetar memegang radio komunikasi darurat tua, indikator sinyal menunjukkan angka nol.",
+      "teks": "RADIO FREQUENCY: DEAD / BREATHING AUDIBLE",
+      "animasi_teks": "Text Typewriter Wave (Durasi: 1.0s masuk, 0.4s keluar)",
+      "transisi": "Zoom Blur",
+      "sfx": "Desis static radio keras mendadak berubah jadi suara nafas berat dan dingin"
+     },
+     {
+      "detik": "16-24",
+      "visual": "Low-angle shot ke pintu besi atap (ceiling hatch). Grendel besi tua berputar lambat dari arah luar secara otomatis.",
+      "teks": "WARNING: CEILING HATCH UNLOCKING",
+      "animasi_teks": "Shake & Red Glow (Durasi: 0.5s masuk, pulse 2.0s, 0.5s keluar)",
+      "transisi": "Camera Shake Flash",
+      "sfx": "Suara gesekan besi berkarat berputar berat dan dentuman logam"
+     },
+     {
+      "detik": "24-33",
+      "visual": "Atap kayu bergetar hebat membuang debu, embun nafas membeku membentang melintasi lensa kamera.",
+      "teks": "TEMPERATURE DROPPING // CRITICAL",
+      "animasi_teks": "Frost Dissolve (Durasi: 1.2s masuk, 0.5s keluar)",
+      "transisi": "Directional Blur Down",
+      "sfx": "3 kali hantaman keras THUD-THUD-THUD di atap diikuti sound sub-bass drop"
+     },
+     {
+      "detik": "33-40",
+      "visual": "Pintu atap terangkat perlahan menciptakan celah hitam pekat dengan kegelapan mencekam.",
+      "teks": "TRANSMISSION ENDING // DO NOT ANSWER SHIFT 4",
+      "animasi_teks": "Signal Glitch Out (Durasi: 0.5s masuk, rapid glitch exit)",
+      "transisi": "Fade to Black",
+      "sfx": "Engsel pintu terbuka nyaring, desihan mengerikan, sinyal radio terputus total"
+     },
+     {
+      "detik": "40-42",
+      "visual": "Layar hitam polos dengan tekstur noise halus dan siluet mata menyala samar di tengah.",
+      "teks": "WOULD YOU LOOK UP?",
+      "animasi_teks": "Pulse Blink (Durasi: 0.3s masuk, pulse 1.5s berturut-turut)",
+      "transisi": "Hard Cut to Black",
+      "sfx": "Detak jantung tunggal yang sangat keras (Heartbeat Stinger)"
+     }
+    ],
+    "musik": "Dark Ambient Horror Drone dengan Low Sub-Bass Frequency konstan dari detik 00:00 sampai 00:42.",
+    "safe_area": "Format vertikal 9:16 (TikTok/Reels/Shorts). Semua teks utama diletakkan di tengah bawah (margin aman 20% dari tepi bawah dan samping).",
+    "by_agung": "Posisi teks 'by Agung' berada di bagian atas tengah frame (Top-Center), ukuran font 12pt sans-serif semi-transparent opacity 70%, statis sepanjang video (00:00 - 00:42)."
+   }
   },
   "botak": {
    "nama": "Botak",
@@ -81,11 +178,11 @@
  },
  "log": [
   "Gendol trend hunter selesai",
-  "Paero gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-  "Bonyek gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+  "Paero naskah selesai",
+  "Bonyek editor video selesai",
   "Botak gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
   "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
   "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
  ],
- "error": "5 agent gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+ "error": "3 agent gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
 }
