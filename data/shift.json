@@ -1,5 +1,5 @@
 {
- "tanggal": "2026-12-04",
+ "tanggal": "2026-12-05",
  "jam": "15:00 WIB",
  "status": "selesai",
  "model": "gemini-3.6-flash",
@@ -12,22 +12,22 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "The 60-Second Haunted Manor: The Unseen Guest",
-      "sudut": "Pendekatan mikro-drama horor atmosferik tanpa wajah, mengaitkan tren 'microdramas' dengan gambar arsip tua bergerak, visual POV gelap, dan narasi bahasa Inggris berbisik.",
-      "kenapa_nonton": "Menyajikan sensasi horor instan yang padat suasana (atmospheric tension) dalam format ringkas tanpa buang waktu, cocok untuk audiens global pencinta mikro-storytelling.",
+      "judul_kerja": "60-Second Micro-Horror: The Ghost Train of 1912",
+      "sudut": "Micro-drama horor atmosferik format POV (tanpa wajah) tentang legenda stasiun berhantu, mengadaptasi tren 'Microdramas' dan 'YouTubers Took Over Horror' dengan narasi bahasa Inggris yang tegang.",
+      "kenapa_nonton": "Penonton luar negeri menyukai sensasi merinding cepat dengan sound design binaural yang imersif tanpa perlu visual rumit.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "The Night Monoculture Died: The 1938 Broadcast Panic",
-      "sudut": "Sejarah singkat berbasis misteri tentang bagaimana satu siaran radio bisa membuat satu negara panik massal, disampaikan dengan visual audio-spectrum retro, rekaman suara asli, dan ambience radio tua.",
-      "kenapa_nonton": "Mengangkat topik tren 'Is Monoculture Back?' melalui sudut pandang sejarah kelam yang selalu memicu rasa penasaran penonton luar negeri.",
-      "sumber": "berita"
-     },
-     {
-      "judul_kerja": "Liminal Space Ambience: The Elevator That Never Stopped",
-      "sudut": "Eksplorasi ambience horor dan urban legend tempat asing (liminal spaces) mengandalkan efek suara 3D/binaural audio dan footage lorong kosong yang mencekam.",
-      "kenapa_nonton": "Menyasar audiens pencinta konten 'scary ambience' dan 'ASMR gelap' yang ingin merasakan sensasi merinding imersif tanpa perlu visual wajah kreator.",
+      "judul_kerja": "Silent History: The Burning of Alexandria Ambience",
+      "sudut": "Kisah sejarah singkat tentang runtuhnya Perpustakaan Alexandria yang dipadukan dengan visual cinematic faceless dan audio ambience perpustakaan tua berbaur api.",
+      "kenapa_nonton": "Menggabungkan rasa penasaran pada sejarah kuno dengan tren konten ambience yang menenangkan sekaligus tragis bagi penonton global.",
       "sumber": "lab"
+     },
+     {
+      "judul_kerja": "Creepy History: The Real Story Behind Monoculture Myths",
+      "sudut": "Membahas mitos horor sejarah populer di era Victorian yang memicu ketakutan massal, memanfaatkan tren pembahasan 'Monoculture' dengan narasi misterius berbahasa Inggris.",
+      "kenapa_nonton": "Menyajikan sudut pandang unik sejarah horor yang memancing diskusi di kolom komentar penonton internasional.",
+      "sumber": "berita"
      }
     ]
    }
@@ -37,40 +37,45 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "Don't look behind you. You are not alone in this room.",
+    "hook": "If you ever miss the last train at midnight... run.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "Don't look behind you. You are not alone in this room.",
-      "teks_layar": "[Atas: by Agung] | [Teks: DON'T LOOK BEHIND YOU | Efek: Text Glitch Merah Berkedip]"
+      "narasi": "If you ever miss the last train at midnight... run.",
+      "teks_layar": "[Top: by Agung (dim white glow)] [Center: Glitch text pop-in 'NEVER STAY PAST MIDNIGHT']"
      },
      {
-      "detik": "3-10",
-      "narasi": "In 1924, Blackwood Manor was sealed forever after five guests vanished into thin air.",
-      "teks_layar": "[Atas: by Agung] | [Teks: Blackwood Manor, 1924 | Efek: Typewriter pada Tekstur Film Tua]"
+      "detik": "3-9",
+      "narasi": "Because at 12:14 AM, a train with no destination always pulls into Platform 4.",
+      "teks_layar": "[Top: by Agung (dim white glow)] [Center: CRT flicker & tracking expansion '12:14 AM — NO DESTINATION']"
      },
      {
-      "detik": "10-18",
-      "narasi": "No bodies were ever found. Only recorded whispers echoing through these empty halls.",
-      "teks_layar": "[Atas: by Agung] | [Teks: 5 Guests Vanished | Efek: Slow Zoom-In dengan Motion Blur]"
+      "detik": "9-16",
+      "narasi": "The temperature instantly plummets. That thick fog creeping along the rusted rails? It smells like wet dirt and burnt iron.",
+      "teks_layar": "[Top: by Agung (dim white glow)] [Center: Smoke dissolve animation 'FREEZING TEMPERATURE / DECAY']"
      },
      {
-      "detik": "18-26",
-      "narasi": "Listen closely... can you hear the floorboards creaking right behind your back?",
-      "teks_layar": "[Atas: by Agung] | [Teks: Can you hear them? | Efek: Fade-In Pulse Hitam Putih]"
+      "detik": "16-24",
+      "narasi": "Then it arrives. A steel locomotive from 1912, gliding across the rails in absolute, suffocating silence.",
+      "teks_layar": "[Top: by Agung (dim white glow)] [Center: Slow zoom kinetic shake 'THE 1912 PHANTOM EXPRESS']"
      },
      {
-      "detik": "26-34",
-      "narasi": "They say the unseen guest visits anyone who hears this tale after dark.",
-      "teks_layar": "[Atas: by Agung] | [Teks: The Unseen Guest Is Here | Efek: Distorted Camera Shake]"
+      "detik": "24-32",
+      "narasi": "Behind the fogged windows sit dozens of passengers. None of them blink. All of them are staring straight at you.",
+      "teks_layar": "[Top: by Agung (dim white glow)] [Center: Chromatic aberration flicker 'THEY DON'T BLINK']"
      },
      {
-      "detik": "34-40",
-      "narasi": "Did you feel that sudden drop in temperature just now?",
-      "teks_layar": "[Atas: by Agung] | [Teks: Did you feel the cold breath? | Efek: Slow Flicker Slide Up]"
+      "detik": "32-37",
+      "narasi": "The conductor taps on the cold glass, whispering three words: 'One seat left.'",
+      "teks_layar": "[Top: by Agung (dim white glow)] [Center: Blood-red heartbeat glitch ''ONE SEAT LEFT'']"
+     },
+     {
+      "detik": "37-40",
+      "narasi": "If those doors hiss open right now... would you dare step inside?",
+      "teks_layar": "[Top: by Agung (dim white glow)] [Center: Distorted pulse fade-out 'WOULD YOU STEP INSIDE?']"
      }
     ],
-    "cta": "Did you feel that sudden drop in temperature just now?",
+    "cta": "If that door slides open tonight... would you dare step inside?",
     "durasi_detik": 40
    }
   },
@@ -82,56 +87,64 @@
     "shot": [
      {
       "detik": "0-3",
-      "visual": "Ruangan gelap gulita dengan bayangan remang-remang di latar belakang.",
-      "teks": "DON'T LOOK BEHIND YOU",
-      "animasi_teks": "Text Glitch Merah Berkedip (durasi 0.5s, loop berkedip)",
-      "transisi": "Flash Cut to Black",
-      "sfx": "Sub Bass Impact Drop + Horror Glitch SFX"
+      "visual": "Stasiun kereta tua malam hari yang sepi dan remang, lampu peron berkedip-kedip menyeramkan.",
+      "teks": "NEVER STAY PAST MIDNIGHT",
+      "animasi_teks": "Glitch Text Pop-in (Durasi: 0.5s)",
+      "transisi": "Fade to Black (Durasi: 0.3s)",
+      "sfx": "Digital glitch noise + detak jarum jam berulang"
      },
      {
-      "detik": "3-10",
-      "visual": "Foto vintage vintage sepia Blackwood Manor dengan tekstur film tua overlay debu dan goresan.",
-      "teks": "Blackwood Manor, 1924",
-      "animasi_teks": "Typewriter Effect (durasi 2.5s di awal)",
-      "transisi": "Slow Cross Dissolve",
-      "sfx": "Suara ketukan mesin ketik tua + Suara angin sayup-sayup"
+      "detik": "3-9",
+      "visual": "Close-up jam digital stasiun berganti ke 12:14 AM, kamera pan down ke rel Peron 4 yang berkarat.",
+      "teks": "12:14 AM — NO DESTINATION",
+      "animasi_teks": "CRT Flicker & Tracking Expansion (Durasi: 0.8s)",
+      "transisi": "VCR Noise Flash (Durasi: 0.4s)",
+      "sfx": "Dengung mesin rendah + gemuruh roda besi jauh"
      },
      {
-      "detik": "10-18",
-      "visual": "Lorong rumah tua berhantu yang kosong dan berkabut tipis.",
-      "teks": "5 Guests Vanished",
-      "animasi_teks": "Slow Zoom-In dengan Motion Blur (durasi 1.5s masuk)",
-      "transisi": "Camera Zoom In Push",
-      "sfx": "Eerie Whisper Ambient + Creepy String Riser"
+      "detik": "9-16",
+      "visual": "Kabut tebal merayap cepat dari dasar rel, efek embun es membeku di tepi layar video.",
+      "teks": "FREEZING TEMPERATURE / DECAY",
+      "animasi_teks": "Smoke Dissolve In/Out (Durasi: 1.0s)",
+      "transisi": "Fog Dissolve Overlay (Durasi: 0.5s)",
+      "sfx": "Deru angin dingin + desis besi terbakar"
      },
      {
-      "detik": "18-26",
-      "visual": "Close-up lantai kayu tua yang berdebu dengan sudut kamera sangat rendah.",
-      "teks": "Can you hear them?",
-      "animasi_teks": "Fade-In Pulse Hitam Putih (durasi 1s per denyut)",
-      "transisi": "Dip to Black Transition",
-      "sfx": "SFX Kayu Berderit (Floorboards Creaking) dekat earphone"
+      "detik": "16-24",
+      "visual": "Kereta uap besi hitam gaya tahun 1912 meluncur pelan tanpa suara roda dari kegelapan.",
+      "teks": "THE 1912 PHANTOM EXPRESS",
+      "animasi_teks": "Slow Zoom Kinetic Shake (Durasi: 1.2s)",
+      "transisi": "Camera Push-In (Durasi: 0.4s)",
+      "sfx": "Deep bass drop + hening mencekam (ambience silence)"
      },
      {
-      "detik": "26-34",
-      "visual": "Bayangan gelap berbentuk manusia samar-samar muncul di sudut lorong.",
-      "teks": "The Unseen Guest Is Here",
-      "animasi_teks": "Distorted Camera Shake (durasi 0.8s saat teks muncul)",
-      "transisi": "Glitch Distort Transition",
-      "sfx": "Heartbeat Cepat + Scary Metallic Screech"
+      "detik": "24-32",
+      "visual": "Siluet puluhan penumpang di balik jendela berembun, posisi kepala kaku dan mata menatap lurus ke kamera.",
+      "teks": "THEY DON'T BLINK",
+      "animasi_teks": "Chromatic Aberration Flicker (Durasi: 0.6s)",
+      "transisi": "Glitch Flash Cut (Durasi: 0.3s)",
+      "sfx": "Eerie violin drone + reverse cymbal swell"
      },
      {
-      "detik": "34-40",
-      "visual": "Efek hembusan es/kabut dingin menutupi lensa kamera secara bertahap hingga gelap.",
-      "teks": "Did you feel the cold breath?",
-      "animasi_teks": "Slow Flicker Slide Up (durasi 1.2s)",
-      "transisi": "Fade Out to Black",
-      "sfx": "Hembusan Napas Dingin SFX + Low Frequency Drone Fade Out"
+      "detik": "32-37",
+      "visual": "Tangan kondektur berkerut mengetuk kaca jendela berembun dari dalam kereta secara perlahan.",
+      "teks": "ONE SEAT LEFT",
+      "animasi_teks": "Blood-Red Heartbeat Glitch Pulse (Durasi: 0.7s)",
+      "transisi": "Red Tint Flash (Durasi: 0.2s)",
+      "sfx": "Suara ketukan kaca (3x) + bisikan terdistorsi 'One seat left'"
+     },
+     {
+      "detik": "37-40",
+      "visual": "Pintu kereta uap terbuka otomatis dengan tekanan udara mendesis, memperlihatkan lorong dalam yang gelap gulita.",
+      "teks": "WOULD YOU STEP INSIDE?",
+      "animasi_teks": "Distorted Pulse Fade-out (Durasi: 0.8s)",
+      "transisi": "Quick Zoom Fade to Black (Durasi: 0.5s)",
+      "sfx": "Pneumatic door hiss release + cinematic boom stinger"
      }
     ],
-    "musik": "Dark Suspense Horror Ambient Drone (Volume 35%, Pan Left-Right 3D Effect)",
-    "safe_area": "Margin Atas 15% (Bebas UI), Margin Bawah 20% (Bebas Caption/Navigasi)",
-    "by_agung": "Posisi Top-Center, Font Montserrat Semi-Bold 14pt, Warna Putih Opacity 75%, Margin-Top 5%"
+    "musik": "Dark horror ambient synth drone, low-frequency atmospheric tension dengan ritme detak jantung berangsur membesar hingga ketukan akhir.",
+    "safe_area": "Format 9:16 (Shorts/Reels/TikTok), margin aman 10% atas dan bawah, teks utama terpusat horizontal di tengah layar.",
+    "by_agung": "Teks kecil 'by Agung' berada di posisi Top-Center (atas tengah), font sans-serif tipis, warna dim white glow, tayang terus menerus sepanjang durasi video (0-40 detik)."
    }
   },
   "botak": {
@@ -142,38 +155,38 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Alternatif Hiburan Audio Bebas Kuota Internet Saat Darurat Listrik Padam",
-      "masalah_penonton": "Bosan dan terisolasi dari berita luar saat listrik padam atau sinyal internet terputus karena baterai HP hemat kuota",
-      "produk": "Speaker Bluetooth portable GOOJODOQ dengan radio FM",
-      "hook": "HP nggak ada sinyal dan mati lampu? Jangan bikin makin bosan, pakai cara ini buat tetep denger siaran berita!",
-      "sumber": "berita"
-     },
-     {
-      "topik": "Solusi Kepraktisan Kabel Anti-Ruwet dengan Mekanisme Retractable GaN Charger",
-      "masalah_penonton": "Kabel charger yang berantakan dan saling melilit di dalam tas kerja hingga merusak serabut kabel",
-      "produk": "Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17",
-      "hook": "Capek tiap ngeluarin charger dari tas kabelnya selalu melilit kayak benang ruwet?",
+      "topik": "Ketahanan Daya Baterai Berhari-hari untuk Sesi Fokus Kerja Seharian",
+      "masalah_penonton": "Kekesalan akibat harus mengisi daya headphone berulang kali di tengah jadwal kerja padat yang membutuhkan konsentrasi penuh.",
+      "produk": "Headphone Bluetooth JBL Tune 510BT",
+      "hook": "Stop bolak-balik ngecas headphone tiap beberapa jam, ini solusinya biar bisa fokus dengerin audio seminggu penuh.",
       "sumber": "lab"
      },
      {
-      "topik": "Proteksi Bening Transparan Tanpa Menghalangi Fitur Ekosistem Tempelan Magnetik",
-      "masalah_penonton": "Ingin memamerkan warna asli bodi Samsung seri S tetapi tetap membutuhkan konektivitas aksesoris berbasis magnet",
-      "produk": "Case Cassion Hybrid Crystal MagSafe untuk Samsung S22-S26",
-      "hook": "Warna HP mahal kok ditutup casing tebal? Tapi kalau pakai case bening biasa malah tak bisa nempel ke holder magnet.",
+      "topik": "Kecepatan Pengisian Daya Pagi Hari Menjelang Berangkat Kerja",
+      "masalah_penonton": "Kepanikan saat bangun pagi mendapati baterai ponsel sekarat padahal waktu bersiap-siap sangat terbatas.",
+      "produk": "Charger RAPAtech 20W/30W Type-C ke Lightning untuk iPhone 11-14",
+      "hook": "Panik bangun kesiangan dan baterai HP sisa single digit? Trik colok sebentar pas mandi biar baterai aman seharian.",
       "sumber": "lab"
      },
      {
-      "topik": "Pasokan Daya Tinggi Output 100W untuk Laptop saat Bekerja Remote Tanpa Colokan",
-      "masalah_penonton": "Baterai laptop atau tablet habis saat harus menyelesaikan pekerjaan di tempat umum yang tidak menyediakan stopkontak",
-      "produk": "Power bank RAPAtech Origin MAX 15.000mAh PD100W Qi2",
-      "hook": "Lagi deadline nugas di cafe tapi semua colokan penuh? Powerbank kecil biasa jelas nggak bakal kuat angkat laptop!",
+      "topik": "Kestabilan Tempelan Magnetik pada Phone Holder Mobil saat Melewati Jalan Rusak",
+      "masalah_penonton": "Ponsel sering terlepas dan jatuh dari dudukan magnetik dasbor saat mobil melibas jalan bergelombang atau polisi tidur.",
+      "produk": "Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max",
+      "hook": "HP kamu sering mental dari holder mobil pas lewat jalan rusak? Cek kekuatan cengkeraman case yang satu ini.",
       "sumber": "berita"
      },
      {
-      "topik": "Kelancaran Editing Video Resolusi Tinggi dan Penyimpanan Proyek Tanpa Lag",
-      "masalah_penonton": "Proses rendering video sering terhenti dan ruang penyimpanan cepat habis saat membuat konten di tablet",
-      "produk": "Tablet Infinix XPad 20 Pro 5G 16GB+512GB",
-      "hook": "Edit video resolusi tinggi di tablet suka patah-patah gara-gara memori internal keburu penuh?",
+      "topik": "Kepraktisan Daya Cadangan Tanpa Repot Bawa Gulungan Kabel saat Nonton Konser",
+      "masalah_penonton": "Kerepotan membawa kabel terpisah yang sering kusut di dalam tas kecil atau bahkan tertinggal saat bepergian ke acara ramai.",
+      "produk": "Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan",
+      "hook": "Momen paling nyesek itu waktu bawa power bank tapi kabelnya kelupaan pas baterai sisa lima persen di tengah konser.",
+      "sumber": "berita"
+     },
+     {
+      "topik": "Isolasi Kebisingan Sekitar untuk Akurasi Dengar Langkah Kaki di Game Kompetitif",
+      "masalah_penonton": "Gangguan suara bising lingkungan sekitar rumah atau kos yang menutupi detail audio penting saat bermain game kompetitif.",
+      "produk": "Headset gaming wireless ANC Noir Resonance",
+      "hook": "Sering kalah duel gara-gara suara langkah musuh ketutup berisiknya suara sekitar? Aktifkan fitur peredam bising ini.",
       "sumber": "lab"
      }
     ]
@@ -186,68 +199,68 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Alternatif Hiburan Audio Bebas Kuota Internet Saat Darurat Listrik Padam",
-      "produk": "Speaker Bluetooth portable GOOJODOQ dengan radio FM",
-      "tiktok": "Saat listrik padam dan internet sulit, hiburan audio radio tetap bisa jadi pilihan. Speaker Bluetooth portable GOOJODOQ dengan radio FM siap menemani aktivitas kamu. Cek keranjang kuning sekarang!",
-      "threads": "Mati lampu terus sinyal susah memang bikin bosan. Kalau mau dengerin siaran radio atau musik tanpa tergantung internet, Speaker Bluetooth portable GOOJODOQ dengan radio FM ini bisa jadi pilihan praktis. (link afiliasi)",
-      "facebook": "Kondisi darurat seperti listrik padam sering membuat koneksi internet terputus dan gawai kehabisan daya. Untuk tetap mendapatkan informasi berita atau hiburan audio, keberadaan radio FM sangat membantu. Speaker Bluetooth portable GOOJODOQ dengan radio FM hadir sebagai perangkat portabel yang multifungsi untuk menemani saat-saat pemadaman listrik.",
+      "topik": "Ketahanan Daya Baterai Berhari-hari untuk Sesi Fokus Kerja Seharian",
+      "produk": "Headphone Bluetooth JBL Tune 510BT",
+      "tiktok": "Lagi fokus kerja tapi terganggu urusan kabel melilit di meja? Beralih ke Headphone Bluetooth JBL Tune 510BT untuk dengar audio lebih leluasa. Dapatkan sekarang di keranjang kuning!",
+      "threads": "Kalau butuh headphone yang praktis tanpa repot urusan kabel kusut saat kerja, Headphone Bluetooth JBL Tune 510BT ini bisa jadi pilihan menarik. (link afiliasi)",
+      "facebook": "Menjaga konsentrasi saat menyelesaikan pekerjaan membutuhkan perangkat audio yang nyaman dan bebas ribet. Headphone Bluetooth JBL Tune 510BT menawarkan koneksi nirkabel yang memudahkan Anda menikmati audio tanpa perlu terhubung langsung dengan kabel ke perangkat kerja. Pilihan praktis untuk mendukung aktivitas mendengarkan audio harian Anda.",
       "hashtag": [
-       "#GOOJODOQ",
-       "#SpeakerBluetooth",
-       "#RadioFM",
-       "#SpeakerPortable"
+       "#HeadphoneBluetooth",
+       "#JBLTune510BT",
+       "#AudioKerja",
+       "#HeadphoneJBL"
       ]
      },
      {
-      "topik": "Solusi Kepraktisan Kabel Anti-Ruwet dengan Mekanisme Retractable GaN Charger",
-      "produk": "Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17",
-      "tiktok": "Solusi buat tas rapi tanpa kabel melilit! Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17 bikin charging lebih praktis. Langsung checkout di keranjang kuning ya!",
-      "threads": "Pernah kesel gak sih pas mau ngecas tapi kabelnya ruwet banget di tas? Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17 ini punya mekanisme tarik yang bikin penyimpanan kabel lebih rapi. (link afiliasi)",
-      "facebook": "Kabel charger yang saling melilit di dalam tas tidak hanya mengganggu pemandangan, tetapi juga berisiko merusak serabut dalam kabel. Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17 menawarkan kemudahan penyimpanan dengan fitur kabel tarik yang rapi dan ringkas untuk kebutuhan harian.",
+      "topik": "Kecepatan Pengisian Daya Pagi Hari Menjelang Berangkat Kerja",
+      "produk": "Charger RAPAtech 20W/30W Type-C ke Lightning untuk iPhone 11-14",
+      "tiktok": "Waktu bersiap pagi mepet dan baterai iPhone sekarat? Charger RAPAtech 20W/30W Type-C ke Lightning untuk iPhone 11-14 ini siap bantu isi daya. Cek keranjang kuning sekarang!",
+      "threads": "Bangun pagi mendapati baterai ponsel tipis? Charger RAPAtech 20W/30W Type-C ke Lightning untuk iPhone 11-14 bisa jadi perlengkapan penting di meja kamar. (link afiliasi)",
+      "facebook": "Rutinitas pagi menjelang berangkat kerja kerap menyisakan waktu yang sangat terbatas untuk mengisi baterai ponsel. Bagi pengguna iPhone 11 hingga 14, Charger RAPAtech 20W/30W Type-C ke Lightning hadir sebagai solusi pengisi daya yang sesuai dengan spesifikasi perangkat Anda agar kebutuhan daya harian tetap terpenuhi.",
       "hashtag": [
-       "#RAPAtech",
-       "#GaNCharger",
-       "#KabelTarik",
-       "#ChargeriPhone"
+       "#ChargerRAPAtech",
+       "#ChargeriPhone",
+       "#TypeCkeLightning",
+       "#AksesorisPonsel"
       ]
      },
      {
-      "topik": "Proteksi Bening Transparan Tanpa Menghalangi Fitur Ekosistem Tempelan Magnetik",
-      "produk": "Case Cassion Hybrid Crystal MagSafe untuk Samsung S22-S26",
-      "tiktok": "Mau pamer warna asli HP tapi tetap butuh magnet? Case Cassion Hybrid Crystal MagSafe untuk Samsung S22-S26 jawabannya. Klik keranjang kuning buat order!",
-      "threads": "Buat yang suka tampilkan warna bawaan ponsel tapi butuh fitur tempelan magnetik, ada Case Cassion Hybrid Crystal MagSafe untuk Samsung S22-S26. Desain transparan dengan fitur MagSafe pas banget buat proteksi harian. (link afiliasi)",
-      "facebook": "Menggunakan casing tebal sering kali menutupi keindahan warna asli smartphone. Namun, casing transparan biasa kadang tidak mendukung aksesoris magnetik. Case Cassion Hybrid Crystal MagSafe untuk Samsung S22-S26 dirancang untuk menampilkan estetika ponsel sekaligus menjaga fungsionalitas penempelan magnetik.",
+      "topik": "Kestabilan Tempelan Magnetik pada Phone Holder Mobil saat Melewati Jalan Rusak",
+      "produk": "Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max",
+      "tiktok": "Cari pelindung ponsel yang pas dan mendukung MagSafe? Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max solusinya. Checkout langsung di keranjang kuning!",
+      "threads": "Menjaga ponsel tetap terpasang baik di holder mobil bisa dimulai dari case yang mendukung. Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max ini punya fitur MagSafe terpasang. (link afiliasi)",
+      "facebook": "Melewati jalanan bergelombang atau polisi tidur saat berkendara sering kali membuat posisi ponsel pada dudukan magnetik mudah bergeser. Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max dirancang dengan kompatibilitas MagSafe untuk membantu ponsel Anda menempel pada phone holder mobil yang sesuai.",
       "hashtag": [
-       "#Cassion",
-       "#CaseSamsung",
-       "#MagSafeCase",
-       "#CaseTransparan"
+       "#CaseRAPAtech",
+       "#CaseMagSafe",
+       "#iPhoneProMax",
+       "#AksesorisMobil"
       ]
      },
      {
-      "topik": "Pasokan Daya Tinggi Output 100W untuk Laptop saat Bekerja Remote Tanpa Colokan",
-      "produk": "Power bank RAPAtech Origin MAX 15.000mAh PD100W Qi2",
-      "tiktok": "Nugas di luar tanpa khawatir colokan penuh! Gunakan Power bank RAPAtech Origin MAX 15.000mAh PD100W Qi2 untuk daya laptop kamu. Dapatkan di keranjang kuning!",
-      "threads": "Kerja remote di kafe kadang kendalanya cuma satu: nggak kebagian stopkontak. Power bank RAPAtech Origin MAX 15.000mAh PD100W Qi2 punya daya output 100W yang cukup untuk mengisi perangkat kerja kamu. (link afiliasi)",
-      "facebook": "Bekerja secara mobile kerap diwarnai kendala minimnya akses stopkontak di area publik. Power bank RAPAtech Origin MAX 15.000mAh PD100W Qi2 menjadi opsi penyuplai daya portabel tinggi yang siap mendukung kelancaran pekerjaan tanpa harus bergantung pada colokan fisik.",
+      "topik": "Kepraktisan Daya Cadangan Tanpa Repot Bawa Gulungan Kabel saat Nonton Konser",
+      "produk": "Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan",
+      "tiktok": "Gak perlu pusing kabel ketinggalan waktu jalan-jalan! Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan ini sangat ringkas. Yuk klik keranjang kuning!",
+      "threads": "Mau bawa daya cadangan tanpa repot menenteng gulungan kabel terpisah? Power bank RAPAtech Origin Link 10.000mAh PD22.5W ini sudah dilengkapi kabel bawaan langsung pada bodinya. (link afiliasi)",
+      "facebook": "Saat menghadiri konser atau acara di luar ruangan, kepraktisan barang bawaan di dalam tas kecil menjadi hal penting. Power bank RAPAtech Origin Link 10.000mAh PD22.5W hadir dengan kabel bawaan yang menyatu pada unitnya, sehingga Anda tidak perlu khawatir kabel daya tertinggal atau kusut di tengah perjalanan.",
       "hashtag": [
-       "#RAPAtech",
-       "#PowerBank100W",
-       "#PowerbankLaptop",
-       "#PD100W"
+       "#PowerbankRAPAtech",
+       "#PowerBank10000mAh",
+       "#KabelBawaan",
+       "#PowerBankPraktis"
       ]
      },
      {
-      "topik": "Kelancaran Editing Video Resolusi Tinggi dan Penyimpanan Proyek Tanpa Lag",
-      "produk": "Tablet Infinix XPad 20 Pro 5G 16GB+512GB",
-      "tiktok": "Proses edit video makin lancar tanpa kendala memori penuh. Tablet Infinix XPad 20 Pro 5G 16GB+512GB siap dukung kreasi kontenmu. Tap keranjang kuning sekarang!",
-      "threads": "Bikin konten di tablet sering terhambat memori cepat penuh? Tablet Infinix XPad 20 Pro 5G 16GB+512GB memberikan kapasitas penyimpanan lega dan spesifikasi yang memadai untuk kebutuhan pengolahan video. (link afiliasi)",
-      "facebook": "Aktivitas pembuatan konten video menuntut perangkat dengan kapasitas penyimpanan besar dan performa lancar. Tablet Infinix XPad 20 Pro 5G 16GB+512GB menghadirkan kapasitas memori luas untuk menyimpan banyak berkas proyek tanpa membuat pengoperasian terasa tersendat.",
+      "topik": "Isolasi Kebisingan Sekitar untuk Akurasi Dengar Langkah Kaki di Game Kompetitif",
+      "produk": "Headset gaming wireless ANC Noir Resonance",
+      "tiktok": "Butuh ketenangan ekstra saat main game tanpa kabel ribet? Coba Headset gaming wireless ANC Noir Resonance ini. Fitur ANC-nya siap bantu redam suara sekitar. Cek keranjang kuning ya!",
+      "threads": "Suara sekitar rumah sering mengganggu fokus waktu bermain game? Headset gaming wireless ANC Noir Resonance menyediakan koneksi wireless dan fitur ANC untuk meredam kebisingan luar. (link afiliasi)",
+      "facebook": "Mendengarkan detail audio penting saat sesi bermain game kompetitif membutuhkan perangkat yang minim gangguan dari lingkungan sekitar. Headset gaming wireless ANC Noir Resonance menggabungkan kemudahan koneksi tanpa kabel dengan teknologi peredam bising ANC, memberikan suasana mendengarkan audio game yang lebih terfokus.",
       "hashtag": [
-       "#Infinix",
-       "#InfinixXPad20Pro",
-       "#TabletEditing",
-       "#Tablet5G"
+       "#HeadsetGaming",
+       "#WirelessANC",
+       "#NoirResonance",
+       "#GamingSetup"
       ]
      }
     ]
@@ -258,53 +271,53 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Selamat malam Pak Gembi. Laporan tim malam ini: seluruh 5 divisi (Gendol, Paero, Bonyek, Botak, Mahim) telah menyelesaikan tugas 100% tepat waktu tanpa ada kendala gagal produksi. Aset konten berupa 1 materi video Shorts berbahasa Inggris dan 5 materi caption produk affiliate sudah selesai disusun dan siap ditinjau untuk posting manual Bapak.",
+    "laporan_ceo": "Malam Pak Gembi, Rahma izin melaporkan bahwa seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menyelesaikan tugas malam ini 100% dan tidak ada pekerjaan yang gagal. Naskah, editan video, riset produk, 1 materi Shorts global, dan 5 caption affiliate sudah siap. Jadwal telah disusun untuk 3 hari ke depan dengan menyesuaikan prime time lokal dan global. Seluruh postingan tetap menunggu keputusan dan approval manual dari Pak Gembi.",
     "perlu_dicek": [
-     "Kesesuaian tone video Shorts dan hook: 'Don't look behind you. You are not alone in this room.' untuk audiens US/EU",
-     "Finalisasi kecocokan tautan keranjang kuning/affiliate dengan 5 caption produk dari Mahim",
-     "Persetujuan jadwal antrean tayang 3 hari ke depan sebelum Bapak eksekusi posting mandiri"
+     "Kesesuaian hook dan visual video Shorts global: 'If you ever miss the last train at midnight... run.'",
+     "Pilihan 5 opsi caption affiliate dari Mahim untuk dipasangkan ke produk hasil riset Botak",
+     "Hasil akhir potongan video dari Bonyek dan tone naskah dari Paero sebelum tayang"
     ],
     "antrean": [
      {
       "hari": "Hari 1",
-      "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate Indo)",
-      "isi": "Solusi Kepraktisan Kabel Anti-Ruwet dengan Mekanisme Retractable GaN Charger",
+      "jam_wib": "12:15 WIB",
+      "platform": "TikTok Affiliate Indo",
+      "isi": "Ketahanan Daya Baterai Berhari-hari untuk Sesi Fokus Kerja Seharian",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 1",
-      "jam_wib": "19:15 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate Indo)",
-      "isi": "Proteksi Bening Transparan Tanpa Menghalangi Fitur Ekosistem Tempelan Magnetik",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "01:30 WIB",
-      "platform": "YouTube Shorts (Pasar US/EU)",
-      "isi": "Don't look behind you. You are not alone in this room.",
+      "jam_wib": "21:00 WIB",
+      "platform": "YouTube Shorts (Target US/EU)",
+      "isi": "If you ever miss the last train at midnight... run.",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
       "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate Indo)",
-      "isi": "Alternatif Hiburan Audio Bebas Kuota Internet Saat Darurat Listrik Padam",
+      "platform": "Shopee Video Affiliate Indo",
+      "isi": "Kecepatan Pengisian Daya Pagi Hari Menjelang Berangkat Kerja",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
       "jam_wib": "19:30 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate Indo)",
-      "isi": "Pasokan Daya Tinggi Output 100W untuk Laptop saat Bekerja Remote Tanpa Colokan",
+      "platform": "TikTok Affiliate Indo",
+      "isi": "Kestabilan Tempelan Magnetik pada Phone Holder Mobil saat Melewati Jalan Rusak",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 3",
-      "jam_wib": "19:00 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate Indo)",
-      "isi": "Kelancaran Editing Video Resolusi Tinggi dan Penyimpanan Proyek Tanpa Lag",
+      "jam_wib": "12:15 WIB",
+      "platform": "Shopee Video Affiliate Indo",
+      "isi": "Kepraktisan Daya Cadangan Tanpa Repot Bawa Gulungan Kabel saat Nonton Konser",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "20:00 WIB",
+      "platform": "TikTok Affiliate Indo",
+      "isi": "Isolasi Kebisingan Sekitar untuk Akurasi Dengar Langkah Kaki di Game Kompetitif",
       "status": "nunggu persetujuan CEO"
      }
     ]
