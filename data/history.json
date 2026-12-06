@@ -1,5 +1,328 @@
 [
  {
+  "tanggal": "2026-12-06",
+  "jam": "15:00 WIB",
+  "status": "selesai",
+  "model": "gemini-3.8-flash",
+  "agents": {
+   "gendol": {
+    "nama": "Gendol",
+    "divisi": "Shorts & Editor",
+    "peran": "Trend hunter",
+    "catatan": "12 judul terbaca dari RSS",
+    "hasil": {
+     "ide": [
+      {
+       "judul_kerja": "The Radio Broadcast That Wasn't Supposed to Air (1973)",
+       "sudut": "Narrative micro-horror berbasis archival audio dan visual vintage radio statis di ruangan gelap, berfokus pada rekaman misterius tanpa memperlihatkan wajah narator.",
+       "kenapa_nonton": "Memanfaatkan tren lonjakan konsumsi horor di YouTube lewat format microdrama atmospheric berdurasi 45 detik yang membangun 'unsettling suspense' seketika bagi audiens malam hari.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "The Final 60 Seconds of a Pompeii Villa",
+       "sudut": "Sejarah singkat yang dikemas layaknya microdrama imersif menggunakan ambient audio abu vulkanik, debu beterbangan, dan narasi puitis bahasa Inggris tentang surat terakhir yang tak pernah terkirim.",
+       "kenapa_nonton": "Menunggangi tren microdrama YouTube yang memadukan soundscape sejarah kelam dan visual sinematik tanpa wajah, efektif menahan retention audiens global pencinta ambient history.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "Why Soviet Lighthouse Keepers Vanished at Cape Aniva",
+       "sudut": "Dokumenter mini atmosferik berfokus pada mercusuar nuklir terlantar Aniva, memadukan visual reruntuhan brutalist berkabut, deburan ombak beku, dan misteri isolasi ekstrem.",
+       "kenapa_nonton": "Format liminal space dan dark history berorientasi ambience memiliki daya tarik visual hipnotis bagi komunitas horor dan eksplorasi global tanpa ketergantungan pada tren berita spesifik.",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "paero": {
+    "nama": "Paero",
+    "divisi": "Shorts & Editor",
+    "peran": "Naskah",
+    "hasil": {
+     "hook": "In 1973, radios across Ohio picked up a broadcast that didn't exist.",
+     "naskah": [
+      {
+       "detik": "0-3",
+       "narasi": "In 1973, radios across Ohio picked up a broadcast that didn't exist.",
+       "teks_layar": "[Top: 'by Agung' (Subtle Opacity Fade)]\n[Glitch In + CRT Scanline] 1973: The Phantom Frequency"
+      },
+      {
+       "detik": "3-10",
+       "narasi": "At 3:14 AM, commercial stations instantly dropped into static, replaced by heavy, hollow breathing.",
+       "teks_layar": "[Top: 'by Agung' (Static Pin)]\n[Typewriter Effect + Audio Waveform Pulse] 03:14 AM // Total Dead Air"
+      },
+      {
+       "detik": "10-18",
+       "narasi": "Then came a monotone voice reciting geographic coordinates, followed by a slow, deliberate countdown.",
+       "teks_layar": "[Top: 'by Agung' (Static Pin)]\n[Kinetic Slide Up + Chromatic Aberration] 'Coordinates Locked... Stand By.'"
+      },
+      {
+       "detik": "18-27",
+       "narasi": "Terrified engineers pulled the master breakers at the tower. The towers were completely dead, but the broadcast kept playing.",
+       "teks_layar": "[Top: 'by Agung' (Static Pin)]\n[Strobe Flash + Red Glow Pop] Power: 0 Watts // Transmission: ACTIVE"
+      },
+      {
+       "detik": "27-35",
+       "narasi": "Seconds before cutting out forever, the voice began whispering the home addresses of the people tuned in.",
+       "teks_layar": "[Top: 'by Agung' (Static Pin)]\n[Creepy Zoom-In + VHS Tracking Distortion] It knew who was listening."
+      },
+      {
+       "detik": "35-42",
+       "narasi": "The signal was never traced. If your radio clicked on by itself right now, would you dare listen?",
+       "teks_layar": "[Top: 'by Agung' (Fade Out)]\n[Slow Blur Dissolve + White Noise Pop] Would you listen... or pull the plug?"
+      }
+     ],
+     "cta": "If your radio clicked on by itself right now, would you dare listen?",
+     "durasi_detik": 42
+    }
+   },
+   "bonyek": {
+    "nama": "Bonyek",
+    "divisi": "Shorts & Editor",
+    "peran": "Editor video",
+    "hasil": {
+     "shot": [
+      {
+       "detik": "0-3",
+       "visual": "Extreme close-up pada tuner dial radio vintage 1970-an berdebu di ruangan remang, jarum frekuensi bergetar liar dengan overlay CRT Scanlines dan heavy film grain.",
+       "teks": "1973: The Phantom Frequency",
+       "animasi_teks": "Glitch In (durasi 0.4s) dengan efek jitter, lalu Zoom In perlahan (durasi 2.3s) hingga cut",
+       "transisi": "White Static Flash Cut (durasi 0.2s)",
+       "sfx": "Loud analog static pop, desis pencarian frekuensi radio AM yang berdenging"
+      },
+      {
+       "detik": "3-10",
+       "visual": "Close-up tabung radio vakum menyala oranye temaram yang mendadak meredup, suasana studio radio gelap berdebu dengan floating dust particles.",
+       "teks": "03:14 AM // Total Dead Air",
+       "animasi_teks": "Typewriter Effect (durasi 1.0s), dilanjutkan Waveform Pulse glow loop (durasi 5.5s), Fade Out (durasi 0.5s)",
+       "transisi": "Camera Whip Pan Kiri + Motion Blur (durasi 0.3s)",
+       "sfx": "Suara siaran radio terputus tiba-tiba (hard mute), disusul hembusan napas berat hollow bergaung di stereo kiri-kanan"
+      },
+      {
+       "detik": "10-18",
+       "visual": "Mesin reel-to-reel magnetic tape berputar lambat dalam sorotan lampu meja merah, jarum VU meter melonjak ritmik mengikuti countdown.",
+       "teks": "Coordinates Locked... Stand By.",
+       "animasi_teks": "Kinetic Slide Up (durasi 0.5s) dengan Chromatic Aberration RGB split loop (durasi 6.5s), Quick Glitch Out (durasi 0.5s)",
+       "transisi": "VHS Tracking Tear / Roll Cut (durasi 0.3s)",
+       "sfx": "Mechanical click tape audio, suara monotone robotik terdistorsi rendah, dentang detak jam mekanik lambat (1 detak/detik)"
+      },
+      {
+       "detik": "18-27",
+       "visual": "Siluet menara pemancar transmisi radio raksasa di tengah badai malam berkabut, tuas panel pemutus daya utama ditarik paksa disertai percikan api listrik.",
+       "teks": "Power: 0 Watts // Transmission: ACTIVE",
+       "animasi_teks": "Strobe Flash Pop In (durasi 0.3s), Red Neon Glow Pulse intens (durasi 7.5s), Shake Hard Cut Out (durasi 0.4s)",
+       "transisi": "Digital Glitch Glitch Dissolve (durasi 0.3s)",
+       "sfx": "Suara tarikan breaker besi berdentang keras ('CLANK'), ledakan percikan arus listrik, disusul low-end industrial drone yang mendengung makin pekat"
+      },
+      {
+       "detik": "27-35",
+       "visual": "Tampak atas (drone night shot) perumahan pinggiran Ohio 1973 yang sunyi senyap, lampu jalan berkedip, kamera perlahan creeping zoom ke satu jendela kamar tidur yang menyala.",
+       "teks": "It knew who was listening.",
+       "animasi_teks": "Creepy Slow Zoom-In (durasi 1.2s), Tracking Distortion flicker (durasi 5.8s), Flash Dissolve Out (durasi 0.5s)",
+       "transisi": "Zoom Blur Spin Dissolve (durasi 0.4s)",
+       "sfx": "Bisikan ASMR binaural menyeramkan mendekat ke telinga penonton, suara frekuensi tinggi tinnitus yang menekan gendang telinga"
+      },
+      {
+       "detik": "35-42",
+       "visual": "Macro shot tombol power radio analog antik di samping tempat tidur, jari bayangan mendekat perlahan, video perlahan blackout menyisakan kegelapan total.",
+       "teks": "Would you listen... or pull the plug?",
+       "animasi_teks": "Slow Blur Dissolve In (durasi 0.8s), Pulsing Subtle Heartbeat (durasi 4.5s), White Noise Pop Out (durasi 0.5s)",
+       "transisi": "Fade to Black perlahan (durasi 1.2s)",
+       "sfx": "Suara 'KLIK' mekanik saklar radio tajam dan nyaring, mendadak senyap total (dead silence), diakhiri sisa desis static tipis menghilang"
+      }
+     ],
+     "musik": "Dark Ambient Horror Drone bertekanan sub-bass rendah dan vinyl crackle statis, build-up riser berangsur tegang dari detik 18 hingga 35, lalu drop mendadak ke total silence/ambience di detik 35-42",
+     "safe_area": "Format Vertikal 9:16 (1080x1920). Safe area batas atas 160px (di bawah indikator UI), batas bawah 320px (di atas caption/UI TikTok/Reels), sisi horizontal aman 80px",
+     "by_agung": "Posisi fixed di bagian atas tengah layar (X: 50%, Y: 7% / Margin-Top 135px), font Montserrat Light / Arial Narrow ukuran 18pt, warna putih dengan opacity 60%, statis tanpa animasi overlay sepanjang video"
+    }
+   },
+   "botak": {
+    "nama": "Botak",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Riset produk",
+    "catatan": "0 judul berita, giliran 5 dari 58 produk afiliasi",
+    "hasil": {
+     "ide": [
+      {
+       "topik": "Manajemen Termal Adaptor GaN untuk Mencegah Suhu Ekstrem saat Pengisian Daya Malam Hari",
+       "masalah_penonton": "Khawatir kepala charger biasa terasa panas menyengat dan berisiko saat dicolok berjam-jam semalaman di samping ranjang.",
+       "produk": "Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17",
+       "hook": "Pernah kaget megang kepala charger yang panasnya kayak setrikaan waktu ditinggal ngecas pas tidur?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Estetika Casing Silikon Deep Tone Anti-Noda Sidik Jari dengan Daya Cengkeram Aksesoris Kuat",
+       "masalah_penonton": "Bosan dengan casing bening yang cepat menguning dan casing hitam yang mudah kotor oleh minyak sidik jari.",
+       "produk": "Case magnetik silikon warna burgundy untuk iPhone 12-18",
+       "hook": "Stop pakai case bening yang sebulan udah berubah jadi cokelat teh celup, mending ganti look ke silikon burgundy ini.",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Solusi Daya Tembak Langsung Tancap Portabel Saat Baterai Kritis di Kasir Pembayaran",
+       "masalah_penonton": "Baterai ponsel mendadak habis saat antre bayar menggunakan QRIS dan repot jika harus mengeluarkan power bank besar berkabel.",
+       "produk": "Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C",
+       "hook": "Baterai HP sisa 1 persen pas giliran mau bayar di kasir? Tancap power bank mini ini langsung nyala tanpa ribet kabel.",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Ketahanan Audio Tahan Air dan Debu Standar IP67 untuk Aktivitas di Area Basah",
+       "masalah_penonton": "Khawatir speaker portabel rusak atau sember saat terkena cipratan air ketika mendengarkan musik di kamar mandi atau area kolam.",
+       "produk": "Speaker Bluetooth portable JBL Flip 6",
+       "hook": "Pengen dengerin playlist favorit pas lagi mandi atau santai di tepi kolam tapi takut speaker korslet kena air?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Fleksibilitas Pengisian Daya Adaptif hingga 45W untuk Mengurangi Beban Bawaan Tas Kerja",
+       "masalah_penonton": "Tas kerja terasa berat dan penuh karena harus membawa adaptor terpisah untuk ponsel Type-C dan tablet.",
+       "produk": "Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17",
+       "hook": "Ngapain menuh-menuhin tas bawa dua kepala charger tebal kalau satu adaptor GaN 45W ini sanggup ngecas HP dan tablet sekaligus?",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "mahim": {
+    "nama": "Mahim",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Caption",
+    "hasil": {
+     "paket": [
+      {
+       "topik": "Manajemen Termal Adaptor GaN untuk Mencegah Suhu Ekstrem saat Pengisian Daya Malam Hari",
+       "produk": "Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17",
+       "tiktok": "Sering ngecas iPhone semalaman di dekat tempat tidur? Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17 ini bisa jadi pilihan pengisi daya GaN yang ringkas. Langsung cek di keranjang kuning ya!",
+       "threads": "Buat yang butuh adaptor pendukung di malam hari, Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17 ini bisa kamu lirik agar pengisian daya tetap efisien. (link afiliasi)",
+       "facebook": "Mengisi daya ponsel semalaman terkadang membuat waswas jika kepala adaptor terasa panas saat dicolok berjam-jam. Bagi pengguna iPhone seri 12 hingga 17, Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17 hadir sebagai opsi kepala charger berteknologi GaN dengan pilihan daya PD 20W, 30W, hingga 35W untuk kebutuhan harian.",
+       "hashtag": [
+        "#ChargerGaN",
+        "#RAPAtech",
+        "#ChargeriPhone",
+        "#AksesorisHP"
+       ]
+      },
+      {
+       "topik": "Estetika Casing Silikon Deep Tone Anti-Noda Sidik Jari dengan Daya Cengkeram Aksesoris Kuat",
+       "produk": "Case magnetik silikon warna burgundy untuk iPhone 12-18",
+       "tiktok": "Tampilan case ponsel yang itu-itu saja mulai membosankan? Coba lirik Case magnetik silikon warna burgundy untuk iPhone 12-18 ini buat upgrade gaya. Yuk, checkout di keranjang kuning!",
+       "threads": "Bosan sama warna pelindung ponsel yang cepat kusam? Case magnetik silikon warna burgundy untuk iPhone 12-18 ini punya nuansa deep tone yang elegan. (link afiliasi)",
+       "facebook": "Mengganti casing ponsel kerap menjadi langkah mudah untuk menyegarkan tampilan gawai tanpa harus ribet. Case magnetik silikon warna burgundy untuk iPhone 12-18 memadukan material silikon dalam warna burgundy dengan dudukan magnetik yang cocok digunakan pada perangkat iPhone seri 12 sampai 18.",
+       "hashtag": [
+        "#CaseiPhone",
+        "#SiliconeCase",
+        "#BurgundyCase",
+        "#iPhoneCase"
+       ]
+      },
+      {
+       "topik": "Solusi Daya Tembak Langsung Tancap Portabel Saat Baterai Kritis di Kasir Pembayaran",
+       "produk": "Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C",
+       "tiktok": "Pernah panik mendadak kehabisan baterai pas giliran bayar? Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C ini siap jadi penolong langsung tancap. Cek keranjang kuning sekarang!",
+       "threads": "Momen baterai kritis saat mau transaksi memang merepotkan. Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C ini bisa jadi solusi cadangan daya yang ringkas. (link afiliasi)",
+       "facebook": "Situasi baterai ponsel yang drop saat antre melakukan pembayaran digital tentu menyulitkan jika harus mengeluarkan perangkat pengisi daya berukuran besar. Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C menawarkan kapasitas 5000mAh dalam bodi mini lengkap dengan dua tipe colokan untuk kemudahan pengisian portabel.",
+       "hashtag": [
+        "#PowerBankMini",
+        "#GOOJODOQ",
+        "#PowerBankPraktis",
+        "#AksesorisGadget"
+       ]
+      },
+      {
+       "topik": "Ketahanan Audio Tahan Air dan Debu Standar IP67 untuk Aktivitas di Area Basah",
+       "produk": "Speaker Bluetooth portable JBL Flip 6",
+       "tiktok": "Mau dengerin musik favorit di area santai tanpa ribet kabel? Speaker Bluetooth portable JBL Flip 6 ini pas banget dibawa ke mana saja. Yuk, klik keranjang kuning sekarang!",
+       "threads": "Lagi butuh teman audio yang mudah dibawa ke mana-mana? Speaker Bluetooth portable JBL Flip 6 ini cocok untuk mendengarkan lagu saat santai. (link afiliasi)",
+       "facebook": "Mendengarkan playlist favorit saat bersantai kini lebih leluasa dengan perangkat pengeras suara nirkabel yang mudah dipindahkan. Speaker Bluetooth portable JBL Flip 6 hadir memberikan keleluasaan menikmati musik lewat koneksi Bluetooth yang praktis dibawa dalam berbagai kegiatan santai harian Anda.",
+       "hashtag": [
+        "#JBLFlip6",
+        "#SpeakerBluetooth",
+        "#SpeakerPortable",
+        "#AudioJBL"
+       ]
+      },
+      {
+       "topik": "Fleksibilitas Pengisian Daya Adaptif hingga 45W untuk Mengurangi Beban Bawaan Tas Kerja",
+       "produk": "Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17",
+       "tiktok": "Isi tas kerja terasa terlalu padat karena banyak colokan? Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 ini bisa meringkas bawaanmu. Cek produknya di keranjang kuning ya!",
+       "threads": "Biar ruang di tas kerja lebih lega tanpa banyak kepala charger, Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 ini layak jadi pertimbangan. (link afiliasi)",
+       "facebook": "Membawa beberapa adaptor pengisi daya sekaligus saat bekerja di luar ruangan kerap membuat tas terasa berat dan penuh. Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 menawarkan teknologi GaN dengan output Type-C 25W hingga 45W yang efisien untuk melengkapi kebutuhan gawai iPhone 15 hingga 17 kamu.",
+       "hashtag": [
+        "#ChargerGaN45W",
+        "#RAPAtech",
+        "#ChargerTypeC",
+        "#AksesorisKerja"
+       ]
+      }
+     ]
+    }
+   },
+   "rahma": {
+    "nama": "Rahma",
+    "divisi": "Sekretariat",
+    "peran": "Sekretaris CEO",
+    "hasil": {
+     "laporan_ceo": "Malam Pak Gembi, Rahma ingin melaporkan bahwa seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menyelesaikan tugasnya malam ini tanpa ada kendala atau kegagalan teknis. Hook Shorts global dan 5 materi caption produk affiliate sudah selesai diproduksi. Seluruh antrean konten disiapkan di bawah untuk posting 3 hari ke depan, menunggu keputusan dan posting manual langsung dari Bapak.",
+     "perlu_dicek": [
+      "Final cut video Shorts garapan Bonyek apakah sudah sinkron dengan hook misteri radio Ohio 1973",
+      "Kesesuaian tautan keranjang produk affiliate dengan 5 draf caption buatan Mahim & Botak",
+      "Persetujuan jadwal tayang sebelum Bapak melakukan posting manual"
+     ],
+     "antrean": [
+      {
+       "hari": "Hari 1",
+       "jam_wib": "12:15 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate)",
+       "isi": "Caption: Manajemen Termal Adaptor GaN untuk Mencegah Suhu Ekstrem saat Pengisian Daya Malam Hari",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 1",
+       "jam_wib": "19:30 WIB",
+       "platform": "Instagram Reels / TikTok (Affiliate)",
+       "isi": "Caption: Estetika Casing Silikon Deep Tone Anti-Noda Sidik Jari dengan Daya Cengkeram Aksesoris Kuat",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 1",
+       "jam_wib": "21:00 WIB",
+       "platform": "YouTube Shorts (Global / US-EU Target)",
+       "isi": "Shorts Hook: 'In 1973, radios across Ohio picked up a broadcast that didn't exist.'",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "12:30 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate)",
+       "isi": "Caption: Solusi Daya Tembak Langsung Tancap Portabel Saat Baterai Kritis di Kasir Pembayaran",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "20:00 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate)",
+       "isi": "Caption: Ketahanan Audio Tahan Air dan Debu Standar IP67 untuk Aktivitas di Area Basah",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "19:00 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate)",
+       "isi": "Caption: Fleksibilitas Pengisian Daya Adaptif hingga 45W untuk Mengurangi Beban Bawaan Tas Kerja",
+       "status": "nunggu persetujuan CEO"
+      }
+     ]
+    }
+   }
+  },
+  "log": [
+   "Gendol trend hunter selesai",
+   "Paero naskah selesai",
+   "Bonyek editor video selesai",
+   "Botak riset produk selesai",
+   "Mahim caption selesai",
+   "Rahma sekretaris ceo selesai"
+  ],
+  "error": null
+ },
+ {
   "tanggal": "2026-12-05",
   "jam": "15:00 WIB",
   "status": "selesai",
@@ -1682,346 +2005,5 @@
    "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
   ],
   "error": "1 agent gagal: batas waktu shift tercapai, agent ini dilewati"
- },
- {
-  "tanggal": "2026-11-29",
-  "jam": "19:00 WIB",
-  "status": "selesai",
-  "model": "gemini-3.6-flash",
-  "agents": {
-   "gendol": {
-    "nama": "Gendol",
-    "divisi": "Shorts & Editor",
-    "peran": "Trend hunter",
-    "catatan": "12 judul terbaca dari RSS",
-    "hasil": {
-     "ide": [
-      {
-       "judul_kerja": "Micro-Horror Drama: The Lost Frequency of 1984",
-       "sudut": "Format microdrama horor tanpa wajah yang menggunakan audio binaural ambience radio tua berpendar di kamar gelap, dilatarbelakangi narasi bahasa Inggris tentang frekuensi terkutuk.",
-       "kenapa_nonton": "Menggabungkan tren 'YouTubers Took Over Horror' & 'Microdramas' dengan audio immersive yang memicu efek merinding (ASMR horor).",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "Unsolved History: The Phantom Signal in the Deep Ocean",
-       "sudut": "Video arsip/AI visual bergaya dokumenter sejarah singkat yang menampilkan rekaman gelombang bawah laut misterius dengan narasi bahasa Inggris yang mencekam namun tenang.",
-       "kenapa_nonton": "Pencinta topik sejarah misteri menyukai estetika ambience laut dalam yang menenangkan sekaligus misterius tanpa perlu interaksi wajah pembuatnya.",
-       "sumber": "lab"
-      },
-      {
-       "judul_kerja": "30-Second Ambient Horror: The Window That Wasn't There",
-       "sudut": "POV kamera pengawas (CCTV-style) suasana lorong rumah tua di malam hari berpendar redup, dipadu narasi mikro-cerita horor bahasa Inggris tentang perubahan arsitektur rumah secara gaib.",
-       "kenapa_nonton": "Memanfaatkan tren mikro-cerita seram berdurasi sangat singkat yang mendorong penonton menonton ulang untuk mencari detail misteri di latar belakang.",
-       "sumber": "berita"
-      }
-     ]
-    }
-   },
-   "paero": {
-    "nama": "Paero",
-    "divisi": "Shorts & Editor",
-    "peran": "Naskah",
-    "hasil": {
-     "hook": "If your radio turns on by itself tonight... do NOT listen.",
-     "naskah": [
-      {
-       "detik": "0-3",
-       "narasi": "If your radio turns on by itself tonight... do NOT listen.",
-       "teks_layar": "[Atas: by Agung] (Efek Animasi: Glitch Shake Red) IF IT TURNS ON... DON'T LISTEN"
-      },
-      {
-       "detik": "3-9",
-       "narasi": "In 1984, an unknown emergency station hijacked the late-night airwaves across North America.",
-       "teks_layar": "[Atas: by Agung] (Efek Animasi: Typewriter Glow) 1984: THE HIJACKED FREQUENCY"
-      },
-      {
-       "detik": "9-16",
-       "narasi": "It broadcasted a low binaural frequency that caused instant paranoia and auditory hallucinations.",
-       "teks_layar": "[Atas: by Agung] (Efek Animasi: Pulse Distortion) BINAURAL FREQUENCY... INSTANT PARANOIA"
-      },
-      {
-       "detik": "16-24",
-       "narasi": "Listeners claimed the sound wasn't coming from the old radio speakers... but from inside their own minds.",
-       "teks_layar": "[Atas: by Agung] (Efek Animasi: Zoom Flicker) INSIDE YOUR OWN MIND..."
-      },
-      {
-       "detik": "24-32",
-       "narasi": "Put on your headphones and listen closely to the static behind my voice right now.",
-       "teks_layar": "[Atas: by Agung] (Efek Animasi: Neon Wave) USE HEADPHONES. LISTEN CLOSELY."
-      },
-      {
-       "detik": "32-38",
-       "narasi": "They said if you hear a faint whisper... the frequency has already targeted your room.",
-       "teks_layar": "[Atas: by Agung] (Efek Animasi: Sudden Blur Red) IT HAS TARGETED YOU."
-      },
-      {
-       "detik": "38-42",
-       "narasi": "Did you hear the whisper in your left ear, or is your dark room already too quiet?",
-       "teks_layar": "[Atas: by Agung] (Efek Animasi: Fade Out Pulse) Did you hear it in your left ear?"
-      }
-     ],
-     "cta": "Did you hear the whisper in your left ear, or is your dark room already too quiet?",
-     "durasi_detik": 42
-    }
-   },
-   "bonyek": {
-    "nama": "Bonyek",
-    "divisi": "Shorts & Editor",
-    "peran": "Editor video",
-    "hasil": {
-     "shot": [
-      {
-       "detik": "0-3",
-       "visual": "Close-up radio tua di kamar gelap gulita, indikator frekuensi berwarna merah menyala dan berkedip liar.",
-       "teks": "IF IT TURNS ON... DON'T LISTEN",
-       "animasi_teks": "Glitch Shake Red (Durasi: 0.4s per kata masuk)",
-       "transisi": "Flash Black / Cut Glitch",
-       "sfx": "Radio Static Blast + Loud Bass Drop Shock"
-      },
-      {
-       "detik": "3-9",
-       "visual": "Footage arsip retro VHS 1984 terdistorsi, menampilkan menara pemancar radio dengan efek garis sinyal rusak.",
-       "teks": "1984: THE HIJACKED FREQUENCY",
-       "animasi_teks": "Typewriter Glow (Durasi: 1.5s ketik terus menerus)",
-       "transisi": "TV Noise Distortion Switch",
-       "sfx": "Suara ketikan mesin ketik retro bercampur deru frekuensi radio tua"
-      },
-      {
-       "detik": "9-16",
-       "visual": "Visualisator gelombang audio frekuensi rendah (sine wave) merah menyala berdenyut di latar belakang hitam pekat.",
-       "teks": "BINAURAL FREQUENCY... INSTANT PARANOIA",
-       "animasi_teks": "Pulse Distortion (Durasi: Loop berdenyut tiap 1s)",
-       "transisi": "Zoom In Blur Quick",
-       "sfx": "Low Binaural Drone Hum (40Hz) + High-pitch Tinnitus Eerie Effect"
-      },
-      {
-       "detik": "16-24",
-       "visual": "Siluet seseorang memegang kepala di sudut kamar remang-remang dengan overlay sirkuit sinyal otak terdistorsi.",
-       "teks": "INSIDE YOUR OWN MIND...",
-       "animasi_teks": "Zoom Flicker (Durasi: 0.8s masuk per frase)",
-       "transisi": "Glitch Slide Left",
-       "sfx": "Distorted Heartbeat + Echoey Whispering Noise"
-      },
-      {
-       "detik": "24-32",
-       "visual": "POV seseorang memasang headphone di ruangan gelap, fokus detail pada kabel audio jack yang dicolokkan.",
-       "teks": "USE HEADPHONES. LISTEN CLOSELY.",
-       "animasi_teks": "Neon Wave (Durasi: 2s menyala bertahap dari kiri ke kanan)",
-       "transisi": "Fade to Dark Screen",
-       "sfx": "Audio Jack Click Plug-In + Ultra Quiet White Noise Space"
-      },
-      {
-       "detik": "32-38",
-       "visual": "Slow zoom-in ke sudut gelap kamar yang kosong, terlihat bayangan hitam samar bergerak perlahan.",
-       "teks": "IT HAS TARGETED YOU.",
-       "animasi_teks": "Sudden Blur Red (Durasi: 0.3s snap masuk bergetar)",
-       "transisi": "Horizontal Glitch Line",
-       "sfx": "Creepy Whisper panning di telinga kiri ('I am here') + Tension Riser"
-      },
-      {
-       "detik": "38-42",
-       "visual": "Layar berubah menjadi efek CRT TV mati bertahap (titik cahaya kecil di tengah) lalu gelap mutlak.",
-       "teks": "Did you hear it in your left ear?",
-       "animasi_teks": "Fade Out Pulse (Durasi: 1s memudar perlahan)",
-       "transisi": "Fade Out to Absolute Black",
-       "sfx": "Sudden Absolute Silence / Cut-Off Sound"
-      }
-     ],
-     "musik": "Dark Ambient Horrific Drone & Static Bed (BPM 60, Frekuensi Rendah Konstan, Volume -18dB dibawah narasi).",
-     "safe_area": "Margin 15% tepi layar (Format 9:16 Vertical TikTok/Shorts/Reels), teks utama di tengah bawah.",
-     "by_agung": "Teks 'by Agung' font Roboto Mono 12pt (Opacity 65%), posisi konstan di Top Center (Safe Area Atas 5%)."
-    }
-   },
-   "botak": {
-    "nama": "Botak",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Riset produk",
-    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
-    "hasil": {
-     "ide": [
-      {
-       "topik": "Ketinggian Sudut Pandang Konten Solo Traveling dengan Sudut 180cm",
-       "masalah_penonton": "Kesulitan mengambil foto OOTD keseluruhan badan saat bepergian sendiri tanpa bantuan orang lain",
-       "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
-       "hook": "Stop minta tolong orang asing cuma buat fotoin OOTD full body kamu pas jalan-jalan!",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Transfer Data Besar dan Pengisian Daya Tinggi USB-C Antar Perangkat",
-       "masalah_penonton": "Proses transfer file video ukuran besar yang lambat dan ketidakmampuan kabel lama mengalirkan daya tinggi laptop",
-       "produk": "Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W",
-       "hook": "Pindahin file video puluhan gigabyte masih nunggu berjam-jam karena kabel lambat?",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Estetika Tampilan Visual Pastel dengan Aksesibilitas Magnetik MagSafe",
-       "masalah_penonton": "Ingin warna casing yang lembut dan aesthetic tanpa mengorbankan fungsionalitas tempelan aksesoris magnetik",
-       "produk": "Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max",
-       "hook": "Bosan tampilan HP serba gelap? Cobain warna pastel yang tetap nempel kencang di ekosistem MagSafe!",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Efisiensi Perekaman Video Cinematic 4K untuk Pembuat Konten Pemula",
-       "masalah_penonton": "Kebutuhan akan fitur perekaman video stabil dan Cinematic Mode untuk pembuatan konten tanpa budget berlebih",
-       "produk": "iPhone 13 second 128GB-512GB",
-       "hook": "Mau hasil rekaman video konten sekelas sinematik bioskop tanpa harus investasi belasan juta?",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Kepraktisan Pengisian Daya Nirkabel Tempel Saat Bermain Game atau Video Call",
-       "masalah_penonton": "Tangan terasa terganggu oleh untaian kabel charger saat memakai smartphone dalam posisi vertikal maupun horizontal",
-       "produk": "Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe",
-       "hook": "Masih betah main game sambil ketarik-tarik kabel charger yang menjuntai ke mana-mana?",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "mahim": {
-    "nama": "Mahim",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Caption",
-    "hasil": {
-     "paket": [
-      {
-       "topik": "Ketinggian Sudut Pandang Konten Solo Traveling dengan Sudut 180cm",
-       "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
-       "tiktok": "Stop minta tolong orang asing cuma buat fotoin OOTD full body kamu pas jalan-jalan! Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth ini memudahkan kamu ambil foto dari sudut yang pas secara mandiri. Yuk, langsung cek keranjang kuning!",
-       "threads": "Mengambil foto seluruh badan saat bepergian sendiri kini tidak perlu membingungkan lagi. Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth ini bisa membantu mengambil gambar dari sudut pandang yang tinggi dan pas. (link afiliasi)",
-       "facebook": "Mengambil foto OOTD secara mandiri saat solo traveling sering kali terkendala terbatasnya sudut pandang. Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth hadir memberikan kemudahan dalam mengambil foto full body dari ketinggian ideal tanpa memerlukan bantuan orang lain.",
-       "hashtag": [
-        "#solotraveling",
-        "#tongsis",
-        "#tripod",
-        "#zivoka",
-        "#ootd"
-       ]
-      },
-      {
-       "topik": "Transfer Data Besar dan Pengisian Daya Tinggi USB-C Antar Perangkat",
-       "produk": "Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W",
-       "tiktok": "Pindahin file video puluhan gigabyte masih nunggu berjam-jam karena kabel lambat? Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W siap membantu pengisian daya dan transfer data antar perangkat kamu. Klik keranjang kuning sekarang!",
-       "threads": "Proses transfer file ukuran besar antar perangkat kerap menyita waktu jika spesifikasi kabel kurang memadai. Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W dapat dijadikan pilihan untuk kebutuhan daya dan data tinggi. (link afiliasi)",
-       "facebook": "Proses pemindahan file video berukuran besar serta kebutuhan pengisian daya tinggi untuk laptop sering terhambat oleh kemampuan kabel. Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W dirancang untuk mendukung kebutuhan arus daya tinggi serta transfer data antar perangkat USB-C secara efisien.",
-       "hashtag": [
-        "#kabelusbc",
-        "#rapatech",
-        "#transferdata",
-        "#chargerlaptop",
-        "#aksesorishp"
-       ]
-      },
-      {
-       "topik": "Estetika Tampilan Visual Pastel dengan Aksesibilitas Magnetik MagSafe",
-       "produk": "Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max",
-       "tiktok": "Bosan tampilan HP serba gelap? Cobain warna pastel yang tetap nempel kencang di ekosistem MagSafe! Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max siap bikin tampilan HP kamu makin estetik. Checkout di keranjang kuning!",
-       "threads": "Bagi penikmat warna lembut, Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max hadir memberikan tampilan visual yang manis tanpa mengurangi fungsionalitas penempelan magnetik. (link afiliasi)",
-       "facebook": "Keinginan memiliki casing dengan warna pastel yang lembut sering kali terhalang oleh keterbatasan fitur magnetik. Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max menawarkan kemudahan aksesibilitas MagSafe sekaligus tampilan visual yang elegan untuk perangkat iPhone kamu.",
-       "hashtag": [
-        "#casingiphone",
-        "#magsafe",
-        "#casingpastel",
-        "#arasaka",
-        "#aksesorisiphone"
-       ]
-      },
-      {
-       "topik": "Efisiensi Perekaman Video Cinematic 4K untuk Pembuat Konten Pemula",
-       "produk": "iPhone 13 second 128GB-512GB",
-       "tiktok": "Mau hasil rekaman video konten sekelas sinematik bioskop tanpa harus investasi berlebihan? Pilihan unit bekas seperti iPhone 13 second 128GB-512GB ini bisa jadi pertimbangan menarik. Cek ketersediaannya di keranjang kuning!",
-       "threads": "Kebutuhan perekaman video yang stabil untuk pembuatan konten dapat diakomodasi melalui opsi unit bekas. Produk iPhone 13 second 128GB-512GB ini tersedia sebagai pilihan bagi kreator konten. (link afiliasi)",
-       "facebook": "Perekaman video berkualitas untuk kebutuhan konten visual kini dapat dijangkau melalui opsi smartphone bekas. iPhone 13 second 128GB-512GB hadir sebagai alternatif bagi pembuat konten pemula yang memerlukan perangkat pendukung perekaman video dalam opsi unit second.",
-       "hashtag": [
-        "#iphone13second",
-        "#iphonebekas",
-        "#contentcreator",
-        "#videografi",
-        "#gadgetbekas"
-       ]
-      },
-      {
-       "topik": "Kepraktisan Pengisian Daya Nirkabel Tempel Saat Bermain Game atau Video Call",
-       "produk": "Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe",
-       "tiktok": "Masih betah main game sambil ketarik-tarik kabel charger yang menjuntai ke mana-mana? Saatnya beralih ke Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe. Yuk, dapatkan di keranjang kuning!",
-       "threads": "Aktivitas menggunakan smartphone dalam posisi vertikal maupun horizontal kini lebih leluasa tanpa gangguan untaian kabel. Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe memberikan kepraktisan pengisian nirkabel sistem tempel. (link afiliasi)",
-       "facebook": "Penggunaan smartphone dalam durasi panjang untuk bermain game atau video call sering kali terganggu oleh kabel charger yang menjuntai. Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe menghadirkan kenyamanan pengisian daya nirkabel magnetik yang praktis saat perangkat sedang aktif digunakan.",
-       "hashtag": [
-        "#powerbanknirkabel",
-        "#rapatech",
-        "#powerbankmagsafe",
-        "#powerbank10000mah",
-        "#aksesorisgame"
-       ]
-      }
-     ]
-    }
-   },
-   "rahma": {
-    "nama": "Rahma",
-    "divisi": "Sekretariat",
-    "peran": "Sekretaris CEO",
-    "hasil": {
-     "laporan_ceo": "Selamat malam Pak Gembi. Laporan kerja tim malam ini: Seluruh tugas telah selesai 100% (Gendol, Paero, Bonyek, Botak, dan Mahim telah menyelesaikan tugas masing-masing). Tidak ada pekerjaan yang gagal. Semua materi konten affiliate dan Shorts Inggris sudah siap untuk diperiksa.",
-     "perlu_dicek": [
-      "Kesesuaian editan video Bonyek dengan naskah Paero",
-      "Hook Shorts Bahasa Inggris: 'If your radio turns on by itself tonight... do NOT listen.'",
-      "5 Draf Caption Konten Affiliate Indonesia buatan Mahim"
-     ],
-     "antrean": [
-      {
-       "hari": "Hari 1",
-       "jam_wib": "07.00 WIB",
-       "platform": "YouTube Shorts / TikTok Global",
-       "isi": "Shorts: If your radio turns on by itself tonight... do NOT listen.",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "12.30 WIB",
-       "platform": "TikTok / Instagram Affiliate",
-       "isi": "Caption: Ketinggian Sudut Pandang Konten Solo Traveling dengan Sudut 180cm",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "19.15 WIB",
-       "platform": "TikTok / Instagram Affiliate",
-       "isi": "Caption: Transfer Data Besar dan Pengisian Daya Tinggi USB-C Antar Perangkat",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "12.30 WIB",
-       "platform": "TikTok / Instagram Affiliate",
-       "isi": "Caption: Estetika Tampilan Visual Pastel dengan Aksesibilitas Magnetik MagSafe",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "19.30 WIB",
-       "platform": "TikTok / Instagram Affiliate",
-       "isi": "Caption: Efisiensi Perekaman Video Cinematic 4K untuk Pembuat Konten Pemula",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 3",
-       "jam_wib": "19.00 WIB",
-       "platform": "TikTok / Instagram Affiliate",
-       "isi": "Caption: Kepraktisan Pengisian Daya Nirkabel Tempel Saat Bermain Game atau Video Call",
-       "status": "nunggu persetujuan CEO"
-      }
-     ]
-    }
-   }
-  },
-  "log": [
-   "Gendol trend hunter selesai",
-   "Paero naskah selesai",
-   "Bonyek editor video selesai",
-   "Botak riset produk selesai",
-   "Mahim caption selesai",
-   "Rahma sekretaris ceo selesai"
-  ],
-  "error": null
  }
 ]
