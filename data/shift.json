@@ -1,8 +1,8 @@
 {
- "tanggal": "2026-12-06",
+ "tanggal": "2026-12-07",
  "jam": "15:00 WIB",
  "status": "selesai",
- "model": "gemini-3.8-flash",
+ "model": "gemini-3.6-flash",
  "agents": {
   "gendol": {
    "nama": "Gendol",
@@ -12,21 +12,21 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "The Radio Broadcast That Wasn't Supposed to Air (1973)",
-      "sudut": "Narrative micro-horror berbasis archival audio dan visual vintage radio statis di ruangan gelap, berfokus pada rekaman misterius tanpa memperlihatkan wajah narator.",
-      "kenapa_nonton": "Memanfaatkan tren lonjakan konsumsi horor di YouTube lewat format microdrama atmospheric berdurasi 45 detik yang membangun 'unsettling suspense' seketika bagi audiens malam hari.",
+      "judul_kerja": "The 1930s Radio Broadcast That Terrified a Nation",
+      "sudut": "Menceritakan kisah sejarah seram siaran radio 'War of the Worlds' menggunakan narasi bahasa Inggris berformat analog horor atmosferik, rekaman audio static vintage, dan visual arsip tanpa menampilkan wajah.",
+      "kenapa_nonton": "Memanfaatkan tren kenaikan horor kreator dan microdramas di YouTube. Penonton luar negeri menyukai sejarah unik yang dikemas dengan audio mencekam dan efek visual misterius.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "The Final 60 Seconds of a Pompeii Villa",
-      "sudut": "Sejarah singkat yang dikemas layaknya microdrama imersif menggunakan ambient audio abu vulkanik, debu beterbangan, dan narasi puitis bahasa Inggris tentang surat terakhir yang tak pernah terkirim.",
-      "kenapa_nonton": "Menunggangi tren microdrama YouTube yang memadukan soundscape sejarah kelam dan visual sinematik tanpa wajah, efektif menahan retention audiens global pencinta ambient history.",
+      "judul_kerja": "SCP-096: The Real Horror Behind the Photos",
+      "sudut": "Narasi bahasa Inggris dengan suara deep-tone menceritakan lore horor SCP-096 dalam waktu 45 detik, diiringi rekaman CCTV buatan, efek kamera VHS, dan audio ambience yang mengintimidasi.",
+      "kenapa_nonton": "Tren tagar SCP-096 dan analog horor sangat kuat di Shorts global. Format tanpa wajah fokus pada audio-visual yang memicu rasa takut penonton secara cepat.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "Why Soviet Lighthouse Keepers Vanished at Cape Aniva",
-      "sudut": "Dokumenter mini atmosferik berfokus pada mercusuar nuklir terlantar Aniva, memadukan visual reruntuhan brutalist berkabut, deburan ombak beku, dan misteri isolasi ekstrem.",
-      "kenapa_nonton": "Format liminal space dan dark history berorientasi ambience memiliki daya tarik visual hipnotis bagi komunitas horor dan eksplorasi global tanpa ketergantungan pada tren berita spesifik.",
+      "judul_kerja": "What a 17th Century Plague Doctor Left Behind",
+      "sudut": "Eksplorasi sejarah kelam bertema 'dark ambience', menggabungkan suara hujan ASMR, detak jam tua, narasi misteri bahasa Inggris, serta visual sinematik objek-objek antik tanpa kamera wajah.",
+      "kenapa_nonton": "Menggabungkan genre ambience relaksasi dengan sejarah horor, menarik perhatian penonton internasional yang menyukai konten estetika dark academia dan fakta sejarah misterius.",
       "sumber": "lab"
      }
     ]
@@ -37,41 +37,41 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "In 1973, radios across Ohio picked up a broadcast that didn't exist.",
+    "hook": "In 1938, one radio broadcast convinced millions the world was ending.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "In 1973, radios across Ohio picked up a broadcast that didn't exist.",
-      "teks_layar": "[Top: 'by Agung' (Subtle Opacity Fade)]\n[Glitch In + CRT Scanline] 1973: The Phantom Frequency"
+      "narasi": "In 1938, one radio broadcast convinced millions the world was ending.",
+      "teks_layar": "[Atas: 'by Agung' (Animasi Fade-in Kertas Tua)] [Tengah: 'OCTOBER 30, 1938' (Efek Teks Glitch Analog)]"
      },
      {
       "detik": "3-10",
-      "narasi": "At 3:14 AM, commercial stations instantly dropped into static, replaced by heavy, hollow breathing.",
-      "teks_layar": "[Top: 'by Agung' (Static Pin)]\n[Typewriter Effect + Audio Waveform Pulse] 03:14 AM // Total Dead Air"
+      "narasi": "Orson Welles aired a realistic fake news report claiming Martians had invaded New Jersey.",
+      "teks_layar": "[Atas: 'by Agung' (Statis)] [Tengah: 'MARTIAN ATTACK?' (Efek Teks Ketik Mesin Kuno)]"
      },
      {
       "detik": "10-18",
-      "narasi": "Then came a monotone voice reciting geographic coordinates, followed by a slow, deliberate countdown.",
-      "teks_layar": "[Top: 'by Agung' (Static Pin)]\n[Kinetic Slide Up + Chromatic Aberration] 'Coordinates Locked... Stand By.'"
+      "narasi": "Tuning in late, terrified listeners missed the disclaimer. Panic instantly erupted across the nation.",
+      "teks_layar": "[Atas: 'by Agung' (Statis)] [Tengah: 'MASS HYSTERIA' (Efek Teks Berkedip Merah Darah)]"
      },
      {
       "detik": "18-27",
-      "narasi": "Terrified engineers pulled the master breakers at the tower. The towers were completely dead, but the broadcast kept playing.",
-      "teks_layar": "[Top: 'by Agung' (Static Pin)]\n[Strobe Flash + Red Glow Pop] Power: 0 Watts // Transmission: ACTIVE"
+      "narasi": "People fled their homes, jammed emergency phone lines, and hid in basements from imaginary alien heat-rays.",
+      "teks_layar": "[Atas: 'by Agung' (Statis)] [Tengah: 'NO WAY OUT' (Efek Teks Zoom Distorsi VCR)]"
      },
      {
       "detik": "27-35",
-      "narasi": "Seconds before cutting out forever, the voice began whispering the home addresses of the people tuned in.",
-      "teks_layar": "[Top: 'by Agung' (Static Pin)]\n[Creepy Zoom-In + VHS Tracking Distortion] It knew who was listening."
+      "narasi": "It was just radio theater... but it proved how easily sound alone could manipulate reality.",
+      "teks_layar": "[Atas: 'by Agung' (Statis)] [Tengah: 'PURE ILLUSION' (Efek Teks Static Noise Dissolve)]"
      },
      {
-      "detik": "35-42",
-      "narasi": "The signal was never traced. If your radio clicked on by itself right now, would you dare listen?",
-      "teks_layar": "[Top: 'by Agung' (Fade Out)]\n[Slow Blur Dissolve + White Noise Pop] Would you listen... or pull the plug?"
+      "detik": "35-40",
+      "narasi": "If you heard this broadcast live back then, would you have fallen for the terror too?",
+      "teks_layar": "[Atas: 'by Agung' (Statis)] [Tengah: 'WOULD YOU BELIEVE IT?' (Efek Teks Pulse CRT Monitor)]"
      }
     ],
-    "cta": "If your radio clicked on by itself right now, would you dare listen?",
-    "durasi_detik": 42
+    "cta": "If you heard this broadcast live back then, would you have fallen for the terror too?",
+    "durasi_detik": 40
    }
   },
   "bonyek": {
@@ -82,98 +82,98 @@
     "shot": [
      {
       "detik": "0-3",
-      "visual": "Extreme close-up pada tuner dial radio vintage 1970-an berdebu di ruangan remang, jarum frekuensi bergetar liar dengan overlay CRT Scanlines dan heavy film grain.",
-      "teks": "1973: The Phantom Frequency",
-      "animasi_teks": "Glitch In (durasi 0.4s) dengan efek jitter, lalu Zoom In perlahan (durasi 2.3s) hingga cut",
-      "transisi": "White Static Flash Cut (durasi 0.2s)",
-      "sfx": "Loud analog static pop, desis pencarian frekuensi radio AM yang berdenging"
+      "visual": "Footage dokumenter hitam-putih suasana studio radio vintage tahun 1930-an dengan mikrofon retro besar dan pita kaset berputar.",
+      "teks": "OCTOBER 30, 1938",
+      "animasi_teks": "Analog Glitch Effect (Durasi: 0.5s di awal)",
+      "transisi": "Fade to Black (Durasi: 0.3s)",
+      "sfx": "SFX Radio Static Noise & Dial Tuning Vintage"
      },
      {
       "detik": "3-10",
-      "visual": "Close-up tabung radio vakum menyala oranye temaram yang mendadak meredup, suasana studio radio gelap berdebu dengan floating dust particles.",
-      "teks": "03:14 AM // Total Dead Air",
-      "animasi_teks": "Typewriter Effect (durasi 1.0s), dilanjutkan Waveform Pulse glow loop (durasi 5.5s), Fade Out (durasi 0.5s)",
-      "transisi": "Camera Whip Pan Kiri + Motion Blur (durasi 0.3s)",
-      "sfx": "Suara siaran radio terputus tiba-tiba (hard mute), disusul hembusan napas berat hollow bergaung di stereo kiri-kanan"
+      "visual": "Foto arsip Orson Welles di depan mikrofon CBS Radio disandingkan dengan potongan headline koran tua bertema serangan alien.",
+      "teks": "MARTIAN ATTACK?",
+      "animasi_teks": "Typewriter Vintage Effect (Durasi: 1.2s)",
+      "transisi": "Glitch Wipe Transition (Durasi: 0.4s)",
+      "sfx": "SFX Ketikan Mesin Tik Kuno & Suara Sirine Radio Radio"
      },
      {
       "detik": "10-18",
-      "visual": "Mesin reel-to-reel magnetic tape berputar lambat dalam sorotan lampu meja merah, jarum VU meter melonjak ritmik mengikuti countdown.",
-      "teks": "Coordinates Locked... Stand By.",
-      "animasi_teks": "Kinetic Slide Up (durasi 0.5s) dengan Chromatic Aberration RGB split loop (durasi 6.5s), Quick Glitch Out (durasi 0.5s)",
-      "transisi": "VHS Tracking Tear / Roll Cut (durasi 0.3s)",
-      "sfx": "Mechanical click tape audio, suara monotone robotik terdistorsi rendah, dentang detak jam mekanik lambat (1 detak/detik)"
+      "visual": "Footage dramatis ekspresi panik keluarga 1930-an mendengarkan radio di ruang tamu yang remang-remang.",
+      "teks": "MASS HYSTERIA",
+      "animasi_teks": "Red Blood Flashing Pulse (Durasi: 2.0s berulang)",
+      "transisi": "Quick Zoom In (Durasi: 0.3s)",
+      "sfx": "SFX Suara Kerumunan Panik & Sirine Darurat Vintage"
      },
      {
       "detik": "18-27",
-      "visual": "Siluet menara pemancar transmisi radio raksasa di tengah badai malam berkabut, tuas panel pemutus daya utama ditarik paksa disertai percikan api listrik.",
-      "teks": "Power: 0 Watts // Transmission: ACTIVE",
-      "animasi_teks": "Strobe Flash Pop In (durasi 0.3s), Red Neon Glow Pulse intens (durasi 7.5s), Shake Hard Cut Out (durasi 0.4s)",
-      "transisi": "Digital Glitch Glitch Dissolve (durasi 0.3s)",
-      "sfx": "Suara tarikan breaker besi berdentang keras ('CLANK'), ledakan percikan arus listrik, disusul low-end industrial drone yang mendengung makin pekat"
+      "visual": "Montase Cepat (Fast Cuts): Warga berlarian di jalanan malam hari, papan sakelar telepon darurat sibuk, dan orang bersembunyi di basement.",
+      "teks": "NO WAY OUT",
+      "animasi_teks": "VCR Distortion Zoom (Durasi: 0.8s)",
+      "transisi": "VCR Rewind Noise (Durasi: 0.5s)",
+      "sfx": "SFX Nada Dering Telepon Cepat & Sci-Fi Heat-Ray Beam"
      },
      {
       "detik": "27-35",
-      "visual": "Tampak atas (drone night shot) perumahan pinggiran Ohio 1973 yang sunyi senyap, lampu jalan berkedip, kamera perlahan creeping zoom ke satu jendela kamar tidur yang menyala.",
-      "teks": "It knew who was listening.",
-      "animasi_teks": "Creepy Slow Zoom-In (durasi 1.2s), Tracking Distortion flicker (durasi 5.8s), Flash Dissolve Out (durasi 0.5s)",
-      "transisi": "Zoom Blur Spin Dissolve (durasi 0.4s)",
-      "sfx": "Bisikan ASMR binaural menyeramkan mendekat ke telinga penonton, suara frekuensi tinggi tinnitus yang menekan gendang telinga"
+      "visual": "Visualisasi gelombang suara (waveform) radio bergetar di layar monitor analog vintage lalu memudar menjadi debu.",
+      "teks": "PURE ILLUSION",
+      "animasi_teks": "Static Noise Dissolve (Durasi: 1.0s)",
+      "transisi": "Soft Dissolve (Durasi: 0.5s)",
+      "sfx": "SFX Deep Sub Bass Drop & Audio Static Fade Out"
      },
      {
-      "detik": "35-42",
-      "visual": "Macro shot tombol power radio analog antik di samping tempat tidur, jari bayangan mendekat perlahan, video perlahan blackout menyisakan kegelapan total.",
-      "teks": "Would you listen... or pull the plug?",
-      "animasi_teks": "Slow Blur Dissolve In (durasi 0.8s), Pulsing Subtle Heartbeat (durasi 4.5s), White Noise Pop Out (durasi 0.5s)",
-      "transisi": "Fade to Black perlahan (durasi 1.2s)",
-      "sfx": "Suara 'KLIK' mekanik saklar radio tajam dan nyaring, mendadak senyap total (dead silence), diakhiri sisa desis static tipis menghilang"
+      "detik": "35-40",
+      "visual": "Layar TV/Radio tua perlahan mati menyisakan bintik putih (snow static), diakhiri teks ajakan interaksi.",
+      "teks": "WOULD YOU BELIEVE IT?",
+      "animasi_teks": "CRT Monitor Pulse Glow (Durasi: 1.5s Loop)",
+      "transisi": "Fade Out to Black (Durasi: 1.0s)",
+      "sfx": "SFX TV Off Crackle & Heartbeat Echo"
      }
     ],
-    "musik": "Dark Ambient Horror Drone bertekanan sub-bass rendah dan vinyl crackle statis, build-up riser berangsur tegang dari detik 18 hingga 35, lalu drop mendadak ke total silence/ambience di detik 35-42",
-    "safe_area": "Format Vertikal 9:16 (1080x1920). Safe area batas atas 160px (di bawah indikator UI), batas bawah 320px (di atas caption/UI TikTok/Reels), sisi horizontal aman 80px",
-    "by_agung": "Posisi fixed di bagian atas tengah layar (X: 50%, Y: 7% / Margin-Top 135px), font Montserrat Light / Arial Narrow ukuran 18pt, warna putih dengan opacity 60%, statis tanpa animasi overlay sepanjang video"
+    "musik": "Musik orkestra suspense/thriller gaya 1930-an berpadu dengan dark synth ambient sci-fi, crescendo bertahap mencapai puncaknya di detik ke-25 lalu menipis di detik ke-35.",
+    "safe_area": "Margin aman 10% dari tepi batas atas, bawah, kiri, dan kanan frame vertikal (9:16 untuk CapCut/Reels/TikTok).",
+    "by_agung": "Teks 'by Agung' ditempatkan di posisi paling atas tengah (top-center) frame, font style serif/typewriter kecil warna krem (opacity 85%), muncul dengan animasi Fade-In (0.5s) di Shot 1 lalu statis hingga video selesai."
    }
   },
   "botak": {
    "nama": "Botak",
    "divisi": "Affiliate & Sosmed",
    "peran": "Riset produk",
-   "catatan": "0 judul berita, giliran 5 dari 58 produk afiliasi",
+   "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
    "hasil": {
     "ide": [
      {
-      "topik": "Manajemen Termal Adaptor GaN untuk Mencegah Suhu Ekstrem saat Pengisian Daya Malam Hari",
-      "masalah_penonton": "Khawatir kepala charger biasa terasa panas menyengat dan berisiko saat dicolok berjam-jam semalaman di samping ranjang.",
-      "produk": "Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17",
-      "hook": "Pernah kaget megang kepala charger yang panasnya kayak setrikaan waktu ditinggal ngecas pas tidur?",
+      "topik": "Pencahayaan Estetik Meja Belajar dengan Pengeras Suara Bentuk Robotik RGB",
+      "masalah_penonton": "Suasana meja kerja atau belajar terasa membosankan dan sepi tanpa ada aksen dekorasi yang menarik perhatian.",
+      "produk": "Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB",
+      "hook": "Meja belajar kamu kelihatan sepi dan membosankan? Cobain dekorasi robot kecil ini yang bisa nyala RGB sambil putar lagu!",
       "sumber": "lab"
      },
      {
-      "topik": "Estetika Casing Silikon Deep Tone Anti-Noda Sidik Jari dengan Daya Cengkeram Aksesoris Kuat",
-      "masalah_penonton": "Bosan dengan casing bening yang cepat menguning dan casing hitam yang mudah kotor oleh minyak sidik jari.",
-      "produk": "Case magnetik silikon warna burgundy untuk iPhone 12-18",
-      "hook": "Stop pakai case bening yang sebulan udah berubah jadi cokelat teh celup, mending ganti look ke silikon burgundy ini.",
+      "topik": "Kekuatan Audio Garang untuk Sesi Olahraga Komunitas Outdoor",
+      "masalah_penonton": "Suara musik dari smartphone sering terdistorsi dan kalah kencang dari bisingnya angin saat latihan bersama di area terbuka.",
+      "produk": "Speaker Bluetooth portable JBL Charge 6",
+      "hook": "Jangan biarkan sesi workout luar ruangan grup kamu garing gara-gara suara audio HP ketutup bising lalu lintas!",
       "sumber": "lab"
      },
      {
-      "topik": "Solusi Daya Tembak Langsung Tancap Portabel Saat Baterai Kritis di Kasir Pembayaran",
-      "masalah_penonton": "Baterai ponsel mendadak habis saat antre bayar menggunakan QRIS dan repot jika harus mengeluarkan power bank besar berkabel.",
-      "produk": "Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C",
-      "hook": "Baterai HP sisa 1 persen pas giliran mau bayar di kasir? Tancap power bank mini ini langsung nyala tanpa ribet kabel.",
+      "topik": "Kenyamanan Bentuk Ergonomis untuk Maraton Film dan Sesi Komunikasi Durasi Panjang",
+      "masalah_penonton": "Telinga sering terasa pegal dan nyeri saat menggunakan earbuds berukuran besar dalam waktu lama.",
+      "produk": "TWS earbuds JBL Wave 200",
+      "hook": "Sering kerasa sakit atau pegal di telinga kalau pakai earbuds pas maraton nonton film seharian?",
       "sumber": "lab"
      },
      {
-      "topik": "Ketahanan Audio Tahan Air dan Debu Standar IP67 untuk Aktivitas di Area Basah",
-      "masalah_penonton": "Khawatir speaker portabel rusak atau sember saat terkena cipratan air ketika mendengarkan musik di kamar mandi atau area kolam.",
-      "produk": "Speaker Bluetooth portable JBL Flip 6",
-      "hook": "Pengen dengerin playlist favorit pas lagi mandi atau santai di tepi kolam tapi takut speaker korslet kena air?",
-      "sumber": "lab"
+      "topik": "Kepraktisan Karaoke Duet Impromptu untuk Acara Kumpul Keluarga Tanpa Setup Ruwet",
+      "masalah_penonton": "Ingin bernyanyi bersama pasangan atau keluarga di rumah tanpa perlu sewa ruangan karaoke mahal atau memasang kabel audio TV yang rumit.",
+      "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
+      "hook": "Mau hiburan seru bareng keluarga di rumah tanpa perlu ribet colok kabel ke sistem TV salon gede?",
+      "sumber": "berita"
      },
      {
-      "topik": "Fleksibilitas Pengisian Daya Adaptif hingga 45W untuk Mengurangi Beban Bawaan Tas Kerja",
-      "masalah_penonton": "Tas kerja terasa berat dan penuh karena harus membawa adaptor terpisah untuk ponsel Type-C dan tablet.",
-      "produk": "Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17",
-      "hook": "Ngapain menuh-menuhin tas bawa dua kepala charger tebal kalau satu adaptor GaN 45W ini sanggup ngecas HP dan tablet sekaligus?",
+      "topik": "Efisiensi Pengisian Daya Multi-Port Cepat untuk Ekosistem Dua Merek HP Berbeda",
+      "masalah_penonton": "Harus membawa dan mencolok banyak kepala charger terpisah yang memenuhi stop kontak saat mengisi daya iPhone dan HP Samsung bersamaan.",
+      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
+      "hook": "Masih jaman rebutan colokan dan bawa banyak adaptor cuma buat ngecas Android sama iPhone bersamaan?",
       "sumber": "lab"
      }
     ]
@@ -186,68 +186,68 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Manajemen Termal Adaptor GaN untuk Mencegah Suhu Ekstrem saat Pengisian Daya Malam Hari",
-      "produk": "Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17",
-      "tiktok": "Sering ngecas iPhone semalaman di dekat tempat tidur? Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17 ini bisa jadi pilihan pengisi daya GaN yang ringkas. Langsung cek di keranjang kuning ya!",
-      "threads": "Buat yang butuh adaptor pendukung di malam hari, Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17 ini bisa kamu lirik agar pengisian daya tetap efisien. (link afiliasi)",
-      "facebook": "Mengisi daya ponsel semalaman terkadang membuat waswas jika kepala adaptor terasa panas saat dicolok berjam-jam. Bagi pengguna iPhone seri 12 hingga 17, Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17 hadir sebagai opsi kepala charger berteknologi GaN dengan pilihan daya PD 20W, 30W, hingga 35W untuk kebutuhan harian.",
+      "topik": "Pencahayaan Estetik Meja Belajar dengan Pengeras Suara Bentuk Robotik RGB",
+      "produk": "Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB",
+      "tiktok": "Bikin meja belajar makin hidup! Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB ini pas buat menemani aktivitas harian. Klik keranjang kuning buat cek detailnya!",
+      "threads": "Pencahayaan estetik ketemu pemutar musik bentuk unik. Ada Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB buat hias meja belajar. (link afiliasi)",
+      "facebook": "Suasana meja kerja atau belajar terasa membosankan dan sepi tanpa ada aksen dekorasi yang menarik perhatian. Untuk melengkapi area meja, ada opsi Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB yang ringkas dan fungsional.",
       "hashtag": [
-       "#ChargerGaN",
-       "#RAPAtech",
-       "#ChargeriPhone",
-       "#AksesorisHP"
-      ]
-     },
-     {
-      "topik": "Estetika Casing Silikon Deep Tone Anti-Noda Sidik Jari dengan Daya Cengkeram Aksesoris Kuat",
-      "produk": "Case magnetik silikon warna burgundy untuk iPhone 12-18",
-      "tiktok": "Tampilan case ponsel yang itu-itu saja mulai membosankan? Coba lirik Case magnetik silikon warna burgundy untuk iPhone 12-18 ini buat upgrade gaya. Yuk, checkout di keranjang kuning!",
-      "threads": "Bosan sama warna pelindung ponsel yang cepat kusam? Case magnetik silikon warna burgundy untuk iPhone 12-18 ini punya nuansa deep tone yang elegan. (link afiliasi)",
-      "facebook": "Mengganti casing ponsel kerap menjadi langkah mudah untuk menyegarkan tampilan gawai tanpa harus ribet. Case magnetik silikon warna burgundy untuk iPhone 12-18 memadukan material silikon dalam warna burgundy dengan dudukan magnetik yang cocok digunakan pada perangkat iPhone seri 12 sampai 18.",
-      "hashtag": [
-       "#CaseiPhone",
-       "#SiliconeCase",
-       "#BurgundyCase",
-       "#iPhoneCase"
-      ]
-     },
-     {
-      "topik": "Solusi Daya Tembak Langsung Tancap Portabel Saat Baterai Kritis di Kasir Pembayaran",
-      "produk": "Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C",
-      "tiktok": "Pernah panik mendadak kehabisan baterai pas giliran bayar? Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C ini siap jadi penolong langsung tancap. Cek keranjang kuning sekarang!",
-      "threads": "Momen baterai kritis saat mau transaksi memang merepotkan. Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C ini bisa jadi solusi cadangan daya yang ringkas. (link afiliasi)",
-      "facebook": "Situasi baterai ponsel yang drop saat antre melakukan pembayaran digital tentu menyulitkan jika harus mengeluarkan perangkat pengisi daya berukuran besar. Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C menawarkan kapasitas 5000mAh dalam bodi mini lengkap dengan dua tipe colokan untuk kemudahan pengisian portabel.",
-      "hashtag": [
-       "#PowerBankMini",
-       "#GOOJODOQ",
-       "#PowerBankPraktis",
-       "#AksesorisGadget"
-      ]
-     },
-     {
-      "topik": "Ketahanan Audio Tahan Air dan Debu Standar IP67 untuk Aktivitas di Area Basah",
-      "produk": "Speaker Bluetooth portable JBL Flip 6",
-      "tiktok": "Mau dengerin musik favorit di area santai tanpa ribet kabel? Speaker Bluetooth portable JBL Flip 6 ini pas banget dibawa ke mana saja. Yuk, klik keranjang kuning sekarang!",
-      "threads": "Lagi butuh teman audio yang mudah dibawa ke mana-mana? Speaker Bluetooth portable JBL Flip 6 ini cocok untuk mendengarkan lagu saat santai. (link afiliasi)",
-      "facebook": "Mendengarkan playlist favorit saat bersantai kini lebih leluasa dengan perangkat pengeras suara nirkabel yang mudah dipindahkan. Speaker Bluetooth portable JBL Flip 6 hadir memberikan keleluasaan menikmati musik lewat koneksi Bluetooth yang praktis dibawa dalam berbagai kegiatan santai harian Anda.",
-      "hashtag": [
-       "#JBLFlip6",
        "#SpeakerBluetooth",
-       "#SpeakerPortable",
-       "#AudioJBL"
+       "#DekorasiMeja",
+       "#RGB",
+       "#DAPVY7"
       ]
      },
      {
-      "topik": "Fleksibilitas Pengisian Daya Adaptif hingga 45W untuk Mengurangi Beban Bawaan Tas Kerja",
-      "produk": "Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17",
-      "tiktok": "Isi tas kerja terasa terlalu padat karena banyak colokan? Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 ini bisa meringkas bawaanmu. Cek produknya di keranjang kuning ya!",
-      "threads": "Biar ruang di tas kerja lebih lega tanpa banyak kepala charger, Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 ini layak jadi pertimbangan. (link afiliasi)",
-      "facebook": "Membawa beberapa adaptor pengisi daya sekaligus saat bekerja di luar ruangan kerap membuat tas terasa berat dan penuh. Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 menawarkan teknologi GaN dengan output Type-C 25W hingga 45W yang efisien untuk melengkapi kebutuhan gawai iPhone 15 hingga 17 kamu.",
+      "topik": "Kekuatan Audio Garang untuk Sesi Olahraga Komunitas Outdoor",
+      "produk": "Speaker Bluetooth portable JBL Charge 6",
+      "tiktok": "Workout outdoor bareng teman jadi lebih semangat! Pakai Speaker Bluetooth portable JBL Charge 6 biar suasana makin ramai. Langsung cek di keranjang kuning ya!",
+      "threads": "Latihan luar ruangan butuh pemutar musik yang praktis. Speaker Bluetooth portable JBL Charge 6 bisa jadi pilihan tepat buat nemenin olahraga bareng. (link afiliasi)",
+      "facebook": "Suara musik dari smartphone sering terdistorsi dan kalah kencang dari bisingnya angin saat latihan bersama di area terbuka. Solusi audio portabel seperti Speaker Bluetooth portable JBL Charge 6 siap menemani aktivitas komunal kamu di area outdoor.",
       "hashtag": [
-       "#ChargerGaN45W",
+       "#JBLCharge6",
+       "#SpeakerPortable",
+       "#WorkoutOutdoor",
+       "#Audio"
+      ]
+     },
+     {
+      "topik": "Kenyamanan Bentuk Ergonomis untuk Maraton Film dan Sesi Komunikasi Durasi Panjang",
+      "produk": "TWS earbuds JBL Wave 200",
+      "tiktok": "Nonton maraton tanpa bikin telinga ketarik! TWS earbuds JBL Wave 200 pas buat mendengarkan audio favorit kamu. Yuk klik keranjang kuning sekarang!",
+      "threads": "Buat yang suka dengar musik atau nonton film durasi panjang, TWS earbuds JBL Wave 200 hadir dengan desain nirkabel yang praktis. (link afiliasi)",
+      "facebook": "Telinga sering terasa pegal dan nyeri saat menggunakan earbuds berukuran besar dalam waktu lama. TWS earbuds JBL Wave 200 memberikan opsi perangkat audio nirkabel yang simpel untuk kebutuhan hiburan maupun komunikasi seharian.",
+      "hashtag": [
+       "#JBLWave200",
+       "#TWSEarbuds",
+       "#AudioNirkabel",
+       "#MaratonFilm"
+      ]
+     },
+     {
+      "topik": "Kepraktisan Karaoke Duet Impromptu untuk Acara Kumpul Keluarga Tanpa Setup Ruwet",
+      "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
+      "tiktok": "Kumpul keluarga makin seru tanpa repot pasang kabel! Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon siap buat bernyanyi bareng. Cek keranjang kuning sekarang!",
+      "threads": "Ingin karaoke di rumah tanpa setup rumit? Coba cek Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon ini buat acara kumpul bareng. (link afiliasi)",
+      "facebook": "Ingin bernyanyi bersama pasangan atau keluarga di rumah tanpa perlu sewa ruangan karaoke mahal atau memasang kabel audio TV yang rumit. Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon menawarkan kepraktisan karaoke langsung dari koneksi Bluetooth.",
+      "hashtag": [
+       "#LenyesS861",
+       "#SpeakerKaraoke",
+       "#KaraokeKeluarga",
+       "#AudioRumah"
+      ]
+     },
+     {
+      "topik": "Efisiensi Pengisian Daya Multi-Port Cepat untuk Ekosistem Dua Merek HP Berbeda",
+      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
+      "tiktok": "Ngecas iPhone dan Samsung sekaligus tanpa ribet banyak kepala charger! Pakai Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung. Buruan checkout di keranjang kuning!",
+      "threads": "Solusi ringkas buat yang punya perangkat beda merek. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung bikin area stop kontak lebih rapi. (link afiliasi)",
+      "facebook": "Harus membawa dan mencolok banyak kepala charger terpisah yang memenuhi stop kontak saat mengisi daya iPhone dan HP Samsung bersamaan. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung dirancang untuk efisiensi pengisian daya cepat dalam satu adapter.",
+      "hashtag": [
        "#RAPAtech",
-       "#ChargerTypeC",
-       "#AksesorisKerja"
+       "#ChargerGaN",
+       "#FastCharging",
+       "#iPhoneAndSamsung"
       ]
      }
     ]
@@ -258,53 +258,53 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Malam Pak Gembi, Rahma ingin melaporkan bahwa seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menyelesaikan tugasnya malam ini tanpa ada kendala atau kegagalan teknis. Hook Shorts global dan 5 materi caption produk affiliate sudah selesai diproduksi. Seluruh antrean konten disiapkan di bawah untuk posting 3 hari ke depan, menunggu keputusan dan posting manual langsung dari Bapak.",
+    "laporan_ceo": "Selamat malam Pak Gembi, saya Rahma. Laporan malam ini menunjukkan seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menyelesaikan tugasnya 100% tanpa ada yang gagal. Materi Shorts berbahasa Inggris dan 5 caption affiliate Indonesia sudah siap.",
     "perlu_dicek": [
-     "Final cut video Shorts garapan Bonyek apakah sudah sinkron dengan hook misteri radio Ohio 1973",
-     "Kesesuaian tautan keranjang produk affiliate dengan 5 draf caption buatan Mahim & Botak",
-     "Persetujuan jadwal tayang sebelum Bapak melakukan posting manual"
+     "Draft dan visualisasi YouTube Shorts/TikTok Inggris dengan hook 'In 1938, one radio broadcast convinced millions the world was ending.'",
+     "Kesesuaian 5 caption produk affiliate dengan materi video yang diproduksi Bonyek.",
+     "Jadwal dan antrean posting sebelum diunggah secara manual."
     ],
     "antrean": [
      {
       "hari": "Hari 1",
-      "jam_wib": "12:15 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate)",
-      "isi": "Caption: Manajemen Termal Adaptor GaN untuk Mencegah Suhu Ekstrem saat Pengisian Daya Malam Hari",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 1",
-      "jam_wib": "19:30 WIB",
-      "platform": "Instagram Reels / TikTok (Affiliate)",
-      "isi": "Caption: Estetika Casing Silikon Deep Tone Anti-Noda Sidik Jari dengan Daya Cengkeram Aksesoris Kuat",
+      "jam_wib": "12:00 WIB",
+      "platform": "TikTok / Instagram (Affiliate ID)",
+      "isi": "Pencahayaan Estetik Meja Belajar dengan Pengeras Suara Bentuk Robotik RGB",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 1",
       "jam_wib": "21:00 WIB",
-      "platform": "YouTube Shorts (Global / US-EU Target)",
-      "isi": "Shorts Hook: 'In 1973, radios across Ohio picked up a broadcast that didn't exist.'",
+      "platform": "YouTube Shorts (Global EN)",
+      "isi": "Hook: In 1938, one radio broadcast convinced millions the world was ending.",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
       "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate)",
-      "isi": "Caption: Solusi Daya Tembak Langsung Tancap Portabel Saat Baterai Kritis di Kasir Pembayaran",
+      "platform": "TikTok / Shopee Video (Affiliate ID)",
+      "isi": "Kekuatan Audio Garang untuk Sesi Olahraga Komunitas Outdoor",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
-      "jam_wib": "20:00 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate)",
-      "isi": "Caption: Ketahanan Audio Tahan Air dan Debu Standar IP67 untuk Aktivitas di Area Basah",
+      "jam_wib": "19:00 WIB",
+      "platform": "Instagram Reels / TikTok (Affiliate ID)",
+      "isi": "Kenyamanan Bentuk Ergonomis untuk Maraton Film dan Sesi Komunikasi Durasi Panjang",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 3",
-      "jam_wib": "19:00 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate)",
-      "isi": "Caption: Fleksibilitas Pengisian Daya Adaptif hingga 45W untuk Mengurangi Beban Bawaan Tas Kerja",
+      "jam_wib": "12:00 WIB",
+      "platform": "TikTok / Shopee Video (Affiliate ID)",
+      "isi": "Kepraktisan Karaoke Duet Impromptu untuk Acara Kumpul Keluarga Tanpa Setup Ruwet",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "19:30 WIB",
+      "platform": "Instagram Reels / TikTok (Affiliate ID)",
+      "isi": "Efisiensi Pengisian Daya Multi-Port Cepat untuk Ekosistem Dua Merek HP Berbeda",
       "status": "nunggu persetujuan CEO"
      }
     ]
