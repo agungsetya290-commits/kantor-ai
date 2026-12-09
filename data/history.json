@@ -1,5 +1,320 @@
 [
  {
+  "tanggal": "2026-12-09",
+  "jam": "15:00 WIB",
+  "status": "selesai",
+  "model": "gemini-3.6-flash",
+  "agents": {
+   "gendol": {
+    "nama": "Gendol",
+    "divisi": "Shorts & Editor",
+    "peran": "Trend hunter",
+    "catatan": "12 judul terbaca dari RSS",
+    "hasil": {
+     "ide": [
+      {
+       "judul_kerja": "SCP-096: The Four-Second Warning",
+       "sudut": "Horor atmosferik gaya analog tentang lore SCP-096 dengan narasi bahasa Inggris yang tenang tapi mencekam, memvisualisasikan rekaman arsip tanpa memperlihatkan wajah narator.",
+       "kenapa_nonton": "Memanfaatkan langsung tren giga-viral SCP-096 / Gmod di YouTube Shorts dan tren format microdrama yang diminati audiens global.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "The Franklin Expedition: Frozen in 1845",
+       "sudut": "Kisah sejarah singkat nan kelam tentang hilangnya kapal HMS Erebus dan Terror di Kutub Utara, dipadukan dengan desain suara ambience angin badai salju dan narasi ASMR horor.",
+       "kenapa_nonton": "Menggabungkan estetika ambience misteri dan sejarah nyata yang sangat disukai penonton niche luar negeri tanpa butuh talent di kamera.",
+       "sumber": "lab"
+      },
+      {
+       "judul_kerja": "Midnight Radio: 60-Second Micro-Horror",
+       "sudut": "Format microdrama horor sudut pandang pertama (POV) tentang stasiun radio misterius yang memancarkan frekuensi aneh di tengah hutan malam hari.",
+       "kenapa_nonton": "Mengangkat tren narasi microdrama yang sedang berkembang pesat di platform Shorts, mengandalkan kekuatan audio atmosferik untuk memicu kecemasan penonton.",
+       "sumber": "berita"
+      }
+     ]
+    }
+   },
+   "paero": {
+    "nama": "Paero",
+    "divisi": "Shorts & Editor",
+    "peran": "Naskah",
+    "hasil": {
+     "hook": "If you see its face, you have exactly four seconds.",
+     "naskah": [
+      {
+       "detik": "0-3",
+       "narasi": "If you see its face, you have exactly four seconds before it begins.",
+       "teks_layar": "[Top: by Agung] [Glitch Flicker In] 4 SECONDS LEFT"
+      },
+      {
+       "detik": "3-9",
+       "narasi": "This is SCP-096. Docile and motionless... until someone perceives its face, even in an old photo.",
+       "teks_layar": "[Top: by Agung] [VHS Scanline Pulse] SUBJECT: SCP-096"
+      },
+      {
+       "detik": "9-17",
+       "narasi": "The moment you look, it covers its face, weeping hysterically for a few seconds. Then, it starts running.",
+       "teks_layar": "[Top: by Agung] [Kinetic Zoom Shake] IT CRIES... THEN IT RUNS"
+      },
+      {
+       "detik": "17-26",
+       "narasi": "Nothing can stop it. Reinforced steel, deep ocean trenches—it tears through everything at terrifying speeds.",
+       "teks_layar": "[Top: by Agung] [Chromatic Aberration Flash] ZERO SURVIVORS"
+      },
+      {
+       "detik": "26-34",
+       "narasi": "An entire task force was once massacred because of just four blurry pixels in the background of a photograph.",
+       "teks_layar": "[Top: by Agung] [Pixelate to Glitch Snap] JUST FOUR PIXELS"
+      },
+      {
+       "detik": "34-39",
+       "narasi": "If you scrolled past a blurred photo right now... would you even know you triggered it?",
+       "teks_layar": "[Top: by Agung] [Slow Fade Distortion] DID YOU LOOK?"
+      }
+     ],
+     "cta": "If you scrolled past a blurred photo right now... would you even know you triggered it?",
+     "durasi_detik": 39
+    }
+   },
+   "bonyek": {
+    "nama": "Bonyek",
+    "divisi": "Shorts & Editor",
+    "peran": "Editor video",
+    "hasil": {
+     "shot": [
+      {
+       "detik": "0-3",
+       "visual": "Close-up visual samar wajah SCP-096 dalam kegelapan dengan overlay jam digital menghitung mundur dari 00:04 ke 00:00",
+       "teks": "4 SECONDS LEFT",
+       "animasi_teks": "Glitch Flicker In (durasi 0.5s)",
+       "transisi": "Glitch Snap Transisi (durasi 0.2s)",
+       "sfx": "Alarm Beep digital cepat + Static Glitch Sound"
+      },
+      {
+       "detik": "3-9",
+       "visual": "Footage arsip dokumen rahasia bernuansa VHS memperlihatkan siluet SCP-096 duduk membungkuk di ruang isolasi",
+       "teks": "SUBJECT: SCP-096",
+       "animasi_teks": "VHS Scanline Pulse (durasi 1.0s)",
+       "transisi": "Quick Zoom In (durasi 0.3s)",
+       "sfx": "Tape Rewind Noise + Heavy Heartbeat"
+      },
+      {
+       "detik": "9-17",
+       "visual": "SCP-096 menutup wajahnya sambil menangis histeris, lalu mendadak berdiri dan menerjang cepat ke arah kamera",
+       "teks": "IT CRIES... THEN IT RUNS",
+       "animasi_teks": "Kinetic Zoom Shake (durasi 0.4s per kata)",
+       "transisi": "Flash White Distortion (durasi 0.2s)",
+       "sfx": "High-pitched Screaming + Distorted Metal Footsteps"
+      },
+      {
+       "detik": "17-26",
+       "visual": "Montage cepat dinding baja tebal hancur terbelah dan visual kedalaman laut gelap yang tergoncang hebat",
+       "teks": "ZERO SURVIVORS",
+       "animasi_teks": "Chromatic Aberration Flash (durasi 0.3s)",
+       "transisi": "Directional Blur Wipe (durasi 0.2s)",
+       "sfx": "Heavy Metal Crash + Sub-Bass Explosion"
+      },
+      {
+       "detik": "26-34",
+       "visual": "Foto lama pemandangan gunung berpindah cepat dengan Zoom In ekstrim 500% ke 4 piksel buram di latar belakang",
+       "teks": "JUST FOUR PIXELS",
+       "animasi_teks": "Pixelate to Glitch Snap (durasi 0.5s)",
+       "transisi": "Glitch Cut (durasi 0.1s)",
+       "sfx": "Camera Shutter Click + Loud Static Burst"
+      },
+      {
+       "detik": "34-39",
+       "visual": "Visual bergerak perlahan menatap layar smartphone dengan efek cermin gelap, memudar pelan ke kegelapan total",
+       "teks": "DID YOU LOOK?",
+       "animasi_teks": "Slow Fade Distortion (durasi 1.2s)",
+       "transisi": "Fade to Black (durasi 1.0s)",
+       "sfx": "Eerie Horror Frequency + Distant Monster Echo"
+      }
+     ],
+     "musik": "Dark Ambient Suspense Drone bermula dari detik 0, mendadak beralih ke Fast Aggressive Industrial Cinematic Beat pada detik ke-9 hingga akhir (Volume -14dB)",
+     "safe_area": "Format Vertikal 9:16 (Shorts/Reels/TikTok). Margin atas 15%, bawah 20%, kiri/kanan 10%",
+     "by_agung": "Posisi tetap di Top-Center (bagian atas tengah frame), font Sans-Serif bold 12pt, warna putih opacity 75%, aktif dari detik 0-39"
+    }
+   },
+   "botak": {
+    "nama": "Botak",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Riset produk",
+    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
+    "hasil": {
+     "ide": [
+      {
+       "topik": "Optimalisasi Navigasi Tombol Kamera Fisik untuk Rekam Momen Spontan Tanpa Sentuh Layar",
+       "masalah_penonton": "Sering kehilangan momen cepat karena layar sentuh lambat diakses saat jari basah atau terburu-buru membuka kunci menu kamera.",
+       "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
+       "hook": "Lagi buru-buru pengen rekam momen langka tapi layar HP malah licin dan telat kebuka?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Solusi Kabel Kusut dan Tas Berantakan dengan Mekanisme Kabel Tarik Otomatis Praktis",
+       "masalah_penonton": "Kabel charger bawaan sering kusut, tersangkut kunci atau benda lain di tas, dan rawan putus akibat digulung asal-asalan.",
+       "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
+       "hook": "Capek benerin kabel kusut tiap kali mau ngecas HP di kendaraan umum?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Kemudahan Live Translate dan Ringkasan Catatan Rapat Otomatis untuk Produktivitas Kerja Cepat",
+       "masalah_penonton": "Kesulitan mencatat poin penting saat rapat daring bilingual dan repot berpindah aplikasi kamus saat berinteraksi dengan mitra luar negeri.",
+       "produk": "Samsung Galaxy S25 Series",
+       "hook": "Ketinggalan poin penting waktu rapat online sama klien luar negeri karena sibuk buka Google Translate?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Integrasi Notifikasi Pintar dan Pemantauan Kebugaran Harian dalam Ekosistem Terkoneksi",
+       "masalah_penonton": "Konsentrasi sering terpecah karena harus terus-menerus mengambil ponsel di saku hanya untuk memeriksa pesan singkat yang masuk.",
+       "produk": "Smartwatch Infinix GT Watch 5 Pro",
+       "hook": "Lagi fokus belajar atau kerja tapi layar HP terus nyala bikin buyar konsentrasi?",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Efisiensi Belajar dan Review Materi Menggunakan Fitur Split Screen pada Layar Luas",
+       "masalah_penonton": "Mata cepat lelah dan navigasi terasa sempit ketika harus membaca materi modul PDF sambil membuat catatan ringkas di layar kecil.",
+       "produk": "Tablet Pro11 16GB/512GB",
+       "hook": "Mata perih gara-gara maksa baca file materi tebal sambil ngetik catatan di layar HP yang sempit?",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "mahim": {
+    "nama": "Mahim",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Caption",
+    "hasil": {
+     "paket": [
+      {
+       "topik": "Optimalisasi Navigasi Tombol Kamera Fisik untuk Rekam Momen Spontan Tanpa Sentuh Layar",
+       "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
+       "tiktok": "Lagi buru-buru pengen rekam momen langka tapi layar HP malah licin dan telat kebuka? Rekam instan pakai tombol kamera fisik lebih praktis. Cek opsi iPhone 16 / 16 Plus second 128GB-512GB di keranjang kuning!",
+       "threads": "Kalian pernah kehilangan momen bagus cuma gara-gara layar HP susah diakses pas tangan basah? Kehadiran tombol kamera fisik bikin rekam video spontan jadi lebih cepat tanpa sentuh layar. Opsi iPhone 16 / 16 Plus second 128GB-512GB ini bisa jadi pertimbangan. (link afiliasi)",
+       "facebook": "Momen spontan sering kali terlewat hanya karena kendala layar sentuh yang lambat diakses saat terburu-buru atau kondisi jari sedang basah. Navigasi tombol kamera fisik memberikan kemudahan untuk mengambil gambar atau merekam secara cepat tanpa perlu membuka kunci menu. Bagi yang mencari unit bekas, iPhone 16 / 16 Plus second 128GB-512GB dapat menjadi pilihan untuk mendukung kebutuhan dokumentasi harian Anda.",
+       "hashtag": [
+        "#iPhone16Second",
+        "#KameraHP",
+        "#HPBekas"
+       ]
+      },
+      {
+       "topik": "Solusi Kabel Kusut dan Tas Berantakan dengan Mekanisme Kabel Tarik Otomatis Praktis",
+       "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
+       "tiktok": "Capek benerin kabel kusut tiap kali mau ngecas HP di kendaraan umum? Pakai Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik biar ringkas. Klik keranjang kuning sekarang!",
+       "threads": "Buka tas mau ambil charger tapi kabelnya malah melilit ke mana-mana tentu sangat merepotkan. Mekanisme kabel tarik otomatis membantu menjaga tas tetap rapi saat bepergian. Coba cek Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik ini. (link afiliasi)",
+       "facebook": "Masalah kabel charger yang kusut dan tersangkut benda lain di dalam tas sering kali membuat penyimpanan menjadi tidak rapi dan rawan merusak kabel. Penggunaan Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik menghadirkan solusi praktis lewat mekanisme kabel yang dapat ditarik sesuai kebutuhan, sehingga pengisian daya di perjalanan jadi lebih efisien dan rapi.",
+       "hashtag": [
+        "#PowerBank,#RAPAtech,#AksesoriGadget"
+       ]
+      },
+      {
+       "topik": "Kemudahan Live Translate dan Ringkasan Catatan Rapat Otomatis untuk Produktivitas Kerja Cepat",
+       "produk": "Samsung Galaxy S25 Series",
+       "tiktok": "Ketinggalan poin penting waktu rapat online sama klien luar negeri karena sibuk buka Google Translate? Lebih praktis pakai Samsung Galaxy S25 Series. Beli sekarang di keranjang kuning!",
+       "threads": "Sering kerepotan bagi fokus antara mencatat isi rapat dan menerjemahkan bahasa asing? Fitur penterjemah langsung dan pembuat ringkasan catatan otomatis sangat membantu efisiensi kerja harian. Perangkat Samsung Galaxy S25 Series bisa mendukung kebutuhan tersebut. (link afiliasi)",
+       "facebook": "Kesulitan mengikuti alur rapat daring berbahasa asing sekaligus mencatat poin penting dapat menghambat produktivitas kerja. Kehadiran fitur translasi langsung serta pembuat ringkasan otomatis mempermudah interaksi dengan mitra luar negeri tanpa perlu berpindah aplikasi. Samsung Galaxy S25 Series hadir sebagai perangkat penunjang yang tepat untuk meningkatkan efisiensi kerja harian Anda.",
+       "hashtag": [
+        "#SamsungGalaxyS25Series",
+        "#ProduktivitasKerja",
+        "#RapatOnline"
+       ]
+      },
+      {
+       "topik": "Integrasi Notifikasi Pintar dan Pemantauan Kebugaran Harian dalam Ekosistem Terkoneksi",
+       "produk": "Smartwatch Infinix GT Watch 5 Pro",
+       "tiktok": "Lagi fokus belajar atau kerja tapi layar HP terus nyala bikin buyar konsentrasi? Pantau notifikasi langsung dari pergelangan tangan pakai Smartwatch Infinix GT Watch 5 Pro. Cek keranjang kuning!",
+       "threads": "Konsentrasi sering kali terpecah akibat harus berulang kali mengambil ponsel di saku hanya untuk mengecek pesan masuk. Menggunakan Smartwatch Infinix GT Watch 5 Pro memudahkan pemantauan notifikasi dan kebugaran harian agar fokus tetap terjaga. (link afiliasi)",
+       "facebook": "Aktivitas kerja atau belajar sering kali terganggu oleh dorongan untuk terus memeriksa ponsel setiap kali ada notifikasi masuk. Integrasi notifikasi pintar pada pergelangan tangan membantu memfilter informasi penting tanpa harus menghentikan pekerjaan. Smartwatch Infinix GT Watch 5 Pro menjadi opsi tepat untuk menjaga fokus sekaligus memantau kebugaran harian secara efisien.",
+       "hashtag": [
+        "#InfinixGTWatch5Pro",
+        "#Smartwatch",
+        "#GadgetKerja"
+       ]
+      },
+      {
+       "topik": "Efisiensi Belajar dan Review Materi Menggunakan Fitur Split Screen pada Layar Luas",
+       "produk": "Tablet Pro11 16GB/512GB",
+       "tiktok": "Mata perih gara-gara maksa baca file materi tebal sambil ngetik catatan di layar HP yang sempit? Pakai Tablet Pro11 16GB/512GB dengan layar luas biar lebih nyaman. Cek keranjang kuning!",
+       "threads": "Membaca modul PDF tebal sambil membuat ringkasan di layar ponsel yang kecil memang membuat mata cepat lelah. Fitur split screen pada layar luas seperti Tablet Pro11 16GB/512GB bikin kegiatan membaca dan mencatat jadi jauh lebih efisien. (link afiliasi)",
+       "facebook": "Membaca dokumen materi pelajaran yang tebal sambil mengetik catatan pada layar ponsel yang sempit sering membuat mata lelah dan navigasi terasa terbatas. Pemanfaatan layar yang lebih luas dengan fitur split screen sangat membantu membagi tampilan antara dokumen dan aplikasi catatan. Tablet Pro11 16GB/512GB dapat menjadi pilihan sarana belajar yang nyaman dan efisien.",
+       "hashtag": [
+        "#TabletPro11",
+        "#TabletBelajar",
+        "#Produktivitas"
+       ]
+      }
+     ]
+    }
+   },
+   "rahma": {
+    "nama": "Rahma",
+    "divisi": "Sekretariat",
+    "peran": "Sekretaris CEO",
+    "hasil": {
+     "laporan_ceo": "Selamat malam Pak Gembi. Laporan malam ini: seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menyelesaikan tugasnya 100% dan tidak ada pekerjaan yang gagal. Mohon Bapak memeriksa hook Shorts serta 5 opsi caption affiliate yang telah disiapkan sebelum diposting secara manual.",
+     "perlu_dicek": [
+      "Hook YouTube Shorts bahasa Inggris dari Paero/Bonyek: 'If you see its face, you have exactly four seconds.'",
+      "Kesesuaian 5 draft caption affiliate dari Mahim dengan video produk"
+     ],
+     "antrean": [
+      {
+       "hari": "Hari 1",
+       "jam_wib": "07:00 WIB",
+       "platform": "YouTube Shorts (Target US/EU)",
+       "isi": "Hook: If you see its face, you have exactly four seconds.",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 1",
+       "jam_wib": "12:00 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Optimalisasi Navigasi Tombol Kamera Fisik untuk Rekam Momen Spontan Tanpa Sentuh Layar",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 1",
+       "jam_wib": "19:00 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Solusi Kabel Kusut dan Tas Berantakan dengan Mekanisme Kabel Tarik Otomatis Praktis",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "12:30 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Kemudahan Live Translate dan Ringkasan Catatan Rapat Otomatis untuk Produktivitas Kerja Cepat",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "19:30 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Integrasi Notifikasi Pintar dan Pemantauan Kebugaran Harian dalam Ekosistem Terkoneksi",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "19:00 WIB",
+       "platform": "TikTok / Instagram Reels (Affiliate ID)",
+       "isi": "Efisiensi Belajar dan Review Materi Menggunakan Fitur Split Screen pada Layar Luas",
+       "status": "nunggu persetujuan CEO"
+      }
+     ]
+    }
+   }
+  },
+  "log": [
+   "Gendol trend hunter selesai",
+   "Paero naskah selesai",
+   "Bonyek editor video selesai",
+   "Botak riset produk selesai",
+   "Mahim caption selesai",
+   "Rahma sekretaris ceo selesai"
+  ],
+  "error": null
+ },
+ {
   "tanggal": "2026-12-08",
   "jam": "15:00 WIB",
   "status": "sebagian",
@@ -1651,328 +1966,5 @@
    "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   ],
   "error": "5 agent gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
- },
- {
-  "tanggal": "2026-12-02",
-  "jam": "15:00 WIB",
-  "status": "selesai",
-  "model": "gemini-3.6-flash",
-  "agents": {
-   "gendol": {
-    "nama": "Gendol",
-    "divisi": "Shorts & Editor",
-    "peran": "Trend hunter",
-    "catatan": "12 judul terbaca dari RSS",
-    "hasil": {
-     "ide": [
-      {
-       "judul_kerja": "The 1920s Tape That Wasn't Supposed to Exist",
-       "sudut": "Mikro-drama horor atmosferik format 9:16 berupa rekaman arsip fiktif berestetika vintage dengan narasi bahasa Inggris yang mencekam dan efek audio binaural.",
-       "kenapa_nonton": "Mengkapitalisasi tren 'YouTubers Took Over Horror' dan populernya 'Microdramas' di YouTube Shorts; menarik penonton global pecinta misteri/horor tanpa butuh menampilkan wajah.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "3 AM in 1888 London: The Forgotten Fog",
-       "sudut": "Kombinasi sejarah singkat kelam (dark history) dengan visual atmosferik malam hari dan ambience suara hujan/angin, diiringi narasi deep voice Bahasa Inggris.",
-       "kenapa_nonton": "Penonton luar negeri menyukai konten rilaksasi/ambience yang digabung dengan storytelling sejarah misterius untuk ditonton menjelang tidur.",
-       "sumber": "lab"
-      },
-      {
-       "judul_kerja": "Rule #4: Never Answer the Window After Midnight",
-       "sudut": "Horor psikologis gaya microdrama berbasis 'rules/creepypasta' dari sudut pandang kamera pengawas (CCTV POV) dan narasi bisikan (ASMR/whisper) Bahasa Inggris.",
-       "kenapa_nonton": "Mengikuti tren pemformatan 'Microdramas' di YouTube yang sangat adiktif dan menciptakan ketegangan instan dalam waktu kurang dari 60 detik secara faceless.",
-       "sumber": "berita"
-      }
-     ]
-    }
-   },
-   "paero": {
-    "nama": "Paero",
-    "divisi": "Shorts & Editor",
-    "peran": "Naskah",
-    "hasil": {
-     "hook": "This audio tape was recorded in 1926... and it was never meant to be found.",
-     "naskah": [
-      {
-       "detik": "0-3",
-       "narasi": "This audio tape was recorded in 1926... and it was never meant to be found.",
-       "teks_layar": "[Atas: 'by Agung' - Fade in halus] [Tengah: 'FORBIDDEN TAPE: 1926' - Efek Glitch Typewriter]"
-      },
-      {
-       "detik": "3-10",
-       "narasi": "In a flooded basement in Boston, archivists discovered a sealed wax cylinder labeled with a single word: 'STOP'.",
-       "teks_layar": "[Atas: 'by Agung'] [Tengah: 'FOUND IN BOSTON, 1926' - Efek Dusty Film Burn Zoom In]"
-      },
-      {
-       "detik": "10-18",
-       "narasi": "When digitized, it didn't capture music. It captured a man counting down in a dialect that hasn't existed for thousands of years.",
-       "teks_layar": "[Atas: 'by Agung'] [Tengah: 'NOT MUSIC... A COUNTDOWN' - Efek Flicker & Text Shake]"
-      },
-      {
-       "detik": "18-28",
-       "narasi": "At zero, the static clears, and a voice whispers your exact name—recorded seventy years before you were even born.",
-       "teks_layar": "[Atas: 'by Agung'] [Tengah: 'IT SPOKE YOUR NAME' - Efek Distortion Dissolve & Red Glow]"
-      },
-      {
-       "detik": "28-35",
-       "narasi": "Listen closely with headphones... can you hear the faint breathing right behind your left ear?",
-       "teks_layar": "[Atas: 'by Agung'] [Tengah: 'USE HEADPHONES 🎧' - Efek Pulse Blink Merah]"
-      },
-      {
-       "detik": "35-40",
-       "narasi": "If this tape appeared on your doorstep today, would you dare to play the full recording?",
-       "teks_layar": "[Atas: 'by Agung'] [Tengah: 'WOULD YOU PLAY IT?' - Efek Kinetic Zoom-in Glitch]"
-      }
-     ],
-     "cta": "If this tape appeared on your doorstep today, would you dare to play the full recording?",
-     "durasi_detik": 40
-    }
-   },
-   "bonyek": {
-    "nama": "Bonyek",
-    "divisi": "Shorts & Editor",
-    "peran": "Editor video",
-    "hasil": {
-     "shot": [
-      {
-       "detik": "0-3",
-       "visual": "Close-up pita kaset tua berputar lambat dalam pencahayaan gelap dengan efek grain film 1920-an.",
-       "teks": "FORBIDDEN TAPE: 1926",
-       "animasi_teks": "Glitch Typewriter (Durasi: 1.5 detik)",
-       "transisi": "Cut to Black dengan efek Tape Stop",
-       "sfx": "Suara putaran pita kaset mekanis + tape hiss + derik glitch"
-      },
-      {
-       "detik": "3-10",
-       "visual": "Footage atmosferik ruang bawah tanah tergenang air di Boston, siluet tabung lilin antik di sudut remang.",
-       "teks": "FOUND IN BOSTON, 1926",
-       "animasi_teks": "Dusty Film Burn Zoom In (Durasi: 2.0 detik)",
-       "transisi": "Film Burn Dissolve ke Hitam",
-       "sfx": "Suara tetesan air ruangan basah + gema bass rumble rendah"
-      },
-      {
-       "detik": "10-18",
-       "visual": "Visualisasi gelombang suara analog di monitor CRT tua yang bergetar abnormal.",
-       "teks": "NOT MUSIC... A COUNTDOWN",
-       "animasi_teks": "Flicker & Text Shake (Durasi: 2.5 detik)",
-       "transisi": "Static Signal Glitch Flash",
-       "sfx": "Suara frekuensi radio terdistorsi + desis gelombang pendek + bass drop"
-      },
-      {
-       "detik": "18-28",
-       "visual": "Bayangan sosok tanpa wajah perlahan maju dari kegelapan total ke arah kamera.",
-       "teks": "IT SPOKE YOUR NAME",
-       "animasi_teks": "Distortion Dissolve & Red Glow (Durasi: 3.0 detik)",
-       "transisi": "Zoom Blur Red Vignette Transition",
-       "sfx": "Bisikan binaural merinding (panning kiri-kanan) + stinger horor mendadak"
-      },
-      {
-       "detik": "28-35",
-       "visual": "Extreme close-up telinga manusia dalam remang-remang, tampak distorsi bayangan bergerak di latar belakang.",
-       "teks": "USE HEADPHONES 🎧",
-       "animasi_teks": "Pulse Blink Merah (Durasi: 2.0 detik, berulang)",
-       "transisi": "Slow Crossfade",
-       "sfx": "Suara napas berat terengah-engah tepat di kanal audio kiri + detak jantung"
-      },
-      {
-       "detik": "35-40",
-       "visual": "Kamera sudut rendah menatap pintu rumah tua di malam hari, kaset antik tergeletak di ambang pintu.",
-       "teks": "WOULD YOU PLAY IT?",
-       "animasi_teks": "Kinetic Zoom-in Glitch (Durasi: 1.2 detik)",
-       "transisi": "Hard Cut to Black",
-       "sfx": "Suara pintu berdecit pelan + dentuman sub-bass penutup yang berat"
-      }
-     ],
-     "musik": "Dark Ambient Horror Synth pad dipadu vinyl static noise overlay (Volume: 40% di awal, naik ke 70% di detik 18-28, fade-out mendadak di detik 40).",
-     "safe_area": "Format Vertikal 9:16 (TikTok/Reels/Shorts). Jaga teks utama di area tengah. Kosongkan 15% area bawah untuk UI caption dan 10% kanan untuk tombol interaksi.",
-     "by_agung": "Posisi terpasang statis di Top Center (atas tengah frame), teks 'by Agung', font Minimalist Sans-Serif ukuran kecil (12pt), warna putih dengan opacity 70% dan shadow tipis."
-    }
-   },
-   "botak": {
-    "nama": "Botak",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Riset produk",
-    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
-    "hasil": {
-     "ide": [
-      {
-       "topik": "Kemudahan Split Screen Multitasking untuk Resume Catatan Kuliah Digital",
-       "masalah_penonton": "Kesulitan belajar mandiri karena harus terus-menerus bolak-balik aplikasi antara dokumen PDF materi dan aplikasi catatan.",
-       "produk": "Tablet Android (cek merek dan tipe di halaman produk)",
-       "hook": "Stop bolak-balik tab yang bikin fokus buyar pas lagi resume materi!",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Kenyamanan Audio Privat Tanpa Kebocoran Suara di Area Publik",
-       "masalah_penonton": "Sering merasa canggung karena suara audio dari earphone biasa bocor dan terdengar oleh orang di sekitar saat di ruang tenang.",
-       "produk": "Headphone Bluetooth GOOJODOQ",
-       "hook": "Sering ditegur teman kamar atau perpustakaan gara-gara suara audio kamu kedengaran keluar?",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Rutinitas Memperdengarkan Murottal Otomatis Tanpa Ketergantungan Layar HP",
-       "masalah_penonton": "Kesulitan menjaga konsistensi memperdengarkan lantunan ayat suci di rumah karena HP sering terpakai untuk notifikasi lain.",
-       "produk": "Speaker Quran murottal ZIKI 101",
-       "hook": "Bikin suasana rumah makin adem tiap pagi tanpa perlu ngorbanin HP buat muter audio!",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Perlindungan Ganda Benturan Gesekan Kunci dan Benda Tajam dalam Tas",
-       "masalah_penonton": "Khawatir bodi dan layar smartphone baru lecet atau retak akibat bergesekan dengan benda keras di dalam tas sehari-hari.",
-       "produk": "Paket case kulit MagSafe RAPAtech dan tempered glass untuk iPhone 15/16",
-       "hook": "HP jutaan lecet cuma gara-gara ketumpuk kunci rumah di dalam tas?",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Efisiensi Dimensi Adaptor GaN untuk Penghematan Ruang Steker di Tempat Umum",
-       "masalah_penonton": "Kepala charger berukuran tebal yang sering memblokir lubang colokan sebelah saat mengisi daya di steker umum atau kafe.",
-       "produk": "Charger GaN RAPAtech 30W/35W/45W Type-C untuk iPhone 15-17",
-       "hook": "Malu gak sih kalau kepala charger kamu makan tempat sampai nutupin colokan orang lain?",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "mahim": {
-    "nama": "Mahim",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Caption",
-    "hasil": {
-     "paket": [
-      {
-       "topik": "Kemudahan Split Screen Multitasking untuk Resume Catatan Kuliah Digital",
-       "produk": "Tablet Android (cek merek dan tipe di halaman produk)",
-       "tiktok": "Stop bolak-balik tab yang bikin fokus buyar pas lagi resume materi! Belajar jadi lebih praktis saat dokumen PDF dan aplikasi catatan terbuka berdampingan. Cek Tablet Android (cek merek dan tipe di halaman produk) di keranjang kuning sekarang!",
-       "threads": "Pernah merasa capek sendiri karena harus bolak-balik aplikasi materi dan catatan waktu lagi belajar? Layar yang terbatas kadang bikin proses nulis resume jadi terhambat. Penggunaan Tablet Android (cek merek dan tipe di halaman produk) membantu membagi layar jadi dua aplikasi sekaligus. (link afiliasi)",
-       "facebook": "Proses merangkum materi kuliah sering kali menyita waktu jika harus berpindah-pindah layar antara file PDF dan aplikasi catatan. Masalah ini kerap membuat fokus belajar berkurang. Solusi praktisnya adalah menggunakan Tablet Android (cek merek dan tipe di halaman produk) untuk mempermudah kegiatan belajar mandiri dengan tampilan berdampingan. Silakan cek detail produknya untuk informasi lebih lanjut.",
-       "hashtag": [
-        "#belajardigital",
-        "#resumekuliah",
-        "#tabletandroid",
-        "#multitasking"
-       ]
-      },
-      {
-       "topik": "Kenyamanan Audio Privat Tanpa Kebocoran Suara di Area Publik",
-       "produk": "Headphone Bluetooth GOOJODOQ",
-       "tiktok": "Sering ditegur teman kamar atau perpustakaan gara-gara suara audio kamu kedengaran keluar? Jaga kenyamanan bersama saat mendengarkan audio pakai Headphone Bluetooth GOOJODOQ. Klik keranjang kuning sekarang!",
-       "threads": "Suara earphone yang bocor di ruang tenang memang bikin serba salah dan canggung sama orang sekitar. Mendengarkan audio di area publik bakal lebih nyaman tanpa mengganggu orang lain kalau pakai Headphone Bluetooth GOOJODOQ. (link afiliasi)",
-       "facebook": "Mendengarkan musik atau materi perkuliahan di tempat umum seperti perpustakaan dan ruang bersama sering kali menimbulkan ketidaknyamanan jika suara audio bocor dan terdengar oleh orang lain. Untuk menjaga privasi pendengaran di ruang tenang, Headphone Bluetooth GOOJODOQ dapat menjadi pilihan yang tepat. Cek spesifikasi lengkapnya pada halaman produk.",
-       "hashtag": [
-        "#headphonebluetooth",
-        "#goojodoq",
-        "#audioprivat",
-        "#ruangtenang"
-       ]
-      },
-      {
-       "topik": "Rutinitas Memperdengarkan Murottal Otomatis Tanpa Ketergantungan Layar HP",
-       "produk": "Speaker Quran murottal ZIKI 101",
-       "tiktok": "Bikin suasana rumah makin adem tiap pagi tanpa perlu ngorbanin HP buat muter audio! Putar murottal langsung dari Speaker Quran murottal ZIKI 101 agar HP tetap bebas dipakai. Dapatkan produknya di keranjang kuning!",
-       "threads": "Niat hati mau rutin muter lantunan ayat suci di rumah, tapi HP sering terdistraksi notifikasi masuk atau harus dipakai urusan lain. Speaker Quran murottal ZIKI 101 ini hadir supaya lantunan murottal tetap berjalan tanpa mengganggu fungsi ponsel. (link afiliasi)",
-       "facebook": "Menjaga konsistensi memperdengarkan murottal di rumah terkadang terkendala karena ponsel utama sering terpakai untuk komunikasi atau media sosial. Dengan menghadirkan Speaker Quran murottal ZIKI 101, pemutaran murottal bisa terus berjalan tanpa membebani daya dan fungsi ponsel Anda. Informasi lengkap mengenai produk ini dapat dilihat pada rincian produk.",
-       "hashtag": [
-        "#speakerquran",
-        "#ziki101",
-        "#murottal",
-        "#suasanarumah"
-       ]
-      },
-      {
-       "topik": "Perlindungan Ganda Benturan Gesekan Kunci dan Benda Tajam dalam Tas",
-       "produk": "Paket case kulit MagSafe RAPAtech dan tempered glass untuk iPhone 15/16",
-       "tiktok": "HP jutaan lecet cuma gara-gara ketumpuk kunci rumah di dalam tas? Hindari risiko bodi dan layar tergores pakai Paket case kulit MagSafe RAPAtech dan tempered glass untuk iPhone 15/16. Checkout langsung di keranjang kuning!",
-       "threads": "Menaruh smartphone di dalam tas berbarengan dengan kunci atau benda keras lain sering bikin waswas layar dan bodinya lecet. Untuk perlindungan ekstra dari benturan dan gesekan, bisa gunakan Paket case kulit MagSafe RAPAtech dan tempered glass untuk iPhone 15/16. (link afiliasi)",
-       "facebook": "Gesekan antara benda keras seperti kunci rumah dan ponsel di dalam tas sehari-hari merupakan salah satu penyebab utama bodi atau layar smartphone tergores. Penggunaan Paket case kulit MagSafe RAPAtech dan tempered glass untuk iPhone 15/16 dapat meminimalisir risiko kerusakan fisik tersebut secara bersamaan. Simak detail produk selengkapnya di toko.",
-       "hashtag": [
-        "#rapatech",
-        "#caseiphone",
-        "#temperedglass",
-        "#pelindunghp"
-       ]
-      },
-      {
-       "topik": "Efisiensi Dimensi Adaptor GaN untuk Penghematan Ruang Steker di Tempat Umum",
-       "produk": "Charger GaN RAPAtech 30W/35W/45W Type-C untuk iPhone 15-17",
-       "tiktok": "Malu gak sih kalau kepala charger kamu makan tempat sampai nutupin colokan orang lain? Beralih ke Charger GaN RAPAtech 30W/35W/45W Type-C untuk iPhone 15-17 yang berukuran ringkas. Yuk cek keranjang kuning!",
-       "threads": "Colokan di kafe atau tempat umum sering kali terbatas, dan kepala charger berukuran tebal malah menghalangi lubang steker di sebelahnya. Masalah ini bisa diatasi dengan memilih Charger GaN RAPAtech 30W/35W/45W Type-C untuk iPhone 15-17 yang hemat ruang. (link afiliasi)",
-       "facebook": "Ukuran kepala charger yang terlalu besar acap kali memblokir lubang steker di sebelahnya saat mengisi daya di steker umum. Charger GaN RAPAtech 30W/35W/45W Type-C untuk iPhone 15-17 dirancang dengan efisiensi dimensi untuk menghemat ruang colokan tanpa mengganggu orang lain. Cek informasi selengkapnya pada halaman produk.",
-       "hashtag": [
-        "#chargergan",
-        "#rapatech",
-        "#chargeriphone",
-        "#aksesorishp"
-       ]
-      }
-     ]
-    }
-   },
-   "rahma": {
-    "nama": "Rahma",
-    "divisi": "Sekretariat",
-    "peran": "Sekretaris CEO",
-    "hasil": {
-     "laporan_ceo": "Selamat malam Bos Gembi, ini laporan dari Rahma. Seluruh tugas tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah selesai 100% dan tidak ada pekerjaan yang gagal. Semua draf konten sudah siap, tinggal menunggu pemeriksaan dan eksekusi posting manual dari Bos Gembi.",
-     "perlu_dicek": [
-      "Hook video Shorts bahasa Inggris (audio tape 1926)",
-      "Kesesuaian naskah visual video dengan 5 caption affiliate lokal",
-      "Jadwal final antrean posting sebelum dipublikasikan"
-     ],
-     "antrean": [
-      {
-       "hari": "Hari 1",
-       "jam_wib": "12:00 WIB",
-       "platform": "TikTok / IG Reels (Affiliate ID)",
-       "isi": "Kemudahan Split Screen Multitasking untuk Resume Catatan Kuliah Digital",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "19:00 WIB",
-       "platform": "TikTok / IG Reels (Affiliate ID)",
-       "isi": "Kenyamanan Audio Privat Tanpa Kebocoran Suara di Area Publik",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "02:00 WIB",
-       "platform": "YouTube Shorts (Target US/EU)",
-       "isi": "Hook: This audio tape was recorded in 1926... and it was never meant to be found.",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "12:30 WIB",
-       "platform": "TikTok / IG Reels (Affiliate ID)",
-       "isi": "Rutinitas Memperdengarkan Murottal Otomatis Tanpa Ketergantungan Layar HP",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 3",
-       "jam_wib": "19:00 WIB",
-       "platform": "TikTok / IG Reels (Affiliate ID)",
-       "isi": "Perlindungan Ganda Benturan Gesekan Kunci dan Benda Tajam dalam Tas",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 3",
-       "jam_wib": "21:00 WIB",
-       "platform": "TikTok / IG Reels (Affiliate ID)",
-       "isi": "Efisiensi Dimensi Adaptor GaN untuk Penghematan Ruang Steker di Tempat Umum",
-       "status": "nunggu persetujuan CEO"
-      }
-     ]
-    }
-   }
-  },
-  "log": [
-   "Gendol trend hunter selesai",
-   "Paero naskah selesai",
-   "Bonyek editor video selesai",
-   "Botak riset produk selesai",
-   "Mahim caption selesai",
-   "Rahma sekretaris ceo selesai"
-  ],
-  "error": null
  }
 ]
