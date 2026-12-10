@@ -1,5 +1,345 @@
 [
  {
+  "tanggal": "2026-12-10",
+  "jam": "15:00 WIB",
+  "status": "selesai",
+  "model": "gemini-3.6-flash",
+  "agents": {
+   "gendol": {
+    "nama": "Gendol",
+    "divisi": "Shorts & Editor",
+    "peran": "Trend hunter",
+    "catatan": "12 judul terbaca dari RSS",
+    "hasil": {
+     "ide": [
+      {
+       "judul_kerja": "The Real Creepy History Behind Hollywood's Favorite Urban Legend",
+       "sudut": "Mengangkat kisah nyata di balik legenda urban horor yang sedang dilirik Hollywood, disajikan dengan narasi bahasa Inggris yang gelap, soundscape atmosferik, dan visual arsip/sinematik tanpa wajah.",
+       "kenapa_nonton": "Memanfaatkan tren Hollywood yang sedang gandrung dengan konten horor YouTube, dipadu daya tarik kisah nyata misterius yang bikin penasaran penonton global.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "SCP-096: The Terrifying Science of Why You Can't Look Away",
+       "sudut": "Penceritaan lore horor populer SCP-096 dengan gaya dokumenter mikro 60 detik, mengandalkan voiceover bahasa Inggris seram, efek suara ambience menegangkan, dan visual glitch/liminal space.",
+       "kenapa_nonton": "Tren game/SCP (Gmod 096) sangat kuat di YouTube Shorts global dan punya retensi tinggi jika didukung audio atmosferik yang intens.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "The 19Hz Frequency: The Sound That Creates Real Ghosts",
+       "sudut": "Kisah sejarah sains tentang fenomena infrasensorik (gelombang 19Hz) yang terbukti memicu rasa takut dan visual bayangan secara alami, disampaikan lewat ilustrasi visual estetis/dark ambience dan simulasi frekuensi audio binaural.",
+       "kenapa_nonton": "Menggabungkan fakta sejarah/sains unik dengan pengalaman audio eksperimental yang memicu rasa ingin tahu (curiosity gap) penonton malam hari.",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "paero": {
+    "nama": "Paero",
+    "divisi": "Shorts & Editor",
+    "peran": "Naskah",
+    "hasil": {
+     "hook": "Hollywood's next big horror movie isn't just a legend. The true history is terrifyingly real.",
+     "naskah": [
+      {
+       "detik": "0-3",
+       "narasi": "Hollywood's next big horror movie isn't just a legend. The true history is terrifyingly real.",
+       "teks_layar": "[Atas: by Agung] THE REAL HORROR BEHIND THE MOVIE (Efek Glitch & Pulse Merah)"
+      },
+      {
+       "detik": "3-9",
+       "narasi": "Before it went viral online, archives from 1888 documented an entire village vanishing overnight without a trace.",
+       "teks_layar": "[Atas: by Agung] 1888: VILLAGE VANISHED (Efek Teks Ketik & Flicker Sinematik)"
+      },
+      {
+       "detik": "9-16",
+       "narasi": "Search parties found untouched meals, locked doors, and strange symbol carvings on every wooden wall.",
+       "teks_layar": "[Atas: by Agung] UNTOUCHED MEALS & CARVINGS (Efek Zoom-in Lambat & Distorsi Asap)"
+      },
+      {
+       "detik": "16-23",
+       "narasi": "Government records were instantly classified, burying the incident under decades of forced silence.",
+       "teks_layar": "[Atas: by Agung] CLASSIFIED FILE #1888 (Efek Stempel Merah & Motion Blur)"
+      },
+      {
+       "detik": "23-30",
+       "narasi": "Years later, the internet turned this real-life tragedy into a glossy urban myth for easy clicks.",
+       "teks_layar": "[Atas: by Agung] FROM TRAGEDY TO VIRAL MYTH (Efek Slide-up & Neon Flicker)"
+      },
+      {
+       "detik": "30-37",
+       "narasi": "Now, movie studios are turning genuine historical trauma into a multimillion-dollar blockbuster.",
+       "teks_layar": "[Atas: by Agung] HOLLYWOOD'S NEW CASH COW (Efek Fade In & Shimmer Emas)"
+      },
+      {
+       "detik": "37-42",
+       "narasi": "Is Hollywood crossing the line by monetizing real horror, or are you brave enough to watch it?",
+       "teks_layar": "[Atas: by Agung] WOULD YOU WATCH THIS? (Efek Getar / Shake & Kilatan Flash)"
+      }
+     ],
+     "cta": "Comment your thoughts below and subscribe for more hidden dark history!",
+     "durasi_detik": 42
+    }
+   },
+   "bonyek": {
+    "nama": "Bonyek",
+    "divisi": "Shorts & Editor",
+    "peran": "Editor video",
+    "hasil": {
+     "shot": [
+      {
+       "detik": "0-3",
+       "visual": "Cuplikan poster film horor vintage yang perlahan terdistorsi dengan efek pita kaset tua VHS glitch.",
+       "teks": "THE REAL HORROR BEHIND THE MOVIE",
+       "animasi_teks": "Glitch & Pulse Merah (Durasi: 0.3 detik)",
+       "transisi": "Zoom In Quick Cut",
+       "sfx": "Static TV Glitch + Heavy Bass Drop"
+      },
+      {
+       "detik": "3-9",
+       "visual": "Foto arsip koran tua tahun 1888 dengan filter sepia dan efek debu film tua/scratches.",
+       "teks": "1888: VILLAGE VANISHED",
+       "animasi_teks": "Teks Ketik (Typewriter) & Flicker Sinematik (Durasi: 0.5 detik)",
+       "transisi": "Black Dip Cut",
+       "sfx": "Suara Mesin Ketik Tua + Wind Whoosh"
+      },
+      {
+       "detik": "9-16",
+       "visual": "Stok footage meja makan kayu tua berdebu yang ditinggalkan serta ukiran simbol aneh di dinding kayu.",
+       "teks": "UNTOUCHED MEALS & CARVINGS",
+       "animasi_teks": "Zoom-in Lambat & Distorsi Asap (Durasi: 0.8 detik)",
+       "transisi": "Cross Dissolve Slow",
+       "sfx": "Creaking Wood + Creepy Whisper SFX"
+      },
+      {
+       "detik": "16-23",
+       "visual": "Map dokumen rahasia pemerintah bertuliskan CLASSIFIED yang ditutup rapat dan disegel stempel merah.",
+       "teks": "CLASSIFIED FILE #1888",
+       "animasi_teks": "Stempel Merah Pop-In & Motion Blur (Durasi: 0.4 detik)",
+       "transisi": "Wipe Left with Blur",
+       "sfx": "Heavy Rubber Stamp Impact + Low Boom"
+      },
+      {
+       "detik": "23-30",
+       "visual": "Layar smartphone berganti cepat menampilkan postingan forum internet dan media sosial dengan nuansa dark neon.",
+       "teks": "FROM TRAGEDY TO VIRAL MYTH",
+       "animasi_teks": "Slide-up & Neon Flicker (Durasi: 0.5 detik)",
+       "transisi": "Fast Glitch Transition",
+       "sfx": "Digital Click + Notification Swoosh"
+      },
+      {
+       "detik": "30-37",
+       "visual": "Sorotan studio Hollywood malam hari bertransisi ke rekaman kamera bioskop dan elemen kemewahan.",
+       "teks": "HOLLYWOOD'S NEW CASH COW",
+       "animasi_teks": "Fade In & Shimmer Emas (Durasi: 0.6 detik)",
+       "transisi": "Flash White Transition",
+       "sfx": "Cha-Ching Cash Register + Cinematic Riser"
+      },
+      {
+       "detik": "37-42",
+       "visual": "Layar hitam cepat memunculkan mata misterius dari kegelapan yang menatap ke kamera sebelum dipotong hitam.",
+       "teks": "WOULD YOU WATCH THIS?",
+       "animasi_teks": "Efek Getar / Shake & Kilatan Flash (Durasi: 0.3 detik)",
+       "transisi": "Fade to Black Outro",
+       "sfx": "Heartbeat Slowing + Horror Stinger Sound"
+      }
+     ],
+     "musik": "Dark Horror Synth Drone & Suspenseful Orchestral Tension (Tempo lambat ke cepat)",
+     "safe_area": "Format 9:16 (Vertical), batas aman teks 150px dari atas dan 200px dari bawah agar tidak tertutup UI TikTok/Reels",
+     "by_agung": "Posisi tulisan kecil 'by Agung' berada di bagian atas tengah frame, font Sans-Serif warna putih dengan opasitas 75%, muncul secara permanen dari shot 1 hingga 7"
+    }
+   },
+   "botak": {
+    "nama": "Botak",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Riset produk",
+    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
+    "hasil": {
+     "ide": [
+      {
+       "topik": "Sensasi Mendengarkan Radio FM Retro dengan Sentuhan Lampu Ambient Modern",
+       "masalah_penonton": "Bosan mendengarkan playlist lagu streaming yang monoton dan merindukan suasana nostalgia siaran radio FM tanpa tergantung kuota internet.",
+       "produk": "Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED",
+       "hook": "Lagi tren gadget retro, ternyata dengerin siaran radio sore-sore pakai speaker mungil berlampu ini bikin vibes kamar berasa nostalgia banget!",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Solusi Darurat Ban Kempes dan Aki Soak Saat Perjalanan Tanpa Bergantung Jasa Perekor",
+       "masalah_penonton": "Kepanikan pengemudi saat mengalami masalah ban kurang angin atau aki mobil mogok mendadak di jalan sepi tanpa ada bengkel terdekat.",
+       "produk": "USEMO CI30 jump starter dan pompa ban 12000mAh",
+       "hook": "Jangan tunggu mogok di jalan sepi baru panik, alat satu ini bisa pompa ban otomatis sekaligus jadi penolong aki soak tanpa perlu panggil montir!",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Perlindungan Maksimal dan Pengisian Daya Cepat Serba Ada untuk HP Flagship Terbaru",
+       "masalah_penonton": "Keribetan pembeli HP baru yang harus mencari adaptor charger cepat, casing transparan, dan pelindung layar secara terpisah dari berbagai toko.",
+       "produk": "Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro",
+       "hook": "Baru ambil HP anyar tapi pusing nyari proteksi dan charger fast charging satu per satu? Langsung amankan satu paket lengkap ini!",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Pengisian Daya Cepat Suhu Rendah Efisien untuk Seri Ponsel Lightning",
+       "masalah_penonton": "Pengguna ponsel port Lightning yang sering mendapati perangkatnya sangat panas dan lambat terisi saat diisi daya memakai adaptor konvensional.",
+       "produk": "Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14",
+       "hook": "HP kamu masih pakai port Lightning dan kerasa makin lemot pas ngecas? Coba beralih ke adaptor GaN ini biar ngecas cepat tanpa bikin bodi HP panas!",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Kestabilan Pengambilan Gambar Angle Tinggi dan Kontrol Jarak Jauh Tanpa Bantuan Orang Lain",
+       "masalah_penonton": "Kesulitan mengambil foto atau video perekaman seluruh badan dari sudut pandang tinggi saat jalan-jalan mandiri atau membuat konten sendirian.",
+       "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
+       "hook": "Solo traveling tapi mau bikin konten estetik dari sudut pandang tinggi tanpa perlu minta tolong orang asing? Ini rahasianya!",
+       "sumber": "berita"
+      }
+     ]
+    }
+   },
+   "mahim": {
+    "nama": "Mahim",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Caption",
+    "hasil": {
+     "paket": [
+      {
+       "topik": "Sensasi Mendengarkan Radio FM Retro dengan Sentuhan Lampu Ambient Modern",
+       "produk": "Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED",
+       "tiktok": "Siapa yang suka mendengarkan siaran radio FM sore-sore? Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED ini cocok untuk menemani waktu santai di kamar. Cek produknya di keranjang kuning ya!",
+       "threads": "Putar siaran radio FM favorit sambil menikmati efek lampu LED dari Speaker Bluetooth GOOJODOQ 5W ini bisa jadi pilihan menarik buat bikin suasana kamar makin nyaman. (link afiliasi)",
+       "facebook": "Buat yang rindu suasana mendengarkan siaran radio FM tanpa harus tergantung kuota streaming, Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED ini menarik untuk dilirik. Selain punya fitur radio FM, ukurannya yang pas dan dilengkapi lampu LED bisa menambah estetika ruangan saat mendengarkan musik. Solusi praktis untuk hiburan santai di rumah.",
+       "hashtag": [
+        "#SpeakerBluetooth",
+        "#RadioFM",
+        "#GOOJODOQ",
+        "#LampuLED",
+        "#GadgetRetro"
+       ]
+      },
+      {
+       "topik": "Solusi Darurat Ban Kempes dan Aki Soak Saat Perjalanan Tanpa Bergantung Jasa Perekor",
+       "produk": "USEMO CI30 jump starter dan pompa ban 12000mAh",
+       "tiktok": "Membawa perbekalan darurat saat berkendara itu penting banget. USEMO CI30 jump starter dan pompa ban 12000mAh siap bantu saat ban kurang angin atau aki bermasalah. Klik keranjang kuning sekarang!",
+       "threads": "Persiapan perjalanan jauh bakal lebih tenang kalau menyiapkan USEMO CI30 jump starter dan pompa ban 12000mAh di dalam bagasi mobil. (link afiliasi)",
+       "facebook": "Masalah perjalanan seperti ban kempes atau aki mobil yang soak sering kali terjadi tanpa diduga. USEMO CI30 jump starter dan pompa ban 12000mAh hadir sebagai perangkat multifungsi yang bisa membantu mengatasi situasi darurat tersebut secara mandiri. Perangkat ini dirancang praktis untuk memompa ban dan membantu menyalakan mesin saat aki bermasalah tanpa perlu menunggu bantuan derek.",
+       "hashtag": [
+        "#USEMO",
+        "#JumpStarter",
+        "#PompaBanPortabel",
+        "#AksesoriMobil",
+        "#PerjalananAman"
+       ]
+      },
+      {
+       "topik": "Perlindungan Maksimal dan Pengisian Daya Cepat Serba Ada untuk HP Flagship Terbaru",
+       "produk": "Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro",
+       "tiktok": "Daripada repot beli perlengkapan terpisah, langsung pilih Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro ini. Praktis dan lengkap! Keranjang kuning ada di bawah!",
+       "threads": "Biarkan aksesori proteksi dan daya terpasang rapi sekaligus lewat Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro ini. (link afiliasi)",
+       "facebook": "Membeli ponsel sering kali diikuti kerumitan mencari proteksi serta pengisi daya yang sesuai secara terpisah. Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro menawarkan kemudahan dengan menyediakan proteksi layar, pelindung bodi, dan charger GaN 60W sekaligus dalam satu pembelian. Solusi ringkas untuk melengkapi kebutuhan perangkat kamu.",
+       "hashtag": [
+        "#RAPAtech",
+        "#iPhone18Pro",
+        "#ChargerGaN",
+        "#CaseBening",
+        "#TemperedGlass"
+       ]
+      },
+      {
+       "topik": "Pengisian Daya Cepat Suhu Rendah Efisien untuk Seri Ponsel Lightning",
+       "produk": "Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14",
+       "tiktok": "Pengisian daya ponsel Lightning terasa kurang efisien? Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14 ini dirancang untuk pengisian daya yang optimal. Yuk checkout di keranjang kuning!",
+       "threads": "Buat pengguna seri iPhone X sampai 14, beralih ke Charger GaN RAPAtech 20W/30W Lightning bisa membantu proses pengisian daya berjalan lebih efisien. (link afiliasi)",
+       "facebook": "Menghadapi pengisian daya yang lambat atau suhu adaptor yang tinggi saat digunakan memang mengganggu kenyamanan. Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14 hadir memanfaatkan teknologi GaN yang dirancang untuk pengisian daya efisien pada perangkat berport Lightning. Pilihan tepat untuk melengkapi kebutuhan pengisian daya sehari-hari.",
+       "hashtag": [
+        "#RAPAtech",
+        "#ChargerGaN",
+        "#iPhoneX",
+        "#iPhone14",
+        "#ChargerLightning"
+       ]
+      },
+      {
+       "topik": "Kestabilan Pengambilan Gambar Angle Tinggi dan Kontrol Jarak Jauh Tanpa Bantuan Orang Lain",
+       "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
+       "tiktok": "Ambil foto full body dari sudut pandang tinggi kini makin mudah pakai Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth. Dapatkan produknya di keranjang kuning!",
+       "threads": "Bepergian sendiri tetap bisa bikin dokumentasi seru dari jarak jauh pakai Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth. (link afiliasi)",
+       "facebook": "Sering kali saat jalan-jalan sendiri, terdapat kesulitan dalam mengambil dokumentasi seluruh badan dari angle yang tinggi. Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth memberikan kemudahan penataan tinggi hingga 180cm yang stabil serta kontrol tombol remote Bluetooth dari jarak jauh. Pilihan pas untuk mendukung aktivitas pembuatan konten atau perjalanan mandiri.",
+       "hashtag": [
+        "#ZIVOKA",
+        "#TongsisTripod",
+        "#RemoteBluetooth",
+        "#SoloTravel",
+        "#KontenKreator"
+       ]
+      }
+     ]
+    }
+   },
+   "rahma": {
+    "nama": "Rahma",
+    "divisi": "Sekretariat",
+    "peran": "Sekretaris CEO",
+    "hasil": {
+     "laporan_ceo": "Selamat malam Bos Gembi. Laporan pekerjaan malam ini: seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menyelesaikan tugas mereka 100%. Tidak ada pekerjaan yang gagal atau tertunda. Semua materi draf (naskah Shorts dan 5 caption affiliate) sudah siap untuk ditinjau.",
+     "perlu_dicek": [
+      "Hook naskah Shorts bahasa Inggris ('Hollywood's next big horror movie...') untuk memastikan nuansa storytelling-nya sesuai.",
+      "Kesesuaian 5 caption affiliate hasil riset Mahim & Botak dengan sampel video editan Bonyek."
+     ],
+     "antrean": [
+      {
+       "hari": "Hari 1",
+       "jam_wib": "12:30 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate ID)",
+       "isi": "Sensasi Mendengarkan Radio FM Retro dengan Sentuhan Lampu Ambient Modern",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 1",
+       "jam_wib": "21:00 WIB",
+       "platform": "YouTube Shorts (Target US/EU)",
+       "isi": "Hollywood's next big horror movie isn't just a legend. The true history is terrifyingly real.",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "12:30 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate ID)",
+       "isi": "Solusi Darurat Ban Kempes dan Aki Soak Saat Perjalanan Tanpa Bergantung Jasa Perekor",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "19:30 WIB",
+       "platform": "Instagram Reels / TikTok (Affiliate ID)",
+       "isi": "Perlindungan Maksimal dan Pengisian Daya Cepat Serba Ada untuk HP Flagship Terbaru",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "12:30 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate ID)",
+       "isi": "Pengisian Daya Cepat Suhu Rendah Efisien untuk Seri Ponsel Lightning",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "19:30 WIB",
+       "platform": "Instagram Reels / TikTok (Affiliate ID)",
+       "isi": "Kestabilan Pengambilan Gambar Angle Tinggi dan Kontrol Jarak Jauh Tanpa Bantuan Orang Lain",
+       "status": "nunggu persetujuan CEO"
+      }
+     ]
+    }
+   }
+  },
+  "log": [
+   "Gendol trend hunter selesai",
+   "Paero naskah selesai",
+   "Bonyek editor video selesai",
+   "Botak riset produk selesai",
+   "Mahim caption selesai",
+   "Rahma sekretaris ceo selesai"
+  ],
+  "error": null
+ },
+ {
   "tanggal": "2026-12-09",
   "jam": "15:00 WIB",
   "status": "selesai",
@@ -1875,96 +2215,5 @@
    "Rahma sekretaris ceo selesai"
   ],
   "error": null
- },
- {
-  "tanggal": "2026-12-03",
-  "jam": "23:00 WIB",
-  "status": "sebagian",
-  "model": "gemini-3.5-flash",
-  "agents": {
-   "gendol": {
-    "nama": "Gendol",
-    "divisi": "Shorts & Editor",
-    "peran": "Trend hunter",
-    "catatan": "12 judul terbaca dari RSS",
-    "hasil": {
-     "ide": [
-      {
-       "judul_kerja": "The Forgotten 1918 Ghost Ship of Lake Michigan",
-       "sudut": "Micro-drama sejarah singkat berformat 9:16 menggunakan foto arsip vintage yang dianimasikan halus, efek suara angin liar, dan narasi bahasa Inggris yang kelam (faceless voiceover). Memanfaatkan tren mikro-drama & komodifikasi konten sejarah singkat.",
-       "kenapa_nonton": "Menyajikan misteri nyata bernuansa horor sejarah dengan tempo cepat namun atmosferik, langsung memikat penonton luar negeri penikmat urban legend/sejarah kelam.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "3 A.M. Abandoned Victorian Asylum Ambience & Dark History",
-       "sudut": "Menggabungkan audio ambience binaural yang mencekam (suara hujan & gema lorong kosong) dengan visual cinematic footage tanpa wajah, menyelipkan 3 fakta sejarah paling mengerikan tentang suaka era Victoria.",
-       "kenapa_nonton": "Memenuhi tren ceruk budaya spesifik (niche feed) yang mengawinkan relaksasi ambience gelap dengan rasa penasaran pada horor sejarah nyata.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "The Curse of the Paris Catacombs: Lost Tape 1993",
-       "sudut": "Pendekatan found-footage gaya VHS era 90-an tanpa penampakan wajah host, menceritakan rekaman penjelajah yang hilang di Katakombe Paris beriringan dengan latar belakang sejarah lorong tulang tersebut.",
-       "kenapa_nonton": "Estetika VHS retro dan storytelling bertekanan tinggi memicu ketakutan claustrophobic secara instan serta dorongan membagikan video di kolom komentar.",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "paero": {
-    "nama": "Paero",
-    "divisi": "Shorts & Editor",
-    "peran": "Naskah",
-    "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-   },
-   "bonyek": {
-    "nama": "Bonyek",
-    "divisi": "Shorts & Editor",
-    "peran": "Editor video",
-    "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-   },
-   "botak": {
-    "nama": "Botak",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Riset produk",
-    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
-    "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-   },
-   "mahim": {
-    "nama": "Mahim",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Caption",
-    "hasil": {
-     "gagal": "bahan dari agent sebelumnya kosong, agent ini dilewati"
-    },
-    "error": "bahan dari agent sebelumnya kosong, agent ini dilewati"
-   },
-   "rahma": {
-    "nama": "Rahma",
-    "divisi": "Sekretariat",
-    "peran": "Sekretaris CEO",
-    "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-   }
-  },
-  "log": [
-   "Gendol trend hunter selesai",
-   "Paero gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-   "Bonyek gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-   "Botak gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-   "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
-   "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-  ],
-  "error": "5 agent gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
  }
 ]
