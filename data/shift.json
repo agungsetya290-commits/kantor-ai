@@ -1,8 +1,8 @@
 {
- "tanggal": "2026-12-10",
+ "tanggal": "2026-12-11",
  "jam": "15:00 WIB",
  "status": "selesai",
- "model": "gemini-3.6-flash",
+ "model": "gemini-3.8-flash",
  "agents": {
   "gendol": {
    "nama": "Gendol",
@@ -12,21 +12,21 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "The Real Creepy History Behind Hollywood's Favorite Urban Legend",
-      "sudut": "Mengangkat kisah nyata di balik legenda urban horor yang sedang dilirik Hollywood, disajikan dengan narasi bahasa Inggris yang gelap, soundscape atmosferik, dan visual arsip/sinematik tanpa wajah.",
-      "kenapa_nonton": "Memanfaatkan tren Hollywood yang sedang gandrung dengan konten horor YouTube, dipadu daya tarik kisah nyata misterius yang bikin penasaran penonton global.",
+      "judul_kerja": "The Arctic Operator (Log 04): Voices in the Blizzard",
+      "sudut": "Format microdrama horor sejarah berseri tanpa wajah. Menggunakan visual rekaman arsip kabin radio 1920-an yang redup, teks teletype berderak, dan narasi bisikan bahasa Inggris berlatar deru badai salju atmosferik.",
+      "kenapa_nonton": "Memanfaatkan tren format microdrama di YouTube Shorts dari blog.youtube untuk mengaitkan penonton global ke dalam misteri episodik yang mencekam dan minim dialog visual.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "SCP-096: The Terrifying Science of Why You Can't Look Away",
-      "sudut": "Penceritaan lore horor populer SCP-096 dengan gaya dokumenter mikro 60 detik, mengandalkan voiceover bahasa Inggris seram, efek suara ambience menegangkan, dan visual glitch/liminal space.",
-      "kenapa_nonton": "Tren game/SCP (Gmod 096) sangat kuat di YouTube Shorts global dan punya retensi tinggi jika didukung audio atmosferik yang intens.",
+      "judul_kerja": "The Black Plague Bell: Why Villages Went Silent in 1644",
+      "sudut": "Animasi indie minimalis bernuansa gotik (gaya siluet/paper-cut) dipadu drone ambient mencekam. Menceritakan kisah nyata sebuah desa yang mengunci diri dan hanya berkomunikasi lewat dentang lonceng kematian.",
+      "kenapa_nonton": "Menunggangi tren 'Indie Animation Wave' dari laporan Hollywood Reporter untuk menyajikan sejarah kelam dunia secara estetik tanpa wajah kreator, sangat diminati audiens dark-history global.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "The 19Hz Frequency: The Sound That Creates Real Ghosts",
-      "sudut": "Kisah sejarah sains tentang fenomena infrasensorik (gelombang 19Hz) yang terbukti memicu rasa takut dan visual bayangan secara alami, disampaikan lewat ilustrasi visual estetis/dark ambience dan simulasi frekuensi audio binaural.",
-      "kenapa_nonton": "Menggabungkan fakta sejarah/sains unik dengan pengalaman audio eksperimental yang memicu rasa ingin tahu (curiosity gap) penonton malam hari.",
+      "judul_kerja": "Underwater Station Omega: The 3:00 AM Frequency",
+      "sudut": "Ambience horor laut dalam (abyssal soundscape) dengan slow-pan blueprint retro dan transkrip audio sonar yang terdegradasi, menceritakan anomali suara bawah air fiktif di Palung Mariana.",
+      "kenapa_nonton": "Eksperimen audio-first dari lab internal untuk menguji retensi audiens global penyuka analog horror dan liminal ambient, mengandalkan sound design headphone 3D tanpa perlu shooting visual nyata.",
       "sumber": "lab"
      }
     ]
@@ -37,46 +37,41 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "Hollywood's next big horror movie isn't just a legend. The true history is terrifyingly real.",
+    "hook": "Log 04. I am not alone in this blizzard.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "Hollywood's next big horror movie isn't just a legend. The true history is terrifyingly real.",
-      "teks_layar": "[Atas: by Agung] THE REAL HORROR BEHIND THE MOVIE (Efek Glitch & Pulse Merah)"
+      "narasi": "Log 04. I am not alone in this blizzard.",
+      "teks_layar": "[Atas: 'by Agung'] LOG 04: UNKNOWN SIGNAL (Efek animasi typewriter bergetar)"
      },
      {
-      "detik": "3-9",
-      "narasi": "Before it went viral online, archives from 1888 documented an entire village vanishing overnight without a trace.",
-      "teks_layar": "[Atas: by Agung] 1888: VILLAGE VANISHED (Efek Teks Ketik & Flicker Sinematik)"
+      "detik": "3-10",
+      "narasi": "Svalbard Station, 1928. The main radio went dark days ago... so who is transmitting?",
+      "teks_layar": "[Atas: 'by Agung'] SVALBARD OUTPOST - 1928 (Efek animasi teks vintage flickering)"
      },
      {
-      "detik": "9-16",
-      "narasi": "Search parties found untouched meals, locked doors, and strange symbol carvings on every wooden wall.",
-      "teks_layar": "[Atas: by Agung] UNTOUCHED MEALS & CARVINGS (Efek Zoom-in Lambat & Distorsi Asap)"
+      "detik": "10-18",
+      "narasi": "Listen closely to the static. That isn't solar interference. That’s a human whisper.",
+      "teks_layar": "[Atas: 'by Agung'] LISTEN TO THE STATIC (Efek animasi teks glitch dan noise)"
      },
      {
-      "detik": "16-23",
-      "narasi": "Government records were instantly classified, burying the incident under decades of forced silence.",
-      "teks_layar": "[Atas: by Agung] CLASSIFIED FILE #1888 (Efek Stempel Merah & Motion Blur)"
+      "detik": "18-27",
+      "narasi": "It’s repeating my exact coordinates... from ten feet outside my cabin door.",
+      "teks_layar": "[Atas: 'by Agung'] 'IT KNOWS WHERE WE ARE' (Efek animasi fade-in blur perlahan)"
      },
      {
-      "detik": "23-30",
-      "narasi": "Years later, the internet turned this real-life tragedy into a glossy urban myth for easy clicks.",
-      "teks_layar": "[Atas: by Agung] FROM TRAGEDY TO VIRAL MYTH (Efek Slide-up & Neon Flicker)"
+      "detik": "27-35",
+      "narasi": "The teletype machine just printed a message on its own: 'DO NOT LOOK OUTSIDE'.",
+      "teks_layar": "[Atas: 'by Agung'] TELETYPE: 'DO NOT LOOK OUTSIDE' (Efek animasi ketikan cepat merah)"
      },
      {
-      "detik": "30-37",
-      "narasi": "Now, movie studios are turning genuine historical trauma into a multimillion-dollar blockbuster.",
-      "teks_layar": "[Atas: by Agung] HOLLYWOOD'S NEW CASH COW (Efek Fade In & Shimmer Emas)"
-     },
-     {
-      "detik": "37-42",
-      "narasi": "Is Hollywood crossing the line by monetizing real horror, or are you brave enough to watch it?",
-      "teks_layar": "[Atas: by Agung] WOULD YOU WATCH THIS? (Efek Getar / Shake & Kilatan Flash)"
+      "detik": "35-40",
+      "narasi": "If a voice called your name from a dead blizzard... would you open the door?",
+      "teks_layar": "[Atas: 'by Agung'] WOULD YOU OPEN THE DOOR? (Efek animasi pulse dan guncangan teks)"
      }
     ],
-    "cta": "Comment your thoughts below and subscribe for more hidden dark history!",
-    "durasi_detik": 42
+    "cta": "If a voice called your name from a dead blizzard... would you open the door?",
+    "durasi_detik": 40
    }
   },
   "bonyek": {
@@ -87,64 +82,56 @@
     "shot": [
      {
       "detik": "0-3",
-      "visual": "Cuplikan poster film horor vintage yang perlahan terdistorsi dengan efek pita kaset tua VHS glitch.",
-      "teks": "THE REAL HORROR BEHIND THE MOVIE",
-      "animasi_teks": "Glitch & Pulse Merah (Durasi: 0.3 detik)",
-      "transisi": "Zoom In Quick Cut",
-      "sfx": "Static TV Glitch + Heavy Bass Drop"
+      "visual": "Extreme close-up vintage radio dial berembun es, jarum frekuensi bergetar liar. Warna desaturasi dingin (teal and cold grey) dengan overlay film grain 35mm.",
+      "teks": "LOG 04: UNKNOWN SIGNAL",
+      "animasi_teks": "Typewriter II (durasi in: 0.8s) + loop Tremble Shake",
+      "transisi": "Fade in from black (0.4s)",
+      "sfx": "Suara deru badai salju kencang, mechanical click tombol radio, pop statis radio vintage"
      },
      {
-      "detik": "3-9",
-      "visual": "Foto arsip koran tua tahun 1888 dengan filter sepia dan efek debu film tua/scratches.",
-      "teks": "1888: VILLAGE VANISHED",
-      "animasi_teks": "Teks Ketik (Typewriter) & Flicker Sinematik (Durasi: 0.5 detik)",
-      "transisi": "Black Dip Cut",
-      "sfx": "Suara Mesin Ketik Tua + Wind Whoosh"
+      "detik": "3-10",
+      "visual": "Wide shot kabin kayu terisolasi di Svalbard terkubur badai salju malam kutub, jendela memancarkan cahaya lentera redup yang berkedip.",
+      "teks": "SVALBARD OUTPOST - 1928",
+      "animasi_teks": "Vintage Flicker / Glow Pulsing (durasi in: 1.2s, loop flicker)",
+      "transisi": "Cross Dissolve (0.8s)",
+      "sfx": "Drone angin kutub bernada rendah, dengung frekuensi radio naik turun, derit kayu tertiup angin"
      },
      {
-      "detik": "9-16",
-      "visual": "Stok footage meja makan kayu tua berdebu yang ditinggalkan serta ukiran simbol aneh di dinding kayu.",
-      "teks": "UNTOUCHED MEALS & CARVINGS",
-      "animasi_teks": "Zoom-in Lambat & Distorsi Asap (Durasi: 0.8 detik)",
-      "transisi": "Cross Dissolve Slow",
-      "sfx": "Creaking Wood + Creepy Whisper SFX"
+      "detik": "10-18",
+      "visual": "Macro shot tabung vakum radio yang menyala oranye redup di tengah kegelapan, debu beterbangan, efek chromatic aberration halus.",
+      "teks": "LISTEN TO THE STATIC",
+      "animasi_teks": "Glitch Jitter + RGB Split (durasi in: 0.6s, loop jitter statis)",
+      "transisi": "Glitch Cut (0.3s)",
+      "sfx": "Burst white noise tajam, bisikan terbalik (reverse whisper) samar bernada dingin yang berulang"
      },
      {
-      "detik": "16-23",
-      "visual": "Map dokumen rahasia pemerintah bertuliskan CLASSIFIED yang ditutup rapat dan disegel stempel merah.",
-      "teks": "CLASSIFIED FILE #1888",
-      "animasi_teks": "Stempel Merah Pop-In & Motion Blur (Durasi: 0.4 detik)",
-      "transisi": "Wipe Left with Blur",
-      "sfx": "Heavy Rubber Stamp Impact + Low Boom"
+      "detik": "18-27",
+      "visual": "Slow POV tracking shot menyusuri lorong kabin sempit menuju pintu kayu utama, serpihan salju halus masuk dari celah bawah pintu.",
+      "teks": "'IT KNOWS WHERE WE ARE'",
+      "animasi_teks": "Slow Blur Reveal + Scale Up perlahan (durasi in: 1.8s, out: 0.8s)",
+      "transisi": "Dip to Shadow / Soft Wipe (0.6s)",
+      "sfx": "Sub-bass drop horor berdenyut, ketukan berat teredam dari luar pintu (3 ketukan), desis angin tajam"
      },
      {
-      "detik": "23-30",
-      "visual": "Layar smartphone berganti cepat menampilkan postingan forum internet dan media sosial dengan nuansa dark neon.",
-      "teks": "FROM TRAGEDY TO VIRAL MYTH",
-      "animasi_teks": "Slide-up & Neon Flicker (Durasi: 0.5 detik)",
-      "transisi": "Fast Glitch Transition",
-      "sfx": "Digital Click + Notification Swoosh"
+      "detik": "27-35",
+      "visual": "Over-the-shoulder shot ke arah mesin teletype kuno yang mengetik sendiri tanpa operator, pita tinta merah membekas di atas kertas sobek.",
+      "teks": "TELETYPE: 'DO NOT LOOK OUTSIDE'",
+      "animasi_teks": "Rapid Mechanical Typewriter (durasi: 1.0s) + Red Pulse Stutter",
+      "transisi": "Whip Pan cepat (0.3s)",
+      "sfx": "Bunyi ketukan mesin teletype cepat dan agresif, gesekan senar biola disonansi bernada tinggi"
      },
      {
-      "detik": "30-37",
-      "visual": "Sorotan studio Hollywood malam hari bertransisi ke rekaman kamera bioskop dan elemen kemewahan.",
-      "teks": "HOLLYWOOD'S NEW CASH COW",
-      "animasi_teks": "Fade In & Shimmer Emas (Durasi: 0.6 detik)",
-      "transisi": "Flash White Transition",
-      "sfx": "Cha-Ching Cash Register + Cinematic Riser"
-     },
-     {
-      "detik": "37-42",
-      "visual": "Layar hitam cepat memunculkan mata misterius dari kegelapan yang menatap ke kamera sebelum dipotong hitam.",
-      "teks": "WOULD YOU WATCH THIS?",
-      "animasi_teks": "Efek Getar / Shake & Kilatan Flash (Durasi: 0.3 detik)",
-      "transisi": "Fade to Black Outro",
-      "sfx": "Heartbeat Slowing + Horror Stinger Sound"
+      "detik": "35-40",
+      "visual": "Extreme close-up gagang pintu kayu yang tertutup embun beku mulai tertekan turun perlahan dari sisi luar; layar mendadak cut-to-black pada detik 39.",
+      "teks": "WOULD YOU OPEN THE DOOR?",
+      "animasi_teks": "Impact Zoom Shake + Pulse Glow (durasi in: 0.5s, loop heartbeat pulse)",
+      "transisi": "Hard Cut to Black (0.1s di detik 39)",
+      "sfx": "Bunyi gerendel pintu berderit lambat, hembusan napas dingin tepat di mikrofon, lalu hening total (dead stop) pada detik 39"
      }
     ],
-    "musik": "Dark Horror Synth Drone & Suspenseful Orchestral Tension (Tempo lambat ke cepat)",
-    "safe_area": "Format 9:16 (Vertical), batas aman teks 150px dari atas dan 200px dari bawah agar tidak tertutup UI TikTok/Reels",
-    "by_agung": "Posisi tulisan kecil 'by Agung' berada di bagian atas tengah frame, font Sans-Serif warna putih dengan opasitas 75%, muncul secara permanen dari shot 1 hingga 7"
+    "musik": "Dark ambient drone atmosferik dengan low-frequency rumble, gesekan cello horor bernada disonan, dan detak jam mekanik lambat yang tiba-tiba berhenti total (dead cut) pada detik 39.",
+    "safe_area": "Format vertikal 9:16 (1080x1920), batas teks horizontal aman 120px dari kanan-kiri, 250px dari margin bawah (bebas tombol UI Reels/TikTok), dan 180px dari margin atas.",
+    "by_agung": "Posisi fix di bagian atas tengah layar (X: 50%, Y: 8%), font sans-serif monospaced minimalis, ukuran 22pt, warna putih dengan opacity 65% dan drop shadow tipis, persisten dari detik 0 hingga detik 40."
    }
   },
   "botak": {
@@ -155,39 +142,39 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Sensasi Mendengarkan Radio FM Retro dengan Sentuhan Lampu Ambient Modern",
-      "masalah_penonton": "Bosan mendengarkan playlist lagu streaming yang monoton dan merindukan suasana nostalgia siaran radio FM tanpa tergantung kuota internet.",
-      "produk": "Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED",
-      "hook": "Lagi tren gadget retro, ternyata dengerin siaran radio sore-sore pakai speaker mungil berlampu ini bikin vibes kamar berasa nostalgia banget!",
+      "topik": "Kemudahan Satu Kabel Berdaya Super Tinggi untuk Ekosistem Laptop dan Ponsel Sekaligus",
+      "masalah_penonton": "Ribet membawa banyak kabel tebal berbeda di tas kerja untuk mengisi daya laptop performa tinggi dan ponsel bergantian",
+      "produk": "Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W",
+      "hook": "Stop penuhin tas kerja kamu sama berbagai kabel tebal yang berat dan bikin meja ruwet.",
+      "sumber": "lab"
+     },
+     {
+      "topik": "Penambahan Fitur Magnetik Praktis dan Nuansa Estetika Pastel untuk Seri Ponsel Lawas",
+      "masalah_penonton": "Pengguna seri ponsel generasi lawas kesulitan menggunakan ekosistem aksesori dompet magnetik atau penyangga tanpa harus ganti unit ponsel baru",
+      "produk": "Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max",
+      "hook": "Siapa bilang fitur tempel magnetik cuma bisa dinikmati sama seri ponsel keluaran paling baru?",
       "sumber": "berita"
      },
      {
-      "topik": "Solusi Darurat Ban Kempes dan Aki Soak Saat Perjalanan Tanpa Bergantung Jasa Perekor",
-      "masalah_penonton": "Kepanikan pengemudi saat mengalami masalah ban kurang angin atau aki mobil mogok mendadak di jalan sepi tanpa ada bengkel terdekat.",
-      "produk": "USEMO CI30 jump starter dan pompa ban 12000mAh",
-      "hook": "Jangan tunggu mogok di jalan sepi baru panik, alat satu ini bisa pompa ban otomatis sekaligus jadi penolong aki soak tanpa perlu panggil montir!",
+      "topik": "Pemanfaatan Fitur Cinematic Mode untuk Peningkatan Kualitas Konten Video Vertikal Kreator Pemula",
+      "masalah_penonton": "Hasil rekaman video untuk media sosial sering terlihat datar tanpa efek kedalaman fokus otomatis ala kamera profesional",
+      "produk": "iPhone 13 second 128GB-512GB",
+      "hook": "Bikin transisi fokus video TikTok ala film bioskop ternyata semudah ketuk layar doang.",
       "sumber": "lab"
      },
      {
-      "topik": "Perlindungan Maksimal dan Pengisian Daya Cepat Serba Ada untuk HP Flagship Terbaru",
-      "masalah_penonton": "Keribetan pembeli HP baru yang harus mencari adaptor charger cepat, casing transparan, dan pelindung layar secara terpisah dari berbagai toko.",
-      "produk": "Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro",
-      "hook": "Baru ambil HP anyar tapi pusing nyari proteksi dan charger fast charging satu per satu? Langsung amankan satu paket lengkap ini!",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Pengisian Daya Cepat Suhu Rendah Efisien untuk Seri Ponsel Lightning",
-      "masalah_penonton": "Pengguna ponsel port Lightning yang sering mendapati perangkatnya sangat panas dan lambat terisi saat diisi daya memakai adaptor konvensional.",
-      "produk": "Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14",
-      "hook": "HP kamu masih pakai port Lightning dan kerasa makin lemot pas ngecas? Coba beralih ke adaptor GaN ini biar ngecas cepat tanpa bikin bodi HP panas!",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Kestabilan Pengambilan Gambar Angle Tinggi dan Kontrol Jarak Jauh Tanpa Bantuan Orang Lain",
-      "masalah_penonton": "Kesulitan mengambil foto atau video perekaman seluruh badan dari sudut pandang tinggi saat jalan-jalan mandiri atau membuat konten sendirian.",
-      "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
-      "hook": "Solo traveling tapi mau bikin konten estetik dari sudut pandang tinggi tanpa perlu minta tolong orang asing? Ini rahasianya!",
+      "topik": "Kepraktisan Pengisian Daya Tempel Bebas Kabel Menjuntai Saat Mobilitas Harian di Kendaraan Umum",
+      "masalah_penonton": "Tangan terasa pegal dan kabel charger sering tersangkut barang lain saat harus mengisi daya ponsel di tengah transportasi umum yang padat",
+      "produk": "Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe",
+      "hook": "Lagi di transportasi umum yang desak-desakan tapi baterai tiris dan kabel malah nyangkut ke tas orang lain?",
       "sumber": "berita"
+     },
+     {
+      "topik": "Kebebasan Rekam Format Resolusi Tinggi Tanpa Kendala Notifikasi Memori Penuh",
+      "masalah_penonton": "Proses pengambilan gambar video resolusi tinggi sering terhenti di tengah jalan karena kapasitas penyimpanan internal cepat habis",
+      "produk": "Apple iPhone Duo 256GB-2TB",
+      "hook": "Lagi asyik ambil footage penting tiba-tiba muncul peringatan ruang penyimpanan hampir habis?",
+      "sumber": "lab"
      }
     ]
    }
@@ -199,73 +186,68 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Sensasi Mendengarkan Radio FM Retro dengan Sentuhan Lampu Ambient Modern",
-      "produk": "Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED",
-      "tiktok": "Siapa yang suka mendengarkan siaran radio FM sore-sore? Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED ini cocok untuk menemani waktu santai di kamar. Cek produknya di keranjang kuning ya!",
-      "threads": "Putar siaran radio FM favorit sambil menikmati efek lampu LED dari Speaker Bluetooth GOOJODOQ 5W ini bisa jadi pilihan menarik buat bikin suasana kamar makin nyaman. (link afiliasi)",
-      "facebook": "Buat yang rindu suasana mendengarkan siaran radio FM tanpa harus tergantung kuota streaming, Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED ini menarik untuk dilirik. Selain punya fitur radio FM, ukurannya yang pas dan dilengkapi lampu LED bisa menambah estetika ruangan saat mendengarkan musik. Solusi praktis untuk hiburan santai di rumah.",
-      "hashtag": [
-       "#SpeakerBluetooth",
-       "#RadioFM",
-       "#GOOJODOQ",
-       "#LampuLED",
-       "#GadgetRetro"
-      ]
-     },
-     {
-      "topik": "Solusi Darurat Ban Kempes dan Aki Soak Saat Perjalanan Tanpa Bergantung Jasa Perekor",
-      "produk": "USEMO CI30 jump starter dan pompa ban 12000mAh",
-      "tiktok": "Membawa perbekalan darurat saat berkendara itu penting banget. USEMO CI30 jump starter dan pompa ban 12000mAh siap bantu saat ban kurang angin atau aki bermasalah. Klik keranjang kuning sekarang!",
-      "threads": "Persiapan perjalanan jauh bakal lebih tenang kalau menyiapkan USEMO CI30 jump starter dan pompa ban 12000mAh di dalam bagasi mobil. (link afiliasi)",
-      "facebook": "Masalah perjalanan seperti ban kempes atau aki mobil yang soak sering kali terjadi tanpa diduga. USEMO CI30 jump starter dan pompa ban 12000mAh hadir sebagai perangkat multifungsi yang bisa membantu mengatasi situasi darurat tersebut secara mandiri. Perangkat ini dirancang praktis untuk memompa ban dan membantu menyalakan mesin saat aki bermasalah tanpa perlu menunggu bantuan derek.",
-      "hashtag": [
-       "#USEMO",
-       "#JumpStarter",
-       "#PompaBanPortabel",
-       "#AksesoriMobil",
-       "#PerjalananAman"
-      ]
-     },
-     {
-      "topik": "Perlindungan Maksimal dan Pengisian Daya Cepat Serba Ada untuk HP Flagship Terbaru",
-      "produk": "Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro",
-      "tiktok": "Daripada repot beli perlengkapan terpisah, langsung pilih Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro ini. Praktis dan lengkap! Keranjang kuning ada di bawah!",
-      "threads": "Biarkan aksesori proteksi dan daya terpasang rapi sekaligus lewat Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro ini. (link afiliasi)",
-      "facebook": "Membeli ponsel sering kali diikuti kerumitan mencari proteksi serta pengisi daya yang sesuai secara terpisah. Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro menawarkan kemudahan dengan menyediakan proteksi layar, pelindung bodi, dan charger GaN 60W sekaligus dalam satu pembelian. Solusi ringkas untuk melengkapi kebutuhan perangkat kamu.",
+      "topik": "Kemudahan Satu Kabel Berdaya Super Tinggi untuk Ekosistem Laptop dan Ponsel Sekaligus",
+      "produk": "Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W",
+      "tiktok": "Stop penuhin tas kerja kamu sama berbagai kabel tebal yang berat dan bikin meja ruwet. Pakai Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W untuk pengisian daya laptop dan ponsel yang lebih praktis. Cek produknya di keranjang kuning sekarang!",
+      "threads": "Bawa satu kabel saja ternyata cukup buat bantu urusan daya laptop dan HP sekaligus. Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W ini pas banget buat yang malas bawa banyak kabel di tas. (link afiliasi)",
+      "facebook": "Tas kerja terasa berat hanya karena menampung gulungan kabel charger yang berbeda-beda? Sekarang area meja kerja dan isi tas bisa tertata lebih rapi. Hadir Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W untuk memenuhi kebutuhan pengisian daya ekosistem perangkat USB-C kamu. Tidak perlu lagi membawa banyak jenis kabel saat berpindah tempat aktivitas.",
       "hashtag": [
        "#RAPAtech",
-       "#iPhone18Pro",
-       "#ChargerGaN",
-       "#CaseBening",
-       "#TemperedGlass"
+       "#KabelUSBC",
+       "#AksesoriGadget",
+       "#KabelCharger"
       ]
      },
      {
-      "topik": "Pengisian Daya Cepat Suhu Rendah Efisien untuk Seri Ponsel Lightning",
-      "produk": "Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14",
-      "tiktok": "Pengisian daya ponsel Lightning terasa kurang efisien? Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14 ini dirancang untuk pengisian daya yang optimal. Yuk checkout di keranjang kuning!",
-      "threads": "Buat pengguna seri iPhone X sampai 14, beralih ke Charger GaN RAPAtech 20W/30W Lightning bisa membantu proses pengisian daya berjalan lebih efisien. (link afiliasi)",
-      "facebook": "Menghadapi pengisian daya yang lambat atau suhu adaptor yang tinggi saat digunakan memang mengganggu kenyamanan. Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14 hadir memanfaatkan teknologi GaN yang dirancang untuk pengisian daya efisien pada perangkat berport Lightning. Pilihan tepat untuk melengkapi kebutuhan pengisian daya sehari-hari.",
+      "topik": "Penambahan Fitur Magnetik Praktis dan Nuansa Estetika Pastel untuk Seri Ponsel Lawas",
+      "produk": "Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max",
+      "tiktok": "Siapa bilang fitur tempel magnetik cuma bisa dinikmati sama seri ponsel keluaran paling baru? Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max hadir buat ponsel kamu. Klik keranjang kuning sekarang!",
+      "threads": "Mau pakai aksesori tempel magnetik tapi ponsel bukan seri paling gress? Bisa coba pakai Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max ini. Pilihan warnanya simpel dan fungsional. (link afiliasi)",
+      "facebook": "Ingin menikmati kemudahan fitur tempel magnetik tanpa harus mengganti unit telepon genggam kamu? Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max hadir memberikan solusi praktis. Pilihan warna pastel dipadukan dengan dudukan magnetik memudahkan pemakaian berbagai aksesori pendukung harian.",
+      "hashtag": [
+       "#CasingiPhone",
+       "#ArasakaMagSafe",
+       "#AksesoriHP",
+       "#MagSafeCase"
+      ]
+     },
+     {
+      "topik": "Pemanfaatan Fitur Cinematic Mode untuk Peningkatan Kualitas Konten Video Vertikal Kreator Pemula",
+      "produk": "iPhone 13 second 128GB-512GB",
+      "tiktok": "Bikin transisi fokus video TikTok ala film bioskop ternyata semudah ketuk layar doang. Coba proses produksi konten kamu pakai iPhone 13 second 128GB-512GB ini. Langsung cek unit bekas ini di keranjang kuning ya!",
+      "threads": "Buat yang mau coba ambil video dengan efek fokus sinematik tanpa cara rumit, pilihan ponsel bekas bisa jadi pertimbangan. Ada iPhone 13 second 128GB-512GB yang tersedia di pasaran. (link afiliasi)",
+      "facebook": "Proses pembuatan konten video pendek yang menarik kini semakin efisien. Menggunakan iPhone 13 second 128GB-512GB, kamu bisa memanfaatkan fitur perekaman video perpindahan fokus yang mudah dinavigasi. Pilihan unit bekas dengan opsi kapasitas 128GB hingga 512GB ini cocok bagi kreator yang membutuhkan perangkat pendukung produksi konten harian.",
+      "hashtag": [
+       "#iPhone13Second",
+       "#iPhoneBekas",
+       "#KontenKreator",
+       "#GadgetBekas"
+      ]
+     },
+     {
+      "topik": "Kepraktisan Pengisian Daya Tempel Bebas Kabel Menjuntai Saat Mobilitas Harian di Kendaraan Umum",
+      "produk": "Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe",
+      "tiktok": "Lagi di transportasi umum yang desak-desakan tapi baterai tiris dan kabel malah nyangkut ke tas orang lain? Saatnya beralih ke Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe. Yuk checkout di keranjang kuning!",
+      "threads": "Naik transportasi umum saat jam padat sering bikin kabel charger tersangkut ke mana-mana. Solusinya bisa pakai Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe yang tinggal tempel tanpa kabel menjuntai. (link afiliasi)",
+      "facebook": "Kerap merasa kesulitan saat mengisi daya ponsel di dalam kendaraan umum yang padat karena kabel yang menjuntai? Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe menawarkan kepraktisan pengisian daya nirkabel dengan sistem tempel magnetik. Menjaga daya ponsel tetap terisi tanpa keribetan kabel di tengah mobilitas harian.",
       "hashtag": [
        "#RAPAtech",
-       "#ChargerGaN",
-       "#iPhoneX",
-       "#iPhone14",
-       "#ChargerLightning"
+       "#PowerBankWireless",
+       "#PowerBankMagSafe",
+       "#AksesoriHP"
       ]
      },
      {
-      "topik": "Kestabilan Pengambilan Gambar Angle Tinggi dan Kontrol Jarak Jauh Tanpa Bantuan Orang Lain",
-      "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
-      "tiktok": "Ambil foto full body dari sudut pandang tinggi kini makin mudah pakai Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth. Dapatkan produknya di keranjang kuning!",
-      "threads": "Bepergian sendiri tetap bisa bikin dokumentasi seru dari jarak jauh pakai Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth. (link afiliasi)",
-      "facebook": "Sering kali saat jalan-jalan sendiri, terdapat kesulitan dalam mengambil dokumentasi seluruh badan dari angle yang tinggi. Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth memberikan kemudahan penataan tinggi hingga 180cm yang stabil serta kontrol tombol remote Bluetooth dari jarak jauh. Pilihan pas untuk mendukung aktivitas pembuatan konten atau perjalanan mandiri.",
+      "topik": "Kebebasan Rekam Format Resolusi Tinggi Tanpa Kendala Notifikasi Memori Penuh",
+      "produk": "Apple iPhone Duo 256GB-2TB",
+      "tiktok": "Pernah ngalamin momen terganggu gara-gara notifikasi memori penuh pas rekam video? Pilih kapasitas lega dari Apple iPhone Duo 256GB-2TB biar bebas rekam momen apa saja. Ketuk keranjang kuning buat dapatkan produknya!",
+      "threads": "Peringatan memori penuh memang bisa mengganggu momen saat sedang merekam video penting. Makanya opsi ruang penyimpanan lapang dari Apple iPhone Duo 256GB-2TB bisa jadi pilihan tepat. (link afiliasi)",
+      "facebook": "Hambatan utama saat merekam dokumentasi atau video berdurasi panjang sering kali berasal dari terbatasnya kapasitas penyimpanan internal. Apple iPhone Duo 256GB-2TB memberikan fleksibilitas pilihan memori lega hingga 2TB agar proses perekaman video resolusi tinggi dapat berjalan lancar tanpa terganggu peringatan memori penuh.",
       "hashtag": [
-       "#ZIVOKA",
-       "#TongsisTripod",
-       "#RemoteBluetooth",
-       "#SoloTravel",
-       "#KontenKreator"
+       "#AppleiPhoneDuo",
+       "#iPhone256GB",
+       "#SmartphoneApple",
+       "#PenyimpananLega"
       ]
      }
     ]
@@ -276,52 +258,53 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Selamat malam Bos Gembi. Laporan pekerjaan malam ini: seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menyelesaikan tugas mereka 100%. Tidak ada pekerjaan yang gagal atau tertunda. Semua materi draf (naskah Shorts dan 5 caption affiliate) sudah siap untuk ditinjau.",
+    "laporan_ceo": "Selamat malam Bos Gembi. Laporan malam ini menunjukkan seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menyelesaikan tugasnya 100% dan tidak ada kendala/kegagalan. Materi Shorts Inggris serta 5 caption konten affiliate sudah siap. Mohon Bos cek terlebih dahulu sebelum melakukan posting manual.",
     "perlu_dicek": [
-     "Hook naskah Shorts bahasa Inggris ('Hollywood's next big horror movie...') untuk memastikan nuansa storytelling-nya sesuai.",
-     "Kesesuaian 5 caption affiliate hasil riset Mahim & Botak dengan sampel video editan Bonyek."
+     "Hook YouTube Shorts (Target US/EU): 'Log 04. I am not alone in this blizzard.'",
+     "Kesesuaian 5 draft caption affiliate lokal hasil kerja Mahim",
+     "Antrean jadwal posting 3 hari ke depan"
     ],
     "antrean": [
      {
       "hari": "Hari 1",
       "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate ID)",
-      "isi": "Sensasi Mendengarkan Radio FM Retro dengan Sentuhan Lampu Ambient Modern",
+      "platform": "TikTok / Instagram Reels (Affiliate ID)",
+      "isi": "Kemudahan Satu Kabel Berdaya Super Tinggi untuk Ekosistem Laptop dan Ponsel Sekaligus",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 1",
       "jam_wib": "21:00 WIB",
       "platform": "YouTube Shorts (Target US/EU)",
-      "isi": "Hollywood's next big horror movie isn't just a legend. The true history is terrifyingly real.",
+      "isi": "Log 04. I am not alone in this blizzard.",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
       "jam_wib": "12:30 WIB",
       "platform": "TikTok / Shopee Video (Affiliate ID)",
-      "isi": "Solusi Darurat Ban Kempes dan Aki Soak Saat Perjalanan Tanpa Bergantung Jasa Perekor",
+      "isi": "Penambahan Fitur Magnetik Praktis dan Nuansa Estetika Pastel untuk Seri Ponsel Lawas",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
-      "jam_wib": "19:30 WIB",
-      "platform": "Instagram Reels / TikTok (Affiliate ID)",
-      "isi": "Perlindungan Maksimal dan Pengisian Daya Cepat Serba Ada untuk HP Flagship Terbaru",
+      "jam_wib": "19:15 WIB",
+      "platform": "TikTok / Instagram Reels (Affiliate ID)",
+      "isi": "Pemanfaatan Fitur Cinematic Mode untuk Peningkatan Kualitas Konten Video Vertikal Kreator Pemula",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 3",
       "jam_wib": "12:30 WIB",
       "platform": "TikTok / Shopee Video (Affiliate ID)",
-      "isi": "Pengisian Daya Cepat Suhu Rendah Efisien untuk Seri Ponsel Lightning",
+      "isi": "Kepraktisan Pengisian Daya Tempel Bebas Kabel Menjuntai Saat Mobilitas Harian di Kendaraan Umum",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 3",
-      "jam_wib": "19:30 WIB",
-      "platform": "Instagram Reels / TikTok (Affiliate ID)",
-      "isi": "Kestabilan Pengambilan Gambar Angle Tinggi dan Kontrol Jarak Jauh Tanpa Bantuan Orang Lain",
+      "jam_wib": "19:15 WIB",
+      "platform": "TikTok / Instagram Reels (Affiliate ID)",
+      "isi": "Kebebasan Rekam Format Resolusi Tinggi Tanpa Kendala Notifikasi Memori Penuh",
       "status": "nunggu persetujuan CEO"
      }
     ]
