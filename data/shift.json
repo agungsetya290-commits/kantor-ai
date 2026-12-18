@@ -1,8 +1,8 @@
 {
- "tanggal": "2026-12-17",
+ "tanggal": "2026-12-18",
  "jam": "15:00 WIB",
- "status": "selesai",
- "model": "gemini-3.6-flash",
+ "status": "sebagian",
+ "model": "gemini-3.8-flash",
  "agents": {
   "gendol": {
    "nama": "Gendol",
@@ -12,21 +12,21 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "The Forgotten Cabin: Episode 1 - The Whispering Rain",
-      "sudut": "Micro-drama horor atmosferik 40 detik berformat POV (visual sudut ruangan kayu tua dan efek hujan deras), narasi bahasa Inggris menegangkan tanpa memperlihatkan wajah.",
-      "kenapa_nonton": "Mengangkat tren 'Microdramas' yang sedang naik daun di YouTube untuk membangun serialisasi cerita horor pendek yang memicu rasa penasaran penonton global.",
+      "judul_kerja": "The Whispering Walls of Room 14 (Micro-Horror Part 1)",
+      "sudut": "Penerapan format microdrama bersambung 60 detik bergaya found footage/visual arsip tanpa wajah. Mengisahkan rekaman suara pasien sanatorium abad ke-19 dengan sound design atmosferik tebal (ketukan dinding berirama, nafas tertahan).",
+      "kenapa_nonton": "YouTube sedang gencar mendorong tren microdrama; format thriller/horor episodik dengan cliffhanger kuat memicu retensi tinggi dan rasa penasaran untuk menunggu kelanjutannya.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "3 Untold Secrets of the Black Forest (1800s)",
-      "sudut": "Kisah sejarah singkat bergaya 'dark academia' memanfaatkan arsip lukisan kuno, visual sinematik 9:16, dan voiceover bahasa Inggris bersuara berat/misterius.",
-      "kenapa_nonton": "Memanfaatkan tren konten sejarah mikro berdurasi padat yang diminati audiens luar negeri pencinta estetika gothic dan edukasi cepat.",
+      "judul_kerja": "The Midnight Watchman: 1928 Subway Incident",
+      "sudut": "Mini-seri microdrama dokumenter gelap mengenai laporan hilangnya penjaga stasiun bawah tanah London. Visual fokus pada lorong rel berkabut, lampu temaram berkedip, dan narasi dingin berbahasa Inggris berbasis catatan harian.",
+      "kenapa_nonton": "Menggabungkan kegandrungan penonton global terhadap microdrama dengan estetika liminal space yang sangat cocok untuk konsumsi cepat di Shorts.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "What 17th Century Ghost Ships Sounded Like at 3 AM",
-      "sudut": "Simulasi audio ambience immersive 8D (derit kayu kapal tua, angin malam laut, bisikan samar) dipadu visual kompas antik bergerak sendiri tanpa sosok manusia.",
-      "kenapa_nonton": "Menggabungkan pengalaman ASMR horor dan ambience laut yang memicu sensasi 'chills', sangat efektif menarik penonton internasional yang menggunakan headphone.",
+      "judul_kerja": "EVP Frequency: Can You Hear The Third Voice?",
+      "sudut": "Horor audio-ambience interaktif. Penonton diminta memakai headphone untuk mendengarkan rekonstruksi arsip frekuensi radio misterius tahun 1970-an di atas visual statis gelombang osiloskop dan ruangan gelap vintage.",
+      "kenapa_nonton": "Memaksimalkan interaksi penonton luar negeri yang gemar menguji nyali dengan audio 3D/binaural, mendorong komentar perdebatan mengenai apa yang mereka dengar tanpa butuh talent visual.",
       "sumber": "lab"
      }
     ]
@@ -37,41 +37,41 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "If the rain starts whispering your name... do not look outside.",
+    "hook": "This 1892 asylum recording was hidden for a reason.",
     "naskah": [
      {
-      "detik": "0-3",
-      "narasi": "If the rain starts whispering your name... do not look outside.",
-      "teks_layar": "[Top: by Agung]\n[Glitch & Shiver Effect]: NEVER LOOK OUTSIDE"
+      "detik": "0-4",
+      "narasi": "This 1892 asylum recording was hidden for a reason. Listen closely.",
+      "teks_layar": "[Top: 'by Agung' fade-in] [Center: 'ARCHIVE: ROOM 14 (1892)' with vintage glitch & typewriter effect]"
      },
      {
-      "detik": "3-10",
-      "narasi": "I thought this rotting cabin was completely empty when the midnight storm trapped me inside.",
-      "teks_layar": "[Top: by Agung]\n[Slow Fog Fade & Drift]: Abandoned Cabin... Midnight"
+      "detik": "4-12",
+      "narasi": "Patient 42 documented rhythmic tapping coming from behind his wall every single midnight.",
+      "teks_layar": "[Top: 'by Agung'] ['TAP... TAP... TAP...' kinetic shake effect with pulsating audio waveform]"
      },
      {
-      "detik": "10-18",
-      "narasi": "Until the rhythmic drops on the tin roof morphed into heavy, deliberate footsteps right above my head.",
-      "teks_layar": "[Top: by Agung]\n[Kinetic Shake & Flicker]: The rain became footsteps."
+      "detik": "12-20",
+      "narasi": "Sanatorium records confirmed Room 13 on the other side had been completely sealed with solid brick ten years prior.",
+      "teks_layar": "[Top: 'by Agung'] ['ROOM 13 WAS SEALED WITH BRICK' bold red pop-in text with dust particle effect]"
      },
      {
-      "detik": "18-26",
-      "narasi": "Then came the scratching beneath the floorboards—scraping against the wood directly under my boots.",
-      "teks_layar": "[Top: by Agung]\n[Creep Zoom & Distort]: Scratching beneath the floor..."
+      "detik": "20-29",
+      "narasi": "The tapping wasn't Morse code. It was perfectly synchronized to Patient 42's own accelerating heartbeat.",
+      "teks_layar": "[Top: 'by Agung'] ['SYNCHRONIZED TO HIS HEARTBEAT' rhythmic zoom-in pulse effect]"
      },
      {
-      "detik": "26-33",
-      "narasi": "Through the howling wind, a chilling voice called out, sounding exactly like my sister who vanished five years ago.",
-      "teks_layar": "[Top: by Agung]\n[Echo Pulse & Static Glitch]: 'Let us in...'"
+      "detik": "29-37",
+      "narasi": "Until the final tape recorded a dry rasp from inside the plaster: 'You stopped breathing.'",
+      "teks_layar": "[Top: 'by Agung'] ['“YOU STOPPED BREATHING”' eerie distortion flicker and slow creepy zoom]"
      },
      {
-      "detik": "33-40",
-      "narasi": "Lightning flashed, and the rusted doorknob began to slowly turn. Would you open that door, or stay frozen in the dark?",
-      "teks_layar": "[Top: by Agung]\n[Rapid Red Pulse & Snap Zoom]: WOULD YOU OPEN IT?"
+      "detik": "37-41",
+      "narasi": "What do you think is trapped behind that wall?",
+      "teks_layar": "[Top: 'by Agung'] ['WHAT IS TRAPPED IN THE WALL?' dramatic glow & slide-up bounce effect]"
      }
     ],
-    "cta": "Would you open that door or hide in the dark? Comment your choice and subscribe for Episode 2.",
-    "durasi_detik": 40
+    "cta": "What do you think is trapped inside that wall? Comment your theory below and subscribe for Part 2.",
+    "durasi_detik": 41
    }
   },
   "bonyek": {
@@ -81,57 +81,57 @@
    "hasil": {
     "shot": [
      {
-      "detik": "0-3",
-      "visual": "Close-up POV jendela kaca berkabut tebal di tengah hujan lebat malam hari, petir redup sesekali menerangi siluet gelap di luar.",
-      "teks": "NEVER LOOK OUTSIDE",
-      "animasi_teks": "Glitch in (durasi: 0.3s) + Shiver effect bergetar horor (durasi: 2.4s) + Snap fade out (durasi: 0.3s)",
-      "transisi": "Dip to Black (durasi: 0.2s)",
-      "sfx": "Suara deru hujan mendadak kencang, bisikan samar menyeramkan, glitch static audio pendek."
+      "detik": "0-4",
+      "visual": "Foto vintage lorong rumah sakit jiwa tahun 1892 dengan overlay film grain hitam-putih dan vignet gelap tebal.",
+      "teks": "ARCHIVE: ROOM 14 (1892)",
+      "animasi_teks": "Vintage Glitch & Typewriter Effect (Durasi: 2.5 detik)",
+      "transisi": "VHS Glitch Wipe (Durasi: 0.3 detik)",
+      "sfx": "Tape Reel Spin-up + Static Crackle + Low Sub-Bass Drop"
      },
      {
-      "detik": "3-10",
-      "visual": "Wide interior kabin kayu lapuk berdebu, pencahayaan minim dari sisa lampu lentera yang bergoyang pelan tertiup angin.",
-      "teks": "Abandoned Cabin... Midnight",
-      "animasi_teks": "Fog Fade in (durasi: 1.0s) + Slow Drift membesar perlahan (durasi: 5.5s) + Dissolve out (durasi: 0.5s)",
-      "transisi": "Slow Cross Dissolve (durasi: 0.5s)",
-      "sfx": "Suara kayu lapuk berderit, angin badai menderu di dinding kabin, rintik hujan di seng."
+      "detik": "4-12",
+      "visual": "Close-up tekstur tembok semen tua retak-retak dengan grafik waveform audio analog berdenyut.",
+      "teks": "TAP... TAP... TAP...",
+      "animasi_teks": "Kinetic Text Shake + Pulsating Pop (Durasi: 0.4 detik per ketukan)",
+      "transisi": "Glitch Dissolve (Durasi: 0.4 detik)",
+      "sfx": "Distant Hollow Wood Tapping Echo (3x berulang) + Low Frequency Rumble"
      },
      {
-      "detik": "10-18",
-      "visual": "Low-angle kamera menghadap plafon atap seng berkarat, terlihat getaran debu jatuh seolah ada beban berat berpindah.",
-      "teks": "The rain became footsteps.",
-      "animasi_teks": "Kinetic Shake in (durasi: 0.4s) + Flicker neon horor (durasi: 7.0s) + Blur zoom out (durasi: 0.6s)",
-      "transisi": "Whip Pan Down (durasi: 0.3s)",
-      "sfx": "Langkah kaki lambat dan berat di atap seng ('thud... thud... thud'), deep low-frequency bass rumble."
+      "detik": "12-20",
+      "visual": "Ilustrasi dinding batu bata tua yang tersegel rapat dengan efek partikel debu melayang perlahan.",
+      "teks": "ROOM 13 WAS SEALED WITH BRICK",
+      "animasi_teks": "Bold Red Pop-in + Heavy Zoom In (Durasi: 1.0 detik)",
+      "transisi": "Flash Blur Transition (Durasi: 0.3 detik)",
+      "sfx": "Heavy Stone Dragging / Brick Scraping + Tension Riser Sound"
      },
      {
-      "detik": "18-26",
-      "visual": "Extreme close-up lantai papan kayu kotor di samping sepatu boots korban, celah papan kayu berderak dan meregang.",
-      "teks": "Scratching beneath the floor...",
-      "animasi_teks": "Creep Zoom in (durasi: 0.8s) + Distort pulse / Chromatic Aberration (durasi: 6.7s) + Quick glitch out (durasi: 0.5s)",
-      "transisi": "Impact Flash Cut (durasi: 0.2s)",
-      "sfx": "Suara kuku tajam mencakar kayu keras dari bawah ('skrrkkk... scratch'), detak jantung tegang (heartbeat)."
+      "detik": "20-29",
+      "visual": "Visualisasi grafik EKG detak jantung merah yang berakselerasi cepat dengan latar belakang hitam pekat.",
+      "teks": "SYNCHRONIZED TO HIS HEARTBEAT",
+      "animasi_teks": "Rhythmic Heartbeat Zoom-in Pulse (Durasi: 0.8 detik berulang)",
+      "transisi": "Eerie Fade Out (Durasi: 0.5 detik)",
+      "sfx": "Muffled Fast Heartbeat + Tapping Sound Synced (140 BPM)"
      },
      {
-      "detik": "26-33",
-      "visual": "Medium shot mengarah ke pintu depan kabin yang retak, kabut dingin merembes masuk dari celah bawah pintu.",
-      "teks": "'Let us in...'",
-      "animasi_teks": "Echo Pulse in (durasi: 0.5s) + Static Glitch wiggle (durasi: 6.0s) + Dissolve fade out (durasi: 0.5s)",
-      "transisi": "Lightning Flash Transition (durasi: 0.3s)",
-      "sfx": "Bisikan wanita bernada dingin dan menyeramkan bergaung ('Let us in...'), lolongan angin badai tajam."
+      "detik": "29-37",
+      "visual": "Macro shot retakan plester tembok dengan bayangan samar bergerak, pergerakan kamera slow creepy zoom.",
+      "teks": "“YOU STOPPED BREATHING”",
+      "animasi_teks": "Eerie Distortion Flicker & Glitch Reveal (Durasi: 3.0 detik)",
+      "transisi": "Black Flash Cut (Durasi: 0.2 detik)",
+      "sfx": "Dry Raspy Whispering Voice SFX + High-pitched Horror String Screech"
      },
      {
-      "detik": "33-40",
-      "visual": "Slow push-in dramatis ke arah gagang pintu besi berkarat yang mulai bergerak memutar perlahan ke bawah.",
-      "teks": "WOULD YOU OPEN IT?",
-      "animasi_teks": "Snap Zoom in (durasi: 0.3s) + Rapid Red Pulse glow (durasi: 6.2s) + Fade out to black (durasi: 0.5s)",
-      "transisi": "Fade to Black (durasi: 0.5s)",
-      "sfx": "Dentuman petir keras, derit besi engsel gagang pintu perlahan ('creeeaaak'), riser suspense melengking lalu cut abruptly."
+      "detik": "37-41",
+      "visual": "Background gelap dramatis dengan lampu sorot merah redup dan efek asap tipis mengalir.",
+      "teks": "WHAT IS TRAPPED IN THE WALL?",
+      "animasi_teks": "Dramatic Glow & Slide-up Bounce (Durasi: 1.2 detik)",
+      "transisi": "Fade to Black (Durasi: 1.0 detik)",
+      "sfx": "Deep Sub Impact Boom + Creepy Outro Bell Chime"
      }
     ],
-    "musik": "Dark cinematic horror drone, layer disonansi string/cello muram bertekanan rendah, bertempo lambat dengan intensitas ketegangan memuncak di detik 33-40.",
-    "safe_area": "Format vertikal 9:16 (1080x1920). Teks konten ditempatkan di tengah vertikal (Y: 900-1100px), menjaga jarak batas 150px atas/bawah dan 70px sisi kiri/kanan dari UI platform medsos.",
-    "by_agung": "Posisi fix di bagian tengah atas layar (X: center, Y: 140px dari atas frame), ukuran font kecil 22pt, warna putih dengan opacity 40%, statis tanpa animasi."
+    "musik": "Dark Ambient Horror Drone + Phonograph Static Noise (Volume: 35%, Fade Out pada detik 40-41)",
+    "safe_area": "Format 9:16 (Vertical Reel/TikTok), Margin Atas: 12%, Margin Bawah: 20%, Kiri/Kanan: 10%",
+    "by_agung": "Posisi Top Center (Y: 8%), Font: Minimalist Sans-Serif, Ukuran: 12pt, Opacity: 75%, Animasi: Smooth Fade-In (Durasi: 0.5 detik di awal video)"
    }
   },
   "botak": {
@@ -142,38 +142,38 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Daya cengkeram magnet MagSafe yang kokoh pada car mount saat kendaraan berguncang melewati jalan tidak rata",
-      "masalah_penonton": "Ponsel sering terlepas atau terbanting dari holder mobil akibat guncangan jalan karena daya magnet casing biasa kurang kuat",
-      "produk": "Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max",
-      "hook": "Ponsel puluhan juta mendadak mental dari dashboard mobil cuma gara-gara salah pilih case magnet?",
+      "topik": "Kemudahan Mengisi Daya HP Tanpa Kabel Melilit Saat Nonton Konser",
+      "masalah_penonton": "HP kehabisan baterai saat ingin mengabadikan momen festival musik, tetapi repot jika harus membawa kabel menjuntai atau power bank tebal.",
+      "produk": "Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C",
+      "hook": "Lagi seru-serunya merekam penyanyi favorit di konser, eh HP malah mati dan mati gaya gara-gara kabel power bank ribet kecantol orang!",
       "sumber": "berita"
      },
      {
-      "topik": "Solusi isi daya cepat bebas repot saat berdiri di antrean panjang pameran atau event festival",
-      "masalah_penonton": "Kesulitan mengisi daya ponsel saat sedang berdiri antre karena harus merogoh tas dan mengurai kabel yang kusut",
-      "produk": "Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan",
-      "hook": "Lagi asyik antre di event pameran baterai sekarat, tapi masih sempat-sempatnya ribet ngudek tas cari kabel kusut?",
+      "topik": "Kejelasan Audio Musik di Area Terbuka Saat Piknik Keluarga",
+      "masalah_penonton": "Suara musik dari HP terdengar cempreng dan kalah oleh bising angin serta lalu lintas saat berkumpul di taman outdoor.",
+      "produk": "Speaker Bluetooth portable JBL Flip 6",
+      "hook": "Piknik bareng teman-teman di taman tapi musik dari HP kalah kencang sama suara angin?",
+      "sumber": "lab"
+     },
+     {
+      "topik": "Efisiensi Kepala Charger Berteknologi GaN yang Tidak Panas untuk iPhone Terbaru",
+      "masalah_penonton": "Kepala charger konvensional sering mengalami panas berlebih saat digunakan untuk mengisi daya seri iPhone Type-C.",
+      "produk": "Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17",
+      "hook": "Sering panik gara-gara kepala adapter HP terasa panas banget kaya setrikaan pas lagi diisi daya?",
       "sumber": "berita"
      },
      {
-      "topik": "Akurasi deteksi suara langkah kaki dan tembakan tanpa latensi saat push rank game kompetitif",
-      "masalah_penonton": "Kekalahan beruntun dalam permainan tembak-menembak kompetitif akibat headset wireless biasa memiliki jeda suara (audio delay)",
-      "produk": "Headset gaming wireless ANC Noir Resonance",
-      "hook": "Tembak duluan tapi malah mati duluan cuma gara-gara audio headset kamu telat sepersekian detik dari layar?",
+      "topik": "Pencahayaan Suasana dan Audio Estetik untuk Meja Belajar Malam Hari",
+      "masalah_penonton": "Suasana meja kamar terasa sepi dan membosankan saat belajar atau bersantai di malam hari.",
+      "produk": "Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB",
+      "hook": "Bikin sudut meja kamar kamu makin estetik dan tidak membosankan cuma pakai aksesoris imut ini!",
       "sumber": "lab"
      },
      {
-      "topik": "Penataan stopkontak meja kerja sempit agar tidak saling berebut tempat colokan",
-      "masalah_penonton": "Adaptor charger berukuran besar menutupi lubang stopkontak di sebelahnya sehingga perangkat lain tidak bisa ikut dicolok",
-      "produk": "Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17",
-      "hook": "Pernah kesal mau colok laptop tapi lubang sebelah terhalang kepala charger ponsel yang kelewat gendut?",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Lapisan silikon matte anti minyak yang tetap rapi dan estetik untuk gaya kasual maupun formal",
-      "masalah_penonton": "Casing silikon cepat terlihat kusam dan terasa licin berminyak setelah dipakai seharian beraktivitas",
-      "produk": "Case magnetik silikon warna burgundy untuk iPhone 12-18",
-      "hook": "Risih gak sih kalau bodi ponsel kamu mendadak licin dan penuh bekas minyak pas lagi presentasi penting?",
+      "topik": "Daya Tahan Audio Ekstra Panjang untuk Mengiringi Sesi Olahraga Seharian",
+      "masalah_penonton": "Speaker portable biasa sering mendadak mati di tengah-tengah kegiatan latihan fisik atau workout kelompok karena baterai boros.",
+      "produk": "Speaker Bluetooth portable JBL Charge 6",
+      "hook": "Lagi semangat-semangatnya workout bareng komuntas, eh speaker malah mati kehabisan baterai?",
       "sumber": "lab"
      }
     ]
@@ -186,68 +186,68 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Daya cengkeram magnet MagSafe yang kokoh pada car mount saat kendaraan berguncang melewati jalan tidak rata",
-      "produk": "Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max",
-      "tiktok": "Jalanan bergelombang bikin waswas ponsel lepas dari holder mobil? Pakai Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max agar menempel pas di car mount. Cek keranjang kuning sekarang!",
-      "threads": "Guncangan di jalan sering bikin holder mobil kewalahan kalau daya magnet case kurang pas. Untuk pengguna iPhone 17/18 Pro dan Pro Max, ada Case RAPAtech Aero Hybrid MagSafe yang bisa jadi pilihan saat berkendara. (link afiliasi)",
-      "facebook": "Mengemudi di jalanan yang tidak rata sering menghadirkan kekhawatiran tersendiri, terutama saat ponsel terpasang pada car mount. Guncangan mobil bisa membuat perangkat mudah bergeser jika daya rekat casing kurang memadai. Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max hadir dengan fitur MagSafe untuk melengkapi kebutuhan berkendara Anda.",
+      "topik": "Kemudahan Mengisi Daya HP Tanpa Kabel Melilit Saat Nonton Konser",
+      "produk": "Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C",
+      "tiktok": "Lagi seru-serunya merekam penyanyi favorit di konser, eh HP malah mati dan kabel power bank bikin ribet? Coba lirik Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C ini. Tinggal tancap tanpa kabel ribet. Klik keranjang kuning di bawah sekarang!",
+      "threads": "Pernah ga sih pas di festival musik HP lowbat tapi males bawa kabel panjang yang bikin ribet? Solusi praktisnya bisa pakai Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C. Bentuknya ringkas dan gampang dibawa konser. (link afiliasi)",
+      "facebook": "Momen nonton konser musik memang paling pas buat diabadikan lewat rekaman video. Tapi masalah yang sering muncul adalah baterai smartphone cepat habis, sedangkan membawa kabel menjuntai atau power bank tebal sangat tidak praktis. Solusinya, kamu bisa mempertimbangkan Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C. Dengan colokan langsung yang praktis, proses pengisian daya jadi lebih lancar tanpa mengganggu momen serumu.",
       "hashtag": [
-       "#RAPAtech",
-       "#CaseiPhone",
-       "#MagSafeCase",
-       "#iPhoneProMax"
+       "#PowerBankMini",
+       "#GOOJODOQ",
+       "#AksesoriKonser",
+       "#PowerBankDirectPlug"
       ]
      },
      {
-      "topik": "Solusi isi daya cepat bebas repot saat berdiri di antrean panjang pameran atau event festival",
-      "produk": "Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan",
-      "tiktok": "Antre berjam-jam tapi baterai tiris dan malas ribet urus kabel kusut? Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan siap jadi solusi ringkas. Klik keranjang kuning ya!",
-      "threads": "Berdiri lama di antrean event sambil cari kabel di dalam tas memang bikin repot. Untungnya ada Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan, jadi tinggal colok tanpa bawa kabel tambahan. (link afiliasi)",
-      "facebook": "Situasi antrean panjang saat menghadiri pameran atau festival sering kali membuat kita kerepotan saat baterai ponsel mulai menipis. Membuka tas dan merapikan kabel charger yang kusut di tengah keramaian tentu memakan waktu. Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan menawarkan kemudahan pengisian daya dengan kapasitas 10.000mAh, daya PD 22.5W, serta kabel bawaan yang praktis.",
+      "topik": "Kejelasan Audio Musik di Area Terbuka Saat Piknik Keluarga",
+      "produk": "Speaker Bluetooth portable JBL Flip 6",
+      "tiktok": "Bikin acara piknik makin seru tanpa suara musik yang tenggelam angin outdoor! Speaker Bluetooth portable JBL Flip 6 siap nemenin momen kumpul kamu. Langsung cek produknya di keranjang kuning ya!",
+      "threads": "Suara HP sering kalah sama bising angin pas lagi piknik outdoor? Biar suasana makin ramai dan audio tetap terdengar jelas, coba pakai Speaker Bluetooth portable JBL Flip 6. Cocok banget buat dibawa santai di taman. (link afiliasi)",
+      "facebook": "Menikmati waktu santai bersama keluarga atau teman di area terbuka seperti taman sering kali kurang lengkap tanpa adanya musik. Sayangnya, keluaran suara dari ponsel kerap kalah oleh bisingnya angin dan lalu lintas sekitar. Untuk mengatasi hal tersebut, Speaker Bluetooth portable JBL Flip 6 hadir memberikan suara yang lebih jelas di ruang terbuka sehingga momen piknik terasa lebih hidup.",
       "hashtag": [
-       "#PowerBank",
-       "#RAPAtechOriginLink",
-       "#PowerBank10000mAh",
-       "#KabelBawaan"
+       "#SpeakerBluetooth",
+       "#JBLFlip6",
+       "#PiknikKeluarga",
+       "#AudioOutdoor"
       ]
      },
      {
-      "topik": "Akurasi deteksi suara langkah kaki dan tembakan tanpa latensi saat push rank game kompetitif",
-      "produk": "Headset gaming wireless ANC Noir Resonance",
-      "tiktok": "Kalah duel karena suara tembakan musuh telat masuk? Saatnya lirik Headset gaming wireless ANC Noir Resonance untuk fokus gaming tanpa kabel ribet. Checkout di keranjang kuning!",
-      "threads": "Momen krusial saat push rank sering buyar kalau audio ada jeda atau suara sekitar terlalu bising. Headset gaming wireless ANC Noir Resonance bisa jadi opsi audio nirkabel dengan ANC untuk sesi main game kamu. (link afiliasi)",
-      "facebook": "Dalam game kompetitif, kecepatan merespons arah langkah kaki dan tembakan lawan menjadi faktor penentu jalannya permainan. Gangguan suara sekitar serta kabel yang membatasi gerak kerap menjadi kendala saat bermain. Headset gaming wireless ANC Noir Resonance hadir menyediakan konektivitas wireless serta fitur ANC untuk mendukung konsentrasi Anda saat bertanding.",
-      "hashtag": [
-       "#HeadsetGaming",
-       "#NoirResonance",
-       "#WirelessHeadset",
-       "#GamingAudio"
-      ]
-     },
-     {
-      "topik": "Penataan stopkontak meja kerja sempit agar tidak saling berebut tempat colokan",
-      "produk": "Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17",
-      "tiktok": "Meja kerja penuh colokan bertumpuk karena kepala charger terlalu makan tempat? Ganti ke Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17 yang efisien. Amankan di keranjang kuning!",
-      "threads": "Area meja kerja sempit sering bikin pusing kalau stopkontak saling berebut tempat. Kamu bisa lirik Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17 berbasis GaN yang hemat ruang. (link afiliasi)",
-      "facebook": "Keterbatasan ruang pada stopkontak meja kerja kerap menimbulkan masalah ketika beberapa adaptor charger berukuran besar saling menghalangi. Hal ini membuat colokan di sebelahnya tidak bisa difungsikan dengan optimal. Charger GaN RAPAtech PD20W/30W/35W untuk iPhone 12-17 memanfaatkan teknologi GaN dengan varian daya PD 20W, 30W, hingga 35W yang cocok untuk penataan meja yang lebih rapi.",
+      "topik": "Efisiensi Kepala Charger Berteknologi GaN yang Tidak Panas untuk iPhone Terbaru",
+      "produk": "Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17",
+      "tiktok": "Sering khawatir adapter HP terasa panas banget saat cas iPhone? Saatnya beralih ke Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 yang efisien dan adem. Yuk order di keranjang kuning sekarang!",
+      "threads": "Buat penikmat pengisian daya yang anti panas berlebih, teknologi GaN bisa jadi pilihan tepat. Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 dirancang buat menjaga proses pengisian tetap efisien. (link afiliasi)",
+      "facebook": "Pengisian daya ponsel sering kali terhambat karena adapter konvensional yang mudah mengalami panas berlebih. Khususnya bagi pengguna seri ponsel Type-C, efisiensi saat mengisi daya adalah hal utama. Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 menawarkan teknologi GaN yang membantu menjaga temperatur adapter tetap stabil dan nyaman digunakan sehari-hari.",
       "hashtag": [
        "#ChargerGaN",
-       "#RAPAtechCharger",
-       "#ChargeriPhone",
-       "#AksesorisMeja"
+       "#RAPAtech",
+       "#AksesoriTypeC",
+       "#AdapterCharger"
       ]
      },
      {
-      "topik": "Lapisan silikon matte anti minyak yang tetap rapi dan estetik untuk gaya kasual maupun formal",
-      "produk": "Case magnetik silikon warna burgundy untuk iPhone 12-18",
-      "tiktok": "Tampilan ponsel kelihatan kusam dan licin kena minyak tangan? Bikin rapi dengan Case magnetik silikon warna burgundy untuk iPhone 12-18. Yuk tap keranjang kuning sekarang!",
-      "threads": "Menjaga ponsel tetap rapi dan nyaman digenggam saat aktivitas seharian itu penting. Case magnetik silikon warna burgundy untuk iPhone 12-18 memberikan opsi warna burgundy dengan bahan silikon dan fitur magnetik. (link afiliasi)",
-      "facebook": "Penggunaan ponsel secara intensif sepanjang hari sering kali meninggalkan noda yang membuat bodi terasa licin dan kurang nyaman digenggam. Case magnetik silikon warna burgundy untuk iPhone 12-18 hadir dengan bahan silikon berwarna burgundy serta dilengkapi fungsi magnetik, memberikan proteksi sekaligus tampilan yang rapi untuk aktivitas harian Anda.",
+      "topik": "Pencahayaan Suasana dan Audio Estetik untuk Meja Belajar Malam Hari",
+      "produk": "Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB",
+      "tiktok": "Ubah meja belajar yang sepi jadi lebih estetik dan seru pas malam hari! Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB ini bakal nemenin kamu. Klik keranjang kuning buat dapatkan sekarang!",
+      "threads": "Suasana meja kamar terasa membosankan pas lagi belajar malam? Cobain sentuhan unik dengan Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB. Bentuknya imut plus ada lampu warnanya. (link afiliasi)",
+      "facebook": "Suasana meja belajar yang sepi di malam hari kerap membuat fokus menurun dan terasa membosankan. Menambahkan dekorasi unik yang fungsional bisa menjadi cara ampuh menghidupkan suasana. Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB tidak hanya menghadirkan alunan musik, tetapi juga memberikan efek pencahayaan estetik yang mempercantik sudut meja kamar Anda.",
       "hashtag": [
-       "#CaseSilikon",
-       "#CaseBurgundy",
-       "#CaseiPhone",
-       "#CaseMagnetik"
+       "#SpeakerRobot",
+       "#DeskSetup",
+       "#LampuRGB",
+       "#SpeakerMini"
+      ]
+     },
+     {
+      "topik": "Daya Tahan Audio Ekstra Panjang untuk Mengiringi Sesi Olahraga Seharian",
+      "produk": "Speaker Bluetooth portable JBL Charge 6",
+      "tiktok": "Momen latihan fisik bareng komunitas jangan sampai terganggu gara-gara audio mati! Speaker Bluetooth portable JBL Charge 6 siap nemenin sesi workout kamu seharian. Dapatkan di keranjang kuning ya!",
+      "threads": "Lagi semangat-semangatnya workout bareng komunitas, eh speaker malah mendadak mati karena baterai habis? Supaya alunan musik tetap jalan terus selama latihan, Speaker Bluetooth portable JBL Charge 6 bisa jadi andalan. (link afiliasi)",
+      "facebook": "Sesi olahraga kelompok atau workout seharian memerlukan iringan musik yang konsisten agar semangat tetap terjaga. Namun, speaker portable biasa sering kali kehabisan daya di tengah-tengah kegiatan. Speaker Bluetooth portable JBL Charge 6 dirancang dengan ketahanan daya ekstra untuk menemani berbagai aktivitas latihan fisik tanpa perlu khawatir kehabisan baterai di pertengahan acara.",
+      "hashtag": [
+       "#SpeakerOlahraga",
+       "#JBLCharge6",
+       "#WorkoutRoutine",
+       "#AudioPortable"
       ]
      }
     ]
@@ -258,57 +258,9 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Malam Pak Gembi, seluruh tim (Gendol, Paero, Bonyek, Botak, Mahim) telah menuntaskan tugas masing-masing malam ini tanpa ada kendala gagal produksi. Aset 1 draft video Shorts horor berbahasa Inggris dan 5 materi caption produk affiliate sudah selesai diproduksi. Semua materi disiapkan dalam antrean draft dan menunggu keputusan serta posting manual dari Bapak.",
-    "perlu_dicek": [
-     "Final cut video Shorts dan kecocokan audio dengan hook narasi horor berbahasa Inggris buatan Paero & Bonyek.",
-     "Kesesuaian tautan keranjang/produk affiliate untuk kelima variasi caption buatan Mahim dan hasil riset Botak.",
-     "Persetujuan jadwal tayang posting 3 hari ke depan."
-    ],
-    "antrean": [
-     {
-      "hari": "Hari 1",
-      "jam_wib": "12:15 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate)",
-      "isi": "Daya cengkeram magnet MagSafe yang kokoh pada car mount saat kendaraan berguncang melewati jalan tidak rata",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 1",
-      "jam_wib": "19:30 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate)",
-      "isi": "Solusi isi daya cepat bebas repot saat berdiri di antrean panjang pameran atau event festival",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 1",
-      "jam_wib": "23:00 WIB",
-      "platform": "YouTube Shorts (Global / US-EU Prime)",
-      "isi": "Hook: 'If the rain starts whispering your name... do not look outside.'",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate)",
-      "isi": "Akurasi deteksi suara langkah kaki dan tembakan tanpa latensi saat push rank game kompetitif",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "19:00 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate)",
-      "isi": "Penataan stopkontak meja kerja sempit agar tidak saling berebut tempat colokan",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 3",
-      "jam_wib": "12:15 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate)",
-      "isi": "Lapisan silikon matte anti minyak yang tetap rapi dan estetik untuk gaya kasual maupun formal",
-      "status": "nunggu persetujuan CEO"
-     }
-    ]
-   }
+    "gagal": "batas waktu shift tercapai, agent ini dilewati"
+   },
+   "error": "batas waktu shift tercapai, agent ini dilewati"
   }
  },
  "log": [
@@ -317,7 +269,7 @@
   "Bonyek editor video selesai",
   "Botak riset produk selesai",
   "Mahim caption selesai",
-  "Rahma sekretaris ceo selesai"
+  "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
  ],
- "error": null
+ "error": "1 agent gagal: batas waktu shift tercapai, agent ini dilewati"
 }
