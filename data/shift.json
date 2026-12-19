@@ -1,7 +1,7 @@
 {
- "tanggal": "2026-12-18",
+ "tanggal": "2026-12-19",
  "jam": "15:00 WIB",
- "status": "sebagian",
+ "status": "selesai",
  "model": "gemini-3.8-flash",
  "agents": {
   "gendol": {
@@ -12,21 +12,21 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "The Whispering Walls of Room 14 (Micro-Horror Part 1)",
-      "sudut": "Penerapan format microdrama bersambung 60 detik bergaya found footage/visual arsip tanpa wajah. Mengisahkan rekaman suara pasien sanatorium abad ke-19 dengan sound design atmosferik tebal (ketukan dinding berirama, nafas tertahan).",
-      "kenapa_nonton": "YouTube sedang gencar mendorong tren microdrama; format thriller/horor episodik dengan cliffhanger kuat memicu retensi tinggi dan rasa penasaran untuk menunggu kelanjutannya.",
+      "judul_kerja": "The Day One Broadcast Terrified 50 Million People",
+      "sudut": "Kisah sejarah atmosferik terinspirasi dari tren kembalinya 'monoculture'; mengangkat fenomena histeria massal siaran radio retro dengan rekaman audio statis, foto arsip gerak lambat, dan efek suara berdesir tanpa wajah.",
+      "kenapa_nonton": "Menghadirkan nostalgia mencekam tentang era ketika seluruh dunia hanya mendengarkan satu frekuensi bersamaan, memicu rasa penasaran psikologis penonton global.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "The Midnight Watchman: 1928 Subway Incident",
-      "sudut": "Mini-seri microdrama dokumenter gelap mengenai laporan hilangnya penjaga stasiun bawah tanah London. Visual fokus pada lorong rel berkabut, lampu temaram berkedip, dan narasi dingin berbahasa Inggris berbasis catatan harian.",
-      "kenapa_nonton": "Menggabungkan kegandrungan penonton global terhadap microdrama dengan estetika liminal space yang sangat cocok untuk konsumsi cepat di Shorts.",
+      "judul_kerja": "The 3:15 AM TV Test Signal Incident",
+      "sudut": "Horor analog berlatar fenomena konsumsi layar TV malam hari; simulasi siaran uji coba stasiun TV 1980-an yang tiba-tiba menyiarkan peringatan darurat fiksi/anomali di ruang tamu gelap kosong (liminal space).",
+      "kenapa_nonton": "Memanfaatkan tren tontonan layar kaca dan genre analog horror internasional yang sangat adiktif serta viral di Shorts tanpa membutuhkan narator di kamera.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "EVP Frequency: Can You Hear The Third Voice?",
-      "sudut": "Horor audio-ambience interaktif. Penonton diminta memakai headphone untuk mendengarkan rekonstruksi arsip frekuensi radio misterius tahun 1970-an di atas visual statis gelombang osiloskop dan ruangan gelap vintage.",
-      "kenapa_nonton": "Memaksimalkan interaksi penonton luar negeri yang gemar menguji nyali dengan audio 3D/binaural, mendorong komentar perdebatan mengenai apa yang mereka dengar tanpa butuh talent visual.",
+      "judul_kerja": "The Lighthouse of Eilean Mor: Unfinished Dinners",
+      "sudut": "Kisah horor-sejarah nyata hilangnya 3 penjaga mercusuar Skotlandia tahun 1900 secara misterius; mengandalkan ambience angin badai samudra, interior mercusuar temaram lilin, dan jam dinding yang mati.",
+      "kenapa_nonton": "Misteri nyata tak terpecahkan (unsolved history) dengan visual sinematik kelam selalu memiliki retensi tinggi bagi audiens internasional penyuka eerie ambience.",
       "sumber": "lab"
      }
     ]
@@ -37,41 +37,41 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "This 1892 asylum recording was hidden for a reason.",
+    "hook": "A single radio frequency once convinced millions of people that Earth was under attack.",
     "naskah": [
      {
-      "detik": "0-4",
-      "narasi": "This 1892 asylum recording was hidden for a reason. Listen closely.",
-      "teks_layar": "[Top: 'by Agung' fade-in] [Center: 'ARCHIVE: ROOM 14 (1892)' with vintage glitch & typewriter effect]"
+      "detik": "0-3",
+      "narasi": "On Halloween night in 1938, a single radio frequency convinced millions the world was ending.",
+      "teks_layar": "[Top: 'by Agung' (Static Fade)] \n'OCTOBER 30, 1938' [Analog Glitch In & CRT Scanline Effect]"
      },
      {
-      "detik": "4-12",
-      "narasi": "Patient 42 documented rhythmic tapping coming from behind his wall every single midnight.",
-      "teks_layar": "[Top: 'by Agung'] ['TAP... TAP... TAP...' kinetic shake effect with pulsating audio waveform]"
+      "detik": "3-9",
+      "narasi": "There was no internet to verify truth. Just soothing dance music abruptly cut off by frantic breaking reports.",
+      "teks_layar": "[Top: 'by Agung'] \n'URGENT: REGULAR BROADCAST INTERRUPTED' [Vintage Typewriter Slide & Red Pulse]"
      },
      {
-      "detik": "12-20",
-      "narasi": "Sanatorium records confirmed Room 13 on the other side had been completely sealed with solid brick ten years prior.",
-      "teks_layar": "[Top: 'by Agung'] ['ROOM 13 WAS SEALED WITH BRICK' bold red pop-in text with dust particle effect]"
+      "detik": "9-17",
+      "narasi": "Reporters described massive extraterrestrial war machines incinerating civilians in New Jersey with deadly heat-rays.",
+      "teks_layar": "[Top: 'by Agung'] \n'MARTIAN CYLINDER LANDS' [Chromatic Aberration Shake + Radio Wave Ripple]"
      },
      {
-      "detik": "20-29",
-      "narasi": "The tapping wasn't Morse code. It was perfectly synchronized to Patient 42's own accelerating heartbeat.",
-      "teks_layar": "[Top: 'by Agung'] ['SYNCHRONIZED TO HIS HEARTBEAT' rhythmic zoom-in pulse effect]"
+      "detik": "17-25",
+      "narasi": "Chaos erupted. Families fled into the dark with wet towels over their faces, completely overloading emergency phone lines.",
+      "teks_layar": "[Top: 'by Agung'] \n'NATIONWIDE MASS PANIC' [Aggressive Kinetic Zoom & Distortion Blur]"
      },
      {
-      "detik": "29-37",
-      "narasi": "Until the final tape recorded a dry rasp from inside the plaster: 'You stopped breathing.'",
-      "teks_layar": "[Top: 'by Agung'] ['“YOU STOPPED BREATHING”' eerie distortion flicker and slow creepy zoom]"
+      "detik": "25-33",
+      "narasi": "It was just Orson Welles performing 'War of the Worlds' as audio drama, yet it exposed the chilling hypnosis of unified media.",
+      "teks_layar": "[Top: 'by Agung'] \n'A SCRIPTED HOAX?' [Slow Ghostly Dissolve & Static Flicker]"
      },
      {
-      "detik": "37-41",
-      "narasi": "What do you think is trapped behind that wall?",
-      "teks_layar": "[Top: 'by Agung'] ['WHAT IS TRAPPED IN THE WALL?' dramatic glow & slide-up bounce effect]"
+      "detik": "33-40",
+      "narasi": "If every screen went black tonight and only one mysterious broadcast remained... would you believe it?",
+      "teks_layar": "[Top: 'by Agung'] \n'WOULD YOU BELIEVE IT?' [Heartbeat Pulse Glow & Fade to Black]"
      }
     ],
-    "cta": "What do you think is trapped inside that wall? Comment your theory below and subscribe for Part 2.",
-    "durasi_detik": 41
+    "cta": "If all modern media collapsed and only one frequency broadcasted an alien invasion, would you panic?",
+    "durasi_detik": 40
    }
   },
   "bonyek": {
@@ -81,57 +81,57 @@
    "hasil": {
     "shot": [
      {
-      "detik": "0-4",
-      "visual": "Foto vintage lorong rumah sakit jiwa tahun 1892 dengan overlay film grain hitam-putih dan vignet gelap tebal.",
-      "teks": "ARCHIVE: ROOM 14 (1892)",
-      "animasi_teks": "Vintage Glitch & Typewriter Effect (Durasi: 2.5 detik)",
-      "transisi": "VHS Glitch Wipe (Durasi: 0.3 detik)",
-      "sfx": "Tape Reel Spin-up + Static Crackle + Low Sub-Bass Drop"
+      "detik": "0-3",
+      "visual": "Extreme close-up radio tabung vintage 1930-an menyala temaram di ruangan gelap, jarum frekuensi bergetar halus dengan filter grain 35mm dan CRT scanline.",
+      "teks": "OCTOBER 30, 1938",
+      "animasi_teks": "Glitch Analog In (0.5s) + Loop CRT Flicker + Fade Out (0.3s)",
+      "transisi": "Fade In dari hitam (0.5s)",
+      "sfx": "Radio static white noise mendesis bercampur deep sub-bass drop"
      },
      {
-      "detik": "4-12",
-      "visual": "Close-up tekstur tembok semen tua retak-retak dengan grafik waveform audio analog berdenyut.",
-      "teks": "TAP... TAP... TAP...",
-      "animasi_teks": "Kinetic Text Shake + Pulsating Pop (Durasi: 0.4 detik per ketukan)",
-      "transisi": "Glitch Dissolve (Durasi: 0.4 detik)",
-      "sfx": "Distant Hollow Wood Tapping Echo (3x berulang) + Low Frequency Rumble"
+      "detik": "3-9",
+      "visual": "Piringan hitam gramofon yang berputar mendadak terhenti tergores, kamera zoom cepat ke mikrofon retro studio CBS berguncang pelan.",
+      "teks": "URGENT: REGULAR BROADCAST INTERRUPTED",
+      "animasi_teks": "Typewriter In (0.8s) + Loop Pulse Merah Menyala + Slide Left Out (0.4s)",
+      "transisi": "Whip Pan kanan cepat (0.3s)",
+      "sfx": "Vinyl scratch kasar mendadak disusul nada sinyal darurat morse/alarm tegang"
      },
      {
-      "detik": "12-20",
-      "visual": "Ilustrasi dinding batu bata tua yang tersegel rapat dengan efek partikel debu melayang perlahan.",
-      "teks": "ROOM 13 WAS SEALED WITH BRICK",
-      "animasi_teks": "Bold Red Pop-in + Heavy Zoom In (Durasi: 1.0 detik)",
-      "transisi": "Flash Blur Transition (Durasi: 0.3 detik)",
-      "sfx": "Heavy Stone Dragging / Brick Scraping + Tension Riser Sound"
+      "detik": "9-17",
+      "visual": "Siluet mesin perang tripod alien menjulang di atas ladang berkabut New Jersey, sinar laser panas membelah kegelapan dengan partikel bara api melayang.",
+      "teks": "MARTIAN CYLINDER LANDS",
+      "animasi_teks": "Stomp Zoom In (0.4s) + Chromatic Aberration Shake berkelanjutan + Glitch Out (0.4s)",
+      "transisi": "Glitch Flash Distortion Cut (0.3s)",
+      "sfx": "Suara metalik berdengung berat ala tripod horn alien dipadu ledakan dentuman rendah"
      },
      {
-      "detik": "20-29",
-      "visual": "Visualisasi grafik EKG detak jantung merah yang berakselerasi cepat dengan latar belakang hitam pekat.",
-      "teks": "SYNCHRONIZED TO HIS HEARTBEAT",
-      "animasi_teks": "Rhythmic Heartbeat Zoom-in Pulse (Durasi: 0.8 detik berulang)",
-      "transisi": "Eerie Fade Out (Durasi: 0.5 detik)",
-      "sfx": "Muffled Fast Heartbeat + Tapping Sound Synced (140 BPM)"
+      "detik": "17-25",
+      "visual": "Montase cepat monokrom: warga panik menutupi wajah dengan kain basah, jalanan macet berasap, dan operator telepon manual sibuk mencolok kabel.",
+      "teks": "NATIONWIDE MASS PANIC",
+      "animasi_teks": "Kinetic Pop In (0.3s) + Chaos Jitter Loop + Motion Blur Zoom Out (0.4s)",
+      "transisi": "Smash Cut dengan efek Camera Shake (0.2s)",
+      "sfx": "Suara teriakan massa samar, klakson mobil 1930-an bersahutan, dan dering telepon panik bertubi-tubi"
      },
      {
-      "detik": "29-37",
-      "visual": "Macro shot retakan plester tembok dengan bayangan samar bergerak, pergerakan kamera slow creepy zoom.",
-      "teks": "“YOU STOPPED BREATHING”",
-      "animasi_teks": "Eerie Distortion Flicker & Glitch Reveal (Durasi: 3.0 detik)",
-      "transisi": "Black Flash Cut (Durasi: 0.2 detik)",
-      "sfx": "Dry Raspy Whispering Voice SFX + High-pitched Horror String Screech"
+      "detik": "25-33",
+      "visual": "Medium shot dramatis Orson Welles muda tersenyum tipis di balik mikrofon studio radio, membalik naskah drama sambil mengembuskan asap rokok.",
+      "teks": "A SCRIPTED HOAX?",
+      "animasi_teks": "Ghostly Dissolve In (0.7s) + Soft Static Glow Loop + Blur Fade Down (0.5s)",
+      "transisi": "Smooth Cross Dissolve (0.6s)",
+      "sfx": "Suara kertas naskah dibalik pelan diiringi detak jam dinding mekanik bergaung lambat"
      },
      {
-      "detik": "37-41",
-      "visual": "Background gelap dramatis dengan lampu sorot merah redup dan efek asap tipis mengalir.",
-      "teks": "WHAT IS TRAPPED IN THE WALL?",
-      "animasi_teks": "Dramatic Glow & Slide-up Bounce (Durasi: 1.2 detik)",
-      "transisi": "Fade to Black (Durasi: 1.0 detik)",
-      "sfx": "Deep Sub Impact Boom + Creepy Outro Bell Chime"
+      "detik": "33-40",
+      "visual": "Kamera mundur perlahan dari televisi tabung di ruangan modern yang gambarnya mendadak mati menjadi titik putih kecil di tengah kegelapan total.",
+      "teks": "WOULD YOU BELIEVE IT?",
+      "animasi_teks": "Tracking Expand In (0.6s) + Heartbeat Pulse Glow Loop + Fade to Black (1.0s)",
+      "transisi": "CRT TV Shut-off collapse effect (0.8s)",
+      "sfx": "Detak jantung (heartbeat thud) bergaung 3 kali disusul nada frekuensi tinggi TV mati lalu senyap total"
      }
     ],
-    "musik": "Dark Ambient Horror Drone + Phonograph Static Noise (Volume: 35%, Fade Out pada detik 40-41)",
-    "safe_area": "Format 9:16 (Vertical Reel/TikTok), Margin Atas: 12%, Margin Bawah: 20%, Kiri/Kanan: 10%",
-    "by_agung": "Posisi Top Center (Y: 8%), Font: Minimalist Sans-Serif, Ukuran: 12pt, Opacity: 75%, Animasi: Smooth Fade-In (Durasi: 0.5 detik di awal video)"
+    "musik": "Dimulai dengan alunan musik ballroom 1930-an bernuansa vintage vinil yang terdistorsi, berubah mendadak menjadi dark cinematic drone & ticking suspense yang memuncak intens, lalu berhenti hening di detik ke-38.",
+    "safe_area": "Format vertikal 9:16 (CapCut/Reels/TikTok). Posisi teks utama di vertikal 45%-60% agar aman dari UI caption bawah dan tombol aksi samping.",
+    "by_agung": "Posisi Top Center (Y: 6%), font sans-serif modern ukuran 12pt warna putih semi-transparan (Opacity 70%), animasi masuk 'Soft Fade In' (0.5s) statis sepanjang video tanpa watermark tambahan."
    }
   },
   "botak": {
@@ -142,38 +142,38 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Kemudahan Mengisi Daya HP Tanpa Kabel Melilit Saat Nonton Konser",
-      "masalah_penonton": "HP kehabisan baterai saat ingin mengabadikan momen festival musik, tetapi repot jika harus membawa kabel menjuntai atau power bank tebal.",
-      "produk": "Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C",
-      "hook": "Lagi seru-serunya merekam penyanyi favorit di konser, eh HP malah mati dan mati gaya gara-gara kabel power bank ribet kecantol orang!",
-      "sumber": "berita"
-     },
-     {
-      "topik": "Kejelasan Audio Musik di Area Terbuka Saat Piknik Keluarga",
-      "masalah_penonton": "Suara musik dari HP terdengar cempreng dan kalah oleh bising angin serta lalu lintas saat berkumpul di taman outdoor.",
-      "produk": "Speaker Bluetooth portable JBL Flip 6",
-      "hook": "Piknik bareng teman-teman di taman tapi musik dari HP kalah kencang sama suara angin?",
+      "topik": "Kenyamanan fitting ergonomis TWS untuk sesi nonton maraton film tanpa rasa pegal di telinga",
+      "masalah_penonton": "Telinga sering terasa sakit atau pegal saat memakai earbuds terlalu lama sambil tiduran santai nonton serial.",
+      "produk": "TWS earbuds JBL Wave 200",
+      "hook": "Baru nonton dua episode tapi daun telinga sudah ngilu karena housing earbuds yang terlalu kaku dan menekan?",
       "sumber": "lab"
      },
      {
-      "topik": "Efisiensi Kepala Charger Berteknologi GaN yang Tidak Panas untuk iPhone Terbaru",
-      "masalah_penonton": "Kepala charger konvensional sering mengalami panas berlebih saat digunakan untuk mengisi daya seri iPhone Type-C.",
-      "produk": "Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17",
-      "hook": "Sering panik gara-gara kepala adapter HP terasa panas banget kaya setrikaan pas lagi diisi daya?",
-      "sumber": "berita"
-     },
-     {
-      "topik": "Pencahayaan Suasana dan Audio Estetik untuk Meja Belajar Malam Hari",
-      "masalah_penonton": "Suasana meja kamar terasa sepi dan membosankan saat belajar atau bersantai di malam hari.",
-      "produk": "Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB",
-      "hook": "Bikin sudut meja kamar kamu makin estetik dan tidak membosankan cuma pakai aksesoris imut ini!",
+      "topik": "Kepraktisan hiburan duet karaoke instan untuk memeriahkan kumpul arisan keluarga di ruang tamu",
+      "masalah_penonton": "Ingin menghidupkan suasana kumpul keluarga dengan bernyanyi bersama tetapi malas repot menyambung kabel dan sound system besar.",
+      "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
+      "hook": "Mau bikin suasana kumpul keluarga lebih seru tanpa harus ribet pasang kabel sound system yang berantakan di lantai?",
       "sumber": "lab"
      },
      {
-      "topik": "Daya Tahan Audio Ekstra Panjang untuk Mengiringi Sesi Olahraga Seharian",
-      "masalah_penonton": "Speaker portable biasa sering mendadak mati di tengah-tengah kegiatan latihan fisik atau workout kelompok karena baterai boros.",
-      "produk": "Speaker Bluetooth portable JBL Charge 6",
-      "hook": "Lagi semangat-semangatnya workout bareng komuntas, eh speaker malah mati kehabisan baterai?",
+      "topik": "Kompatibilitas pengisian daya cepat lintas ekosistem Samsung dan iPhone cukup dengan satu adaptor ringkas",
+      "masalah_penonton": "Repot membawa banyak kepala charger berbeda karena perangkat pribadi dan perangkat kantor memakai protokol fast charging yang berlainan.",
+      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
+      "hook": "Masih menuhin tas kerja dengan dua kepala charger berbeda cuma buat ngecas HP Samsung dan iPhone kamu?",
+      "sumber": "berita"
+     },
+     {
+      "topik": "Keamanan sertifikasi resmi MFi untuk mencegah notifikasi aksesori tidak didukung pada iPhone port Lightning",
+      "masalah_penonton": "iPhone seri lama sering mendadak memutus pengisian daya dan menampilkan peringatan tidak kompatibel akibat memakai charger sembarangan.",
+      "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
+      "hook": "Lagi buru-buru ngecas iPhone lama tapi malah muncul tulisan 'Accessory Not Supported' di layar?",
+      "sumber": "lab"
+     },
+     {
+      "topik": "Pemantauan status pengisian daya aktif lewat indikator ekspresi visual interaktif di meja kerja",
+      "masalah_penonton": "Pengguna harus berulang kali menyalakan layar ponsel hanya untuk memastikan apakah daya baterai sudah terisi penuh atau belum.",
+      "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
+      "hook": "Bosan lihat kepala charger yang kaku dan nggak ngasih tanda jelas apakah HP kamu sudah terisi penuh?",
       "sumber": "lab"
      }
     ]
@@ -186,68 +186,73 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Kemudahan Mengisi Daya HP Tanpa Kabel Melilit Saat Nonton Konser",
-      "produk": "Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C",
-      "tiktok": "Lagi seru-serunya merekam penyanyi favorit di konser, eh HP malah mati dan kabel power bank bikin ribet? Coba lirik Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C ini. Tinggal tancap tanpa kabel ribet. Klik keranjang kuning di bawah sekarang!",
-      "threads": "Pernah ga sih pas di festival musik HP lowbat tapi males bawa kabel panjang yang bikin ribet? Solusi praktisnya bisa pakai Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C. Bentuknya ringkas dan gampang dibawa konser. (link afiliasi)",
-      "facebook": "Momen nonton konser musik memang paling pas buat diabadikan lewat rekaman video. Tapi masalah yang sering muncul adalah baterai smartphone cepat habis, sedangkan membawa kabel menjuntai atau power bank tebal sangat tidak praktis. Solusinya, kamu bisa mempertimbangkan Power bank mini GOOJODOQ 5000mAh colokan Lightning dan Type-C. Dengan colokan langsung yang praktis, proses pengisian daya jadi lebih lancar tanpa mengganggu momen serumu.",
+      "topik": "Kenyamanan fitting ergonomis TWS untuk sesi nonton maraton film tanpa rasa pegal di telinga",
+      "produk": "TWS earbuds JBL Wave 200",
+      "tiktok": "Sering merasa telinga ngilu pas maraton serial berjam-jam? TWS earbuds JBL Wave 200 bisa jadi pilihan pas buat kamu yang cari audio ringkas tanpa kabel. Cek keranjang kuning sekarang!",
+      "threads": "Maraton nonton film favorit sering kali terganggu karena earbuds terasa menekan daun telinga. TWS earbuds JBL Wave 200 hadir buat melengkapi kebutuhan audio harian kamu secara praktis. (link afiliasi)",
+      "facebook": "Menghabiskan waktu santai dengan menonton film maraton memang menyenangkan, apalagi jika audio yang digunakan terasa nyaman. TWS earbuds JBL Wave 200 menawarkan kemudahan mendengarkan audio secara nirkabel untuk menemani waktu istirahat kamu di rumah. Cocok untuk penggunaan sehari-hari saat menonton maupun mendengarkan musik.",
       "hashtag": [
-       "#PowerBankMini",
-       "#GOOJODOQ",
-       "#AksesoriKonser",
-       "#PowerBankDirectPlug"
+       "#tws",
+       "#jblwave200",
+       "#earbuds",
+       "#audioharian",
+       "#nontonfilm"
       ]
      },
      {
-      "topik": "Kejelasan Audio Musik di Area Terbuka Saat Piknik Keluarga",
-      "produk": "Speaker Bluetooth portable JBL Flip 6",
-      "tiktok": "Bikin acara piknik makin seru tanpa suara musik yang tenggelam angin outdoor! Speaker Bluetooth portable JBL Flip 6 siap nemenin momen kumpul kamu. Langsung cek produknya di keranjang kuning ya!",
-      "threads": "Suara HP sering kalah sama bising angin pas lagi piknik outdoor? Biar suasana makin ramai dan audio tetap terdengar jelas, coba pakai Speaker Bluetooth portable JBL Flip 6. Cocok banget buat dibawa santai di taman. (link afiliasi)",
-      "facebook": "Menikmati waktu santai bersama keluarga atau teman di area terbuka seperti taman sering kali kurang lengkap tanpa adanya musik. Sayangnya, keluaran suara dari ponsel kerap kalah oleh bisingnya angin dan lalu lintas sekitar. Untuk mengatasi hal tersebut, Speaker Bluetooth portable JBL Flip 6 hadir memberikan suara yang lebih jelas di ruang terbuka sehingga momen piknik terasa lebih hidup.",
+      "topik": "Kepraktisan hiburan duet karaoke instan untuk memeriahkan kumpul arisan keluarga di ruang tamu",
+      "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
+      "tiktok": "Kumpul keluarga terasa sepi tanpa nyanyi bareng? Coba pakai Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon ini. Langsung klik keranjang kuning buat detailnya!",
+      "threads": "Acara arisan atau kumpul keluarga di ruang tamu bakal makin hidup dengan hiburan musik yang simpel. Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon siap dipakai duet tanpa repot kabel berantakan. (link afiliasi)",
+      "facebook": "Menghadirkan suasana hangat saat kumpul keluarga atau arisan kini lebih praktis dengan perangkat audio yang tepat. Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon memungkinkan kamu bernyanyi duet bersama kerabat di ruang tamu. Koneksi Bluetooth membuatnya fleksibel ditempatkan di mana saja tanpa perlu instalasi rumit.",
       "hashtag": [
-       "#SpeakerBluetooth",
-       "#JBLFlip6",
-       "#PiknikKeluarga",
-       "#AudioOutdoor"
+       "#speakerkaraoke",
+       "#lenyess861",
+       "#karaokedirumah",
+       "#kumpulkeluarga",
+       "#bluetoothspeaker"
       ]
      },
      {
-      "topik": "Efisiensi Kepala Charger Berteknologi GaN yang Tidak Panas untuk iPhone Terbaru",
-      "produk": "Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17",
-      "tiktok": "Sering khawatir adapter HP terasa panas banget saat cas iPhone? Saatnya beralih ke Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 yang efisien dan adem. Yuk order di keranjang kuning sekarang!",
-      "threads": "Buat penikmat pengisian daya yang anti panas berlebih, teknologi GaN bisa jadi pilihan tepat. Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 dirancang buat menjaga proses pengisian tetap efisien. (link afiliasi)",
-      "facebook": "Pengisian daya ponsel sering kali terhambat karena adapter konvensional yang mudah mengalami panas berlebih. Khususnya bagi pengguna seri ponsel Type-C, efisiensi saat mengisi daya adalah hal utama. Charger GaN RAPAtech 25W-45W Type-C untuk iPhone 15-17 menawarkan teknologi GaN yang membantu menjaga temperatur adapter tetap stabil dan nyaman digunakan sehari-hari.",
+      "topik": "Kompatibilitas pengisian daya cepat lintas ekosistem Samsung dan iPhone cukup dengan satu adaptor ringkas",
+      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
+      "tiktok": "Isi tas kerja sering penuh cuma gara-gara bawa banyak kepala colokan? Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung ini solusinya. Yuk, dapatkan di keranjang kuning!",
+      "threads": "Membawa perangkat dari ekosistem berbeda sering kali bikin repot saat harus membawa adaptor masing-masing. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung bisa mengisi daya perangkat harian kamu dengan lebih ringkas. (link afiliasi)",
+      "facebook": "Bagi pengguna ponsel lintas merek, efisiensi saat bepergian atau bekerja di kantor sangatlah penting. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung hadir dengan teknologi GaN berdaya 60W, dirancang untuk mendukung pengisian daya cepat perangkat iPhone maupun Samsung sehingga kamu tidak perlu menumpuk banyak adaptor di dalam tas.",
       "hashtag": [
-       "#ChargerGaN",
-       "#RAPAtech",
-       "#AksesoriTypeC",
-       "#AdapterCharger"
+       "#rapatech",
+       "#chargergan",
+       "#fastcharging",
+       "#chargersamsung",
+       "#chargeriphone"
       ]
      },
      {
-      "topik": "Pencahayaan Suasana dan Audio Estetik untuk Meja Belajar Malam Hari",
-      "produk": "Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB",
-      "tiktok": "Ubah meja belajar yang sepi jadi lebih estetik dan seru pas malam hari! Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB ini bakal nemenin kamu. Klik keranjang kuning buat dapatkan sekarang!",
-      "threads": "Suasana meja kamar terasa membosankan pas lagi belajar malam? Cobain sentuhan unik dengan Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB. Bentuknya imut plus ada lampu warnanya. (link afiliasi)",
-      "facebook": "Suasana meja belajar yang sepi di malam hari kerap membuat fokus menurun dan terasa membosankan. Menambahkan dekorasi unik yang fungsional bisa menjadi cara ampuh menghidupkan suasana. Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB tidak hanya menghadirkan alunan musik, tetapi juga memberikan efek pencahayaan estetik yang mempercantik sudut meja kamar Anda.",
+      "topik": "Keamanan sertifikasi resmi MFi untuk mencegah notifikasi aksesori tidak didukung pada iPhone port Lightning",
+      "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
+      "tiktok": "Pernah mendadak muncul peringatan aksesori tidak didukung di layar HP? Pakai Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama agar proses pengisian lancar. Tap keranjang kuning!",
+      "threads": "Masalah pengisian daya yang tiba-tiba terputus pada port Lightning tentu mengganggu aktivitas. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama hadir sebagai opsi pengisian daya yang sesuai standar MFi. (link afiliasi)",
+      "facebook": "Pengguna iPhone dengan port Lightning kerap menghadapi notifikasi aksesori yang tidak terbaca saat menggunakan adaptor sembarangan. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama dirancang khusus dengan sertifikasi MFi serta teknologi GaN 20W guna memberikan proses pengisian daya yang stabil untuk seri iPhone lama kamu.",
       "hashtag": [
-       "#SpeakerRobot",
-       "#DeskSetup",
-       "#LampuRGB",
-       "#SpeakerMini"
+       "#ugreen",
+       "#chargermfi",
+       "#iphonetips",
+       "#chargergan",
+       "#portlightning"
       ]
      },
      {
-      "topik": "Daya Tahan Audio Ekstra Panjang untuk Mengiringi Sesi Olahraga Seharian",
-      "produk": "Speaker Bluetooth portable JBL Charge 6",
-      "tiktok": "Momen latihan fisik bareng komunitas jangan sampai terganggu gara-gara audio mati! Speaker Bluetooth portable JBL Charge 6 siap nemenin sesi workout kamu seharian. Dapatkan di keranjang kuning ya!",
-      "threads": "Lagi semangat-semangatnya workout bareng komunitas, eh speaker malah mendadak mati karena baterai habis? Supaya alunan musik tetap jalan terus selama latihan, Speaker Bluetooth portable JBL Charge 6 bisa jadi andalan. (link afiliasi)",
-      "facebook": "Sesi olahraga kelompok atau workout seharian memerlukan iringan musik yang konsisten agar semangat tetap terjaga. Namun, speaker portable biasa sering kali kehabisan daya di tengah-tengah kegiatan. Speaker Bluetooth portable JBL Charge 6 dirancang dengan ketahanan daya ekstra untuk menemani berbagai aktivitas latihan fisik tanpa perlu khawatir kehabisan baterai di pertengahan acara.",
+      "topik": "Pemantauan status pengisian daya aktif lewat indikator ekspresi visual interaktif di meja kerja",
+      "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
+      "tiktok": "Mau meja kerja kelihatan lebih interaktif dan fungsional? Ada Charger TORRAS Big Eye 60W dengan layar ekspresi wajah yang siap melengkapi setup kamu. Jangan lupa cek keranjang kuning!",
+      "threads": "Memeriksa kondisi baterai tidak harus selalu menyalakan layar ponsel berulang kali. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah memberi petunjuk visual yang unik langsung dari adaptor di meja kerja. (link afiliasi)",
+      "facebook": "Bagi yang sering menghabiskan waktu di meja kerja, penataan aksesori yang informatif tentu menambah kenyamanan kerja. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah hadir dengan kapasitas daya 60W serta tampilan ekspresi visual, memudahkan kamu melihat status perangkat tanpa harus sering menyalakan layar ponsel.",
       "hashtag": [
-       "#SpeakerOlahraga",
-       "#JBLCharge6",
-       "#WorkoutRoutine",
-       "#AudioPortable"
+       "#torras",
+       "#charger60w",
+       "#desktour",
+       "#setupmejakerja",
+       "#aksesorishp"
       ]
      }
     ]
@@ -258,9 +263,57 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "gagal": "batas waktu shift tercapai, agent ini dilewati"
-   },
-   "error": "batas waktu shift tercapai, agent ini dilewati"
+    "laporan_ceo": "Malam, Pak Gembi. Seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menuntaskan tugas masing-masing tanpa ada kendala atau tugas yang gagal malam ini. Materi video Shorts global dan 5 materi caption affiliate lokal sudah siap di meja Bapak untuk kurasi akhir dan eksekusi posting manual.",
+    "perlu_dicek": [
+     "Final cut video Shorts dan keselarasan hook radio frequency garapan Bonyek & Paero",
+     "Kesesuaian 5 draf caption affiliate Mahim dengan link produk serta stok temuan Botak",
+     "Pilihan platform final untuk eksekusi posting affiliate lokal"
+    ],
+    "antrean": [
+     {
+      "hari": "Hari 1",
+      "jam_wib": "12:15 WIB",
+      "platform": "TikTok / Shopee Video",
+      "isi": "Kenyamanan fitting ergonomis TWS untuk sesi nonton maraton film tanpa rasa pegal di telinga",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 1",
+      "jam_wib": "21:30 WIB",
+      "platform": "YouTube Shorts (Target US/EU)",
+      "isi": "A single radio frequency once convinced millions of people that Earth was under attack.",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
+      "jam_wib": "12:30 WIB",
+      "platform": "TikTok / Instagram Reels",
+      "isi": "Kompatibilitas pengisian daya cepat lintas ekosistem Samsung dan iPhone cukup dengan satu adaptor ringkas",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
+      "jam_wib": "19:30 WIB",
+      "platform": "TikTok / Shopee Video",
+      "isi": "Kepraktisan hiburan duet karaoke instan untuk memeriahkan kumpul arisan keluarga di ruang tamu",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "12:15 WIB",
+      "platform": "TikTok / Shopee Video",
+      "isi": "Keamanan sertifikasi resmi MFi untuk mencegah notifikasi aksesori tidak didukung pada iPhone port Lightning",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "19:45 WIB",
+      "platform": "TikTok / Instagram Reels",
+      "isi": "Pemantauan status pengisian daya aktif lewat indikator ekspresi visual interaktif di meja kerja",
+      "status": "nunggu persetujuan CEO"
+     }
+    ]
+   }
   }
  },
  "log": [
@@ -269,7 +322,7 @@
   "Bonyek editor video selesai",
   "Botak riset produk selesai",
   "Mahim caption selesai",
-  "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
+  "Rahma sekretaris ceo selesai"
  ],
- "error": "1 agent gagal: batas waktu shift tercapai, agent ini dilewati"
+ "error": null
 }

@@ -1,5 +1,333 @@
 [
  {
+  "tanggal": "2026-12-19",
+  "jam": "15:00 WIB",
+  "status": "selesai",
+  "model": "gemini-3.8-flash",
+  "agents": {
+   "gendol": {
+    "nama": "Gendol",
+    "divisi": "Shorts & Editor",
+    "peran": "Trend hunter",
+    "catatan": "12 judul terbaca dari RSS",
+    "hasil": {
+     "ide": [
+      {
+       "judul_kerja": "The Day One Broadcast Terrified 50 Million People",
+       "sudut": "Kisah sejarah atmosferik terinspirasi dari tren kembalinya 'monoculture'; mengangkat fenomena histeria massal siaran radio retro dengan rekaman audio statis, foto arsip gerak lambat, dan efek suara berdesir tanpa wajah.",
+       "kenapa_nonton": "Menghadirkan nostalgia mencekam tentang era ketika seluruh dunia hanya mendengarkan satu frekuensi bersamaan, memicu rasa penasaran psikologis penonton global.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "The 3:15 AM TV Test Signal Incident",
+       "sudut": "Horor analog berlatar fenomena konsumsi layar TV malam hari; simulasi siaran uji coba stasiun TV 1980-an yang tiba-tiba menyiarkan peringatan darurat fiksi/anomali di ruang tamu gelap kosong (liminal space).",
+       "kenapa_nonton": "Memanfaatkan tren tontonan layar kaca dan genre analog horror internasional yang sangat adiktif serta viral di Shorts tanpa membutuhkan narator di kamera.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "The Lighthouse of Eilean Mor: Unfinished Dinners",
+       "sudut": "Kisah horor-sejarah nyata hilangnya 3 penjaga mercusuar Skotlandia tahun 1900 secara misterius; mengandalkan ambience angin badai samudra, interior mercusuar temaram lilin, dan jam dinding yang mati.",
+       "kenapa_nonton": "Misteri nyata tak terpecahkan (unsolved history) dengan visual sinematik kelam selalu memiliki retensi tinggi bagi audiens internasional penyuka eerie ambience.",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "paero": {
+    "nama": "Paero",
+    "divisi": "Shorts & Editor",
+    "peran": "Naskah",
+    "hasil": {
+     "hook": "A single radio frequency once convinced millions of people that Earth was under attack.",
+     "naskah": [
+      {
+       "detik": "0-3",
+       "narasi": "On Halloween night in 1938, a single radio frequency convinced millions the world was ending.",
+       "teks_layar": "[Top: 'by Agung' (Static Fade)] \n'OCTOBER 30, 1938' [Analog Glitch In & CRT Scanline Effect]"
+      },
+      {
+       "detik": "3-9",
+       "narasi": "There was no internet to verify truth. Just soothing dance music abruptly cut off by frantic breaking reports.",
+       "teks_layar": "[Top: 'by Agung'] \n'URGENT: REGULAR BROADCAST INTERRUPTED' [Vintage Typewriter Slide & Red Pulse]"
+      },
+      {
+       "detik": "9-17",
+       "narasi": "Reporters described massive extraterrestrial war machines incinerating civilians in New Jersey with deadly heat-rays.",
+       "teks_layar": "[Top: 'by Agung'] \n'MARTIAN CYLINDER LANDS' [Chromatic Aberration Shake + Radio Wave Ripple]"
+      },
+      {
+       "detik": "17-25",
+       "narasi": "Chaos erupted. Families fled into the dark with wet towels over their faces, completely overloading emergency phone lines.",
+       "teks_layar": "[Top: 'by Agung'] \n'NATIONWIDE MASS PANIC' [Aggressive Kinetic Zoom & Distortion Blur]"
+      },
+      {
+       "detik": "25-33",
+       "narasi": "It was just Orson Welles performing 'War of the Worlds' as audio drama, yet it exposed the chilling hypnosis of unified media.",
+       "teks_layar": "[Top: 'by Agung'] \n'A SCRIPTED HOAX?' [Slow Ghostly Dissolve & Static Flicker]"
+      },
+      {
+       "detik": "33-40",
+       "narasi": "If every screen went black tonight and only one mysterious broadcast remained... would you believe it?",
+       "teks_layar": "[Top: 'by Agung'] \n'WOULD YOU BELIEVE IT?' [Heartbeat Pulse Glow & Fade to Black]"
+      }
+     ],
+     "cta": "If all modern media collapsed and only one frequency broadcasted an alien invasion, would you panic?",
+     "durasi_detik": 40
+    }
+   },
+   "bonyek": {
+    "nama": "Bonyek",
+    "divisi": "Shorts & Editor",
+    "peran": "Editor video",
+    "hasil": {
+     "shot": [
+      {
+       "detik": "0-3",
+       "visual": "Extreme close-up radio tabung vintage 1930-an menyala temaram di ruangan gelap, jarum frekuensi bergetar halus dengan filter grain 35mm dan CRT scanline.",
+       "teks": "OCTOBER 30, 1938",
+       "animasi_teks": "Glitch Analog In (0.5s) + Loop CRT Flicker + Fade Out (0.3s)",
+       "transisi": "Fade In dari hitam (0.5s)",
+       "sfx": "Radio static white noise mendesis bercampur deep sub-bass drop"
+      },
+      {
+       "detik": "3-9",
+       "visual": "Piringan hitam gramofon yang berputar mendadak terhenti tergores, kamera zoom cepat ke mikrofon retro studio CBS berguncang pelan.",
+       "teks": "URGENT: REGULAR BROADCAST INTERRUPTED",
+       "animasi_teks": "Typewriter In (0.8s) + Loop Pulse Merah Menyala + Slide Left Out (0.4s)",
+       "transisi": "Whip Pan kanan cepat (0.3s)",
+       "sfx": "Vinyl scratch kasar mendadak disusul nada sinyal darurat morse/alarm tegang"
+      },
+      {
+       "detik": "9-17",
+       "visual": "Siluet mesin perang tripod alien menjulang di atas ladang berkabut New Jersey, sinar laser panas membelah kegelapan dengan partikel bara api melayang.",
+       "teks": "MARTIAN CYLINDER LANDS",
+       "animasi_teks": "Stomp Zoom In (0.4s) + Chromatic Aberration Shake berkelanjutan + Glitch Out (0.4s)",
+       "transisi": "Glitch Flash Distortion Cut (0.3s)",
+       "sfx": "Suara metalik berdengung berat ala tripod horn alien dipadu ledakan dentuman rendah"
+      },
+      {
+       "detik": "17-25",
+       "visual": "Montase cepat monokrom: warga panik menutupi wajah dengan kain basah, jalanan macet berasap, dan operator telepon manual sibuk mencolok kabel.",
+       "teks": "NATIONWIDE MASS PANIC",
+       "animasi_teks": "Kinetic Pop In (0.3s) + Chaos Jitter Loop + Motion Blur Zoom Out (0.4s)",
+       "transisi": "Smash Cut dengan efek Camera Shake (0.2s)",
+       "sfx": "Suara teriakan massa samar, klakson mobil 1930-an bersahutan, dan dering telepon panik bertubi-tubi"
+      },
+      {
+       "detik": "25-33",
+       "visual": "Medium shot dramatis Orson Welles muda tersenyum tipis di balik mikrofon studio radio, membalik naskah drama sambil mengembuskan asap rokok.",
+       "teks": "A SCRIPTED HOAX?",
+       "animasi_teks": "Ghostly Dissolve In (0.7s) + Soft Static Glow Loop + Blur Fade Down (0.5s)",
+       "transisi": "Smooth Cross Dissolve (0.6s)",
+       "sfx": "Suara kertas naskah dibalik pelan diiringi detak jam dinding mekanik bergaung lambat"
+      },
+      {
+       "detik": "33-40",
+       "visual": "Kamera mundur perlahan dari televisi tabung di ruangan modern yang gambarnya mendadak mati menjadi titik putih kecil di tengah kegelapan total.",
+       "teks": "WOULD YOU BELIEVE IT?",
+       "animasi_teks": "Tracking Expand In (0.6s) + Heartbeat Pulse Glow Loop + Fade to Black (1.0s)",
+       "transisi": "CRT TV Shut-off collapse effect (0.8s)",
+       "sfx": "Detak jantung (heartbeat thud) bergaung 3 kali disusul nada frekuensi tinggi TV mati lalu senyap total"
+      }
+     ],
+     "musik": "Dimulai dengan alunan musik ballroom 1930-an bernuansa vintage vinil yang terdistorsi, berubah mendadak menjadi dark cinematic drone & ticking suspense yang memuncak intens, lalu berhenti hening di detik ke-38.",
+     "safe_area": "Format vertikal 9:16 (CapCut/Reels/TikTok). Posisi teks utama di vertikal 45%-60% agar aman dari UI caption bawah dan tombol aksi samping.",
+     "by_agung": "Posisi Top Center (Y: 6%), font sans-serif modern ukuran 12pt warna putih semi-transparan (Opacity 70%), animasi masuk 'Soft Fade In' (0.5s) statis sepanjang video tanpa watermark tambahan."
+    }
+   },
+   "botak": {
+    "nama": "Botak",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Riset produk",
+    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
+    "hasil": {
+     "ide": [
+      {
+       "topik": "Kenyamanan fitting ergonomis TWS untuk sesi nonton maraton film tanpa rasa pegal di telinga",
+       "masalah_penonton": "Telinga sering terasa sakit atau pegal saat memakai earbuds terlalu lama sambil tiduran santai nonton serial.",
+       "produk": "TWS earbuds JBL Wave 200",
+       "hook": "Baru nonton dua episode tapi daun telinga sudah ngilu karena housing earbuds yang terlalu kaku dan menekan?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Kepraktisan hiburan duet karaoke instan untuk memeriahkan kumpul arisan keluarga di ruang tamu",
+       "masalah_penonton": "Ingin menghidupkan suasana kumpul keluarga dengan bernyanyi bersama tetapi malas repot menyambung kabel dan sound system besar.",
+       "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
+       "hook": "Mau bikin suasana kumpul keluarga lebih seru tanpa harus ribet pasang kabel sound system yang berantakan di lantai?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Kompatibilitas pengisian daya cepat lintas ekosistem Samsung dan iPhone cukup dengan satu adaptor ringkas",
+       "masalah_penonton": "Repot membawa banyak kepala charger berbeda karena perangkat pribadi dan perangkat kantor memakai protokol fast charging yang berlainan.",
+       "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
+       "hook": "Masih menuhin tas kerja dengan dua kepala charger berbeda cuma buat ngecas HP Samsung dan iPhone kamu?",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Keamanan sertifikasi resmi MFi untuk mencegah notifikasi aksesori tidak didukung pada iPhone port Lightning",
+       "masalah_penonton": "iPhone seri lama sering mendadak memutus pengisian daya dan menampilkan peringatan tidak kompatibel akibat memakai charger sembarangan.",
+       "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
+       "hook": "Lagi buru-buru ngecas iPhone lama tapi malah muncul tulisan 'Accessory Not Supported' di layar?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Pemantauan status pengisian daya aktif lewat indikator ekspresi visual interaktif di meja kerja",
+       "masalah_penonton": "Pengguna harus berulang kali menyalakan layar ponsel hanya untuk memastikan apakah daya baterai sudah terisi penuh atau belum.",
+       "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
+       "hook": "Bosan lihat kepala charger yang kaku dan nggak ngasih tanda jelas apakah HP kamu sudah terisi penuh?",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "mahim": {
+    "nama": "Mahim",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Caption",
+    "hasil": {
+     "paket": [
+      {
+       "topik": "Kenyamanan fitting ergonomis TWS untuk sesi nonton maraton film tanpa rasa pegal di telinga",
+       "produk": "TWS earbuds JBL Wave 200",
+       "tiktok": "Sering merasa telinga ngilu pas maraton serial berjam-jam? TWS earbuds JBL Wave 200 bisa jadi pilihan pas buat kamu yang cari audio ringkas tanpa kabel. Cek keranjang kuning sekarang!",
+       "threads": "Maraton nonton film favorit sering kali terganggu karena earbuds terasa menekan daun telinga. TWS earbuds JBL Wave 200 hadir buat melengkapi kebutuhan audio harian kamu secara praktis. (link afiliasi)",
+       "facebook": "Menghabiskan waktu santai dengan menonton film maraton memang menyenangkan, apalagi jika audio yang digunakan terasa nyaman. TWS earbuds JBL Wave 200 menawarkan kemudahan mendengarkan audio secara nirkabel untuk menemani waktu istirahat kamu di rumah. Cocok untuk penggunaan sehari-hari saat menonton maupun mendengarkan musik.",
+       "hashtag": [
+        "#tws",
+        "#jblwave200",
+        "#earbuds",
+        "#audioharian",
+        "#nontonfilm"
+       ]
+      },
+      {
+       "topik": "Kepraktisan hiburan duet karaoke instan untuk memeriahkan kumpul arisan keluarga di ruang tamu",
+       "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
+       "tiktok": "Kumpul keluarga terasa sepi tanpa nyanyi bareng? Coba pakai Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon ini. Langsung klik keranjang kuning buat detailnya!",
+       "threads": "Acara arisan atau kumpul keluarga di ruang tamu bakal makin hidup dengan hiburan musik yang simpel. Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon siap dipakai duet tanpa repot kabel berantakan. (link afiliasi)",
+       "facebook": "Menghadirkan suasana hangat saat kumpul keluarga atau arisan kini lebih praktis dengan perangkat audio yang tepat. Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon memungkinkan kamu bernyanyi duet bersama kerabat di ruang tamu. Koneksi Bluetooth membuatnya fleksibel ditempatkan di mana saja tanpa perlu instalasi rumit.",
+       "hashtag": [
+        "#speakerkaraoke",
+        "#lenyess861",
+        "#karaokedirumah",
+        "#kumpulkeluarga",
+        "#bluetoothspeaker"
+       ]
+      },
+      {
+       "topik": "Kompatibilitas pengisian daya cepat lintas ekosistem Samsung dan iPhone cukup dengan satu adaptor ringkas",
+       "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
+       "tiktok": "Isi tas kerja sering penuh cuma gara-gara bawa banyak kepala colokan? Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung ini solusinya. Yuk, dapatkan di keranjang kuning!",
+       "threads": "Membawa perangkat dari ekosistem berbeda sering kali bikin repot saat harus membawa adaptor masing-masing. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung bisa mengisi daya perangkat harian kamu dengan lebih ringkas. (link afiliasi)",
+       "facebook": "Bagi pengguna ponsel lintas merek, efisiensi saat bepergian atau bekerja di kantor sangatlah penting. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung hadir dengan teknologi GaN berdaya 60W, dirancang untuk mendukung pengisian daya cepat perangkat iPhone maupun Samsung sehingga kamu tidak perlu menumpuk banyak adaptor di dalam tas.",
+       "hashtag": [
+        "#rapatech",
+        "#chargergan",
+        "#fastcharging",
+        "#chargersamsung",
+        "#chargeriphone"
+       ]
+      },
+      {
+       "topik": "Keamanan sertifikasi resmi MFi untuk mencegah notifikasi aksesori tidak didukung pada iPhone port Lightning",
+       "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
+       "tiktok": "Pernah mendadak muncul peringatan aksesori tidak didukung di layar HP? Pakai Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama agar proses pengisian lancar. Tap keranjang kuning!",
+       "threads": "Masalah pengisian daya yang tiba-tiba terputus pada port Lightning tentu mengganggu aktivitas. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama hadir sebagai opsi pengisian daya yang sesuai standar MFi. (link afiliasi)",
+       "facebook": "Pengguna iPhone dengan port Lightning kerap menghadapi notifikasi aksesori yang tidak terbaca saat menggunakan adaptor sembarangan. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama dirancang khusus dengan sertifikasi MFi serta teknologi GaN 20W guna memberikan proses pengisian daya yang stabil untuk seri iPhone lama kamu.",
+       "hashtag": [
+        "#ugreen",
+        "#chargermfi",
+        "#iphonetips",
+        "#chargergan",
+        "#portlightning"
+       ]
+      },
+      {
+       "topik": "Pemantauan status pengisian daya aktif lewat indikator ekspresi visual interaktif di meja kerja",
+       "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
+       "tiktok": "Mau meja kerja kelihatan lebih interaktif dan fungsional? Ada Charger TORRAS Big Eye 60W dengan layar ekspresi wajah yang siap melengkapi setup kamu. Jangan lupa cek keranjang kuning!",
+       "threads": "Memeriksa kondisi baterai tidak harus selalu menyalakan layar ponsel berulang kali. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah memberi petunjuk visual yang unik langsung dari adaptor di meja kerja. (link afiliasi)",
+       "facebook": "Bagi yang sering menghabiskan waktu di meja kerja, penataan aksesori yang informatif tentu menambah kenyamanan kerja. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah hadir dengan kapasitas daya 60W serta tampilan ekspresi visual, memudahkan kamu melihat status perangkat tanpa harus sering menyalakan layar ponsel.",
+       "hashtag": [
+        "#torras",
+        "#charger60w",
+        "#desktour",
+        "#setupmejakerja",
+        "#aksesorishp"
+       ]
+      }
+     ]
+    }
+   },
+   "rahma": {
+    "nama": "Rahma",
+    "divisi": "Sekretariat",
+    "peran": "Sekretaris CEO",
+    "hasil": {
+     "laporan_ceo": "Malam, Pak Gembi. Seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menuntaskan tugas masing-masing tanpa ada kendala atau tugas yang gagal malam ini. Materi video Shorts global dan 5 materi caption affiliate lokal sudah siap di meja Bapak untuk kurasi akhir dan eksekusi posting manual.",
+     "perlu_dicek": [
+      "Final cut video Shorts dan keselarasan hook radio frequency garapan Bonyek & Paero",
+      "Kesesuaian 5 draf caption affiliate Mahim dengan link produk serta stok temuan Botak",
+      "Pilihan platform final untuk eksekusi posting affiliate lokal"
+     ],
+     "antrean": [
+      {
+       "hari": "Hari 1",
+       "jam_wib": "12:15 WIB",
+       "platform": "TikTok / Shopee Video",
+       "isi": "Kenyamanan fitting ergonomis TWS untuk sesi nonton maraton film tanpa rasa pegal di telinga",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 1",
+       "jam_wib": "21:30 WIB",
+       "platform": "YouTube Shorts (Target US/EU)",
+       "isi": "A single radio frequency once convinced millions of people that Earth was under attack.",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "12:30 WIB",
+       "platform": "TikTok / Instagram Reels",
+       "isi": "Kompatibilitas pengisian daya cepat lintas ekosistem Samsung dan iPhone cukup dengan satu adaptor ringkas",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "19:30 WIB",
+       "platform": "TikTok / Shopee Video",
+       "isi": "Kepraktisan hiburan duet karaoke instan untuk memeriahkan kumpul arisan keluarga di ruang tamu",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "12:15 WIB",
+       "platform": "TikTok / Shopee Video",
+       "isi": "Keamanan sertifikasi resmi MFi untuk mencegah notifikasi aksesori tidak didukung pada iPhone port Lightning",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "19:45 WIB",
+       "platform": "TikTok / Instagram Reels",
+       "isi": "Pemantauan status pengisian daya aktif lewat indikator ekspresi visual interaktif di meja kerja",
+       "status": "nunggu persetujuan CEO"
+      }
+     ]
+    }
+   }
+  },
+  "log": [
+   "Gendol trend hunter selesai",
+   "Paero naskah selesai",
+   "Bonyek editor video selesai",
+   "Botak riset produk selesai",
+   "Mahim caption selesai",
+   "Rahma sekretaris ceo selesai"
+  ],
+  "error": null
+ },
+ {
   "tanggal": "2026-12-18",
   "jam": "15:00 WIB",
   "status": "sebagian",
@@ -1826,329 +2154,6 @@
        "jam_wib": "19:00 WIB",
        "platform": "TikTok / Shopee Video (Affiliate Indo)",
        "isi": "Caption: Peningkatan Fokus Belajar Lewat Pembagian Layar Ganda untuk Membaca Modul dan Mencatat Sekaligus",
-       "status": "nunggu persetujuan CEO"
-      }
-     ]
-    }
-   }
-  },
-  "log": [
-   "Gendol trend hunter selesai",
-   "Paero naskah selesai",
-   "Bonyek editor video selesai",
-   "Botak riset produk selesai",
-   "Mahim caption selesai",
-   "Rahma sekretaris ceo selesai"
-  ],
-  "error": null
- },
- {
-  "tanggal": "2026-12-12",
-  "jam": "15:00 WIB",
-  "status": "selesai",
-  "model": "gemini-3.8-flash",
-  "agents": {
-   "gendol": {
-    "nama": "Gendol",
-    "divisi": "Shorts & Editor",
-    "peran": "Trend hunter",
-    "catatan": "12 judul terbaca dari RSS",
-    "hasil": {
-     "ide": [
-      {
-       "judul_kerja": "The 1894 Flannan Isle Logbook (Microdrama Ep. 1)",
-       "sudut": "Format microdrama horor sejarah dengan narasi bahasa Inggris bergaya pembacaan arsip asli. Visual 9:16 menggunakan footage close-up mercusuar era Victoria, cuaca badai gelap, ombak menghantam batu karang, dan teks ketikan kuno tanpa wajah kreator.",
-       "kenapa_nonton": "Memanfaatkan tren lonjakan format microdrama di YouTube Shorts untuk memikat penonton luar negeri penyuka sejarah maritim misterius lewat pacing cliffhanger yang kuat.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "The Soviet Deep-Drill Incident: The 14,000 kHz Signal",
-       "sudut": "Gaya visual motion graphics indie/analog horror gelap dengan suara ambience drone industri berat, desis radio frekuensi rendah, dan narasi dingin tentang insiden stasiun riset terbengkalai.",
-       "kenapa_nonton": "Menunggangi gelombang indie animation trend dengan atmosfer mencekam yang sangat disukai komunitas horor global, menahan audiens lewat sound design hipnotis tanpa perlu menampilkan wajah.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "Midnight at Catacomb Room 4: Audio-First Experience",
-       "sudut": "Fokus pada ambience ASMR horor hiper-realistis: langkah kaki di genangan air, tetesan dinding kapur, dan hembusan angin lorong sempit bawah tanah Paris, diiringi narasi bisikan singkat tentang tulang tak bernomor.",
-       "kenapa_nonton": "Eksperimen lab murni pada sensasi claustrophobia dan imersi audio tinggi yang memicu replay loop alami penonton internasional pecinta dark ambient.",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "paero": {
-    "nama": "Paero",
-    "divisi": "Shorts & Editor",
-    "peran": "Naskah",
-    "hasil": {
-     "hook": "Three lighthouse keepers vanished, but their logbook recorded a storm that never existed.",
-     "naskah": [
-      {
-       "detik": "0-3",
-       "narasi": "Three lighthouse keepers vanished... but their logbook recorded a storm that never happened.",
-       "teks_layar": "[Top: 'by Agung' (subtle glow)] [Center: 'FLANNAN ISLE: THE IMPOSSIBLE LOG' (glitch & typewriter effect)]"
-      },
-      {
-       "detik": "3-10",
-       "narasi": "December 1900. Flannan Isle. Routine duties ran normal, until the entry of December twelfth.",
-       "teks_layar": "[Top: 'by Agung'] [Center: 'DECEMBER 12, 1900' (vintage typewriter fade-in with film grain)]"
-      },
-      {
-       "detik": "10-18",
-       "narasi": "Keeper Marshall documented a violent gale, writing that seasoned veteran James Ducat had broken down weeping.",
-       "teks_layar": "[Top: 'by Agung'] [Center: ''A STORM SO FIERCE... HE WEPT' (shaking typewriter text & slow zoom)]"
-      },
-      {
-       "detik": "18-26",
-       "narasi": "By the next entry, all three men were praying. Yet mainland records prove the skies were clear and the sea calm.",
-       "teks_layar": "[Top: 'by Agung'] [Center: 'OFFICIAL LOGS: SKY CLEAR. NO STORM.' (harsh flash-cut & pulse text)]"
-      },
-      {
-       "detik": "26-34",
-       "narasi": "The final entry on December fifteenth read: 'Storm ended. Sea is calm. God is over all.' Then, absolute silence.",
-       "teks_layar": "[Top: 'by Agung'] [Center: ''GOD IS OVER ALL.' - LAST ENTRY' (slow dissolve with chromatic aberration)]"
-      },
-      {
-       "detik": "34-40",
-       "narasi": "When rescuers arrived, dinner was left untouched, clocks were stopped, and all three men were gone.",
-       "teks_layar": "[Top: 'by Agung'] [Center: 'THEY NEVER LEFT THE ROCK' (distorted flicker to blackout)]"
-      }
-     ],
-     "cta": "What terror broke those hardened sailors inside that locked tower? Drop your theory in the comments.",
-     "durasi_detik": 40
-    }
-   },
-   "bonyek": {
-    "nama": "Bonyek",
-    "divisi": "Shorts & Editor",
-    "peran": "Editor video",
-    "hasil": {
-     "shot": [
-      {
-       "detik": "0-3",
-       "visual": "Footage dramatis mercusuar terpencil di tebing karang di tengah kabut laut tebal, pencahayaan moody dan kontras tinggi, slow zoom in cepat ke arah menara.",
-       "teks": "FLANNAN ISLE: THE IMPOSSIBLE LOG",
-       "animasi_teks": "Glitch Reveal (0.8s) lanjut Typewriter (1.5s) dengan chromatic aberration",
-       "transisi": "Fast Whip Pan ke kanan (0.3s)",
-       "sfx": "Deep sub-bass impact 'Braam' + sound effect glitch digital kaset tua"
-      },
-      {
-       "detik": "3-10",
-       "visual": "Close-up macro pena celup kuno menulis di buku log berdebu, overlay tekstur film grain 16mm dan sepia tone halus.",
-       "teks": "DECEMBER 12, 1900",
-       "animasi_teks": "Vintage Typewriter Fade-in (durasi 1.2s) disertai subtle floating track",
-       "transisi": "Film Burn Dissolve (0.5s)",
-       "sfx": "Suara klik ketukan pena/mesin tik mekanis berulang + ambient angin laut sayup"
-      },
-      {
-       "detik": "10-18",
-       "visual": "Siluet penjaga mercusuar menunduk memegangi kepala di samping lentera minyak redup, bayangan jendela bergetar seolah badai dahsyat di luar.",
-       "teks": "'A STORM SO FIERCE... HE WEPT'",
-       "animasi_teks": "Text Tremor/Earthquake Shake in (durasi 0.6s) dengan continuous slow zoom out",
-       "transisi": "Harsh Flash Cut putih cepat (0.2s)",
-       "sfx": "Gemuruh petir teredam (muffled thunder) + gesekan biola bernada rendah menegangkan"
-      },
-      {
-       "detik": "18-26",
-       "visual": "Split visual dinamis: sisi kiri siluet tiga pria berdoa panik, sisi kanan dokumen resmi pelabuhan daratan berstempel 'Calm Sea & Clear Sky'.",
-       "teks": "OFFICIAL LOGS: SKY CLEAR. NO STORM.",
-       "animasi_teks": "Stomp Impact in (0.4s) lanjut Pulse/Heartbeat effect (durasi 2.0s)",
-       "transisi": "Quick Glitch Cut berkedip (0.3s)",
-       "sfx": "Vinyl record stop scratch mendadak + frekuensi tinggi ear-ringing eery"
-      },
-      {
-       "detik": "26-34",
-       "visual": "Buku jurnal terbuka di atas meja kayu kosong, halaman sedikit tersingkap angin tanpa ada orang di ruangan.",
-       "teks": "'GOD IS OVER ALL.' - LAST ENTRY",
-       "animasi_teks": "Slow Atmospheric Dissolve (durasi 1.5s) dengan glow redup perlahan memudar",
-       "transisi": "Slow Crossfade berkabut (0.8s)",
-       "sfx": "Detak jarum jam dinding tua bergaung lambat + sapuan angin dingin hampa"
-      },
-      {
-       "detik": "34-40",
-       "visual": "Meja makan dengan piring berisi makanan yang mengering belum tersentuh, jam dinding antik yang jarumnya mati total, kamera pull-back cepat ke pintu mercusuar yang terbuka lebar ke laut lepas.",
-       "teks": "THEY NEVER LEFT THE ROCK",
-       "animasi_teks": "Distorted Flicker In (0.5s) lalu Blackout Cut Glitch (0.8s)",
-       "transisi": "Fade to Black perlahan (1.0s)",
-       "sfx": "Suara patahan mekanis jam 'clack' + low ambient dark drone pekat menghilang ke hening"
-      }
-     ],
-     "musik": "Dark cinematic ambient drone dengan tempo lambat (65 BPM), minim melodi, mengutamakan cello statis mencekam dan pad bass resonan rendah yang membangun ketegangan psikologis.",
-     "safe_area": "Format vertikal 9:16 (TikTok, IG Reels, YT Shorts). Margin aman 15% atas dan 20% bawah (bebas dari UI icon/caption platform). Seluruh teks utama terpusat horizontal di Y: 45%-55%.",
-     "by_agung": "Posisi Top Center (Y: 6% dari tepi atas), font Montserrat Medium ukuran 14pt warna putih dengan opacity 60%, dilengkapi animasi Subtle Glow Pulse (looping)."
-    }
-   },
-   "botak": {
-    "nama": "Botak",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Riset produk",
-    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
-    "hasil": {
-     "ide": [
-      {
-       "topik": "Manajemen Penyimpanan Koleksi Video Offline Raksasa untuk Perjalanan Jauh",
-       "masalah_penonton": "Kuota internet boros dan streaming sering tersendat saat bepergian jauh akibat kapasitas memori tablet terlalu sempit untuk unduh film offline.",
-       "produk": "Tablet Infinix XPAD 16GB+1024GB",
-       "hook": "Nggak perlu lagi panik kehabisan kuota atau buffering di perjalanan kalau tablet kamu punya ruang simpan sebesar ini.",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Peredaman Suara Bising Lingkungan untuk Menjaga Fokus di Ruang Terbuka",
-       "masalah_penonton": "Sulit konsentrasi bekerja atau belajar di tempat umum seperti kafe dan transportasi umum karena polusi suara yang mengganggu.",
-       "produk": "Earbuds Anker soundcore R50i NC",
-       "hook": "Kerja di tempat seramai ini tapi rasanya hening kayak punya ruangan sendiri, kuncinya cuma di telinga kamu.",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Efisiensi Ritual Kafein Harian untuk Melengkapi Setup Meja Kerja Produktif",
-       "masalah_penonton": "Pengeluaran membengkak akibat memesan kopi kemasan harian terus-menerus selama maraton kerja di depan layar monitor.",
-       "produk": "Mesin kopi AZKO Kris",
-       "hook": "Ritual ngopi estetik di meja kerja tetap jalan tanpa harus boros pesan delivery tiap jam ngantuk.",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Menjaga Responsivitas Sentuhan dan Kejernihan Layar di Bawah Terik Matahari",
-       "masalah_penonton": "Layar ponsel terasa lambat merespons dan silau memantulkan cahaya saat digunakan di luar ruangan akibat pelindung layar yang salah.",
-       "produk": "Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17",
-       "hook": "Layar ponsel sering nggak responsif dan silau waktu di luar ruangan? Masalahnya ada di lapisan kaca yang kamu tempel.",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Optimasi Ruang Colokan Terminal Sempit dengan Desain Adaptor Ringkas",
-       "masalah_penonton": "Kepala charger berukuran besar sering menghalangi lubang stopkontak di sebelahnya sehingga terminal listrik meja kerja tidak efisien.",
-       "produk": "Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone",
-       "hook": "Satu colokan rebutan dan adaptor tebal saling ganjal? Ganti ke adaptor mini berdaya kuat ini biar stopkontak kamu lega.",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "mahim": {
-    "nama": "Mahim",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Caption",
-    "hasil": {
-     "paket": [
-      {
-       "topik": "Manajemen Penyimpanan Koleksi Video Offline Raksasa untuk Perjalanan Jauh",
-       "produk": "Tablet Infinix XPAD 16GB+1024GB",
-       "tiktok": "Perjalanan panjang bakal terasa lebih aman tanpa takut kehabisan kuota saat streaming film. Tablet Infinix XPAD 16GB+1024GB hadir dengan kapasitas penyimpanan lega untuk simpan banyak file video offline. Cek detail unitnya di keranjang kuning sekarang!",
-       "threads": "Daripada kuota boros buat nonton pas di jalan, unduh tontonan offline di Tablet Infinix XPAD 16GB+1024GB bisa jadi solusi praktis biar perjalanan tetap seru. Info lengkapnya di sini ya. (link afiliasi)",
-       "facebook": "Kuota internet sering kali terkuras saat menonton video secara streaming di perjalanan, apalagi ketika sinyal mulai tidak stabil. Untuk yang gemar menyiapkan stok tontonan offline sebelum bepergian, Tablet Infinix XPAD 16GB+1024GB menyediakan kapasitas penyimpanan 1024GB dan RAM 16GB yang lapang untuk menampung berbagai file hiburan tanpa cepat penuh.",
-       "hashtag": [
-        "#TabletInfinixXPAD",
-        "#InfinixXPAD",
-        "#TabletHiburan",
-        "#SimpanOffline"
-       ]
-      },
-      {
-       "topik": "Peredaman Suara Bising Lingkungan untuk Menjaga Fokus di Ruang Terbuka",
-       "produk": "Earbuds Anker soundcore R50i NC",
-       "tiktok": "Suasana tempat umum yang terlalu ramai bikin konsentrasi kerja gampang buyar. Pasang Earbuds Anker soundcore R50i NC untuk menemani aktivitas harian kamu di luar rumah. Langsung klik keranjang kuning buat dapatkan produknya!",
-       "threads": "Kadang cari tempat kerja yang tenang di ruang publik itu susah. Earbuds Anker soundcore R50i NC bisa dipasangkan ke perangkat kamu buat nemenin sesi kerja atau belajar di tempat ramai. Detailnya bisa dicek di tautan ini. (link afiliasi)",
-       "facebook": "Mencari ketenangan saat harus menyelesaikan pekerjaan di kafe atau transportasi umum memang tidak selalu mudah akibat suara sekitar yang cukup ramai. Kehadiran Earbuds Anker soundcore R50i NC dapat menjadi teman audio yang ringkas untuk mendengarkan playlist kerja harian dan membantu konsentrasi tetap terjaga di ruang terbuka.",
-       "hashtag": [
-        "#AnkersoundcoreR50iNC",
-        "#EarbudsAnker",
-        "#AudioKerja",
-        "#FokusKerja"
-       ]
-      },
-      {
-       "topik": "Efisiensi Ritual Kafein Harian untuk Melengkapi Setup Meja Kerja Produktif",
-       "produk": "Mesin kopi AZKO Kris",
-       "tiktok": "Beli kopi kemasan terus-terusan setiap kali marathon kerja di meja tentu bikin pengeluaran bulanan bertambah. Sedia Mesin kopi AZKO Kris di area kerja biar bisa seduh kopi sendiri lebih praktis. Amankan unitnya lewat keranjang kuning!",
-       "threads": "Rutinitas ngopi harian saat kerja di depan layar bisa disiapkan mandiri pakai Mesin kopi AZKO Kris tanpa perlu repot pesan antar terus-menerus. Link belinya ada di sini. (link afiliasi)",
-       "facebook": "Rutinitas maraton kerja di depan monitor sering kali ditemani segelas kopi agar tetap segar. Namun, memesan minuman jadi setiap hari bisa membuat anggaran belanja membengkak. Menaruh Mesin kopi AZKO Kris di area meja kerja membantu menyiapkan seduhan kopi sendiri secara lebih praktis dan efisien untuk melengkapi setup harian.",
-       "hashtag": [
-        "#MesinKopiAZKOKris",
-        "#MesinKopi",
-        "#SetupMejaKerja",
-        "#KopiHarian"
-       ]
-      },
-      {
-       "topik": "Menjaga Responsivitas Sentuhan dan Kejernihan Layar di Bawah Terik Matahari",
-       "produk": "Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17",
-       "tiktok": "Pantulan cahaya silau dan sentuhan layar yang kurang responsif saat di luar ruangan tentu sangat mengganggu. Pasang Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17. Yuk, tap keranjang kuning sekarang juga!",
-       "threads": "Buat yang sering beraktivitas di area outdoor, Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17 tersedia buat perlindungan fisik bodi sekaligus area layar perangkat. Cek tautannya di sini. (link afiliasi)",
-       "facebook": "Penggunaan ponsel di luar ruangan sering kali terganggu oleh pantulan cahaya matahari yang membuat layar sulit terlihat jelas. Penggunaan Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17 menawarkan perlindungan bodi bening bersama lapisan kaca AR pada bagian layar agar ponsel tetap terlindungi saat dibawa beraktivitas di area terbuka.",
-       "hashtag": [
-        "#RAPAtechICE",
-        "#PelindungARiPhone17",
-        "#iPhone17Case",
-        "#AksesorisPonsel"
-       ]
-      },
-      {
-       "topik": "Optimasi Ruang Colokan Terminal Sempit dengan Desain Adaptor Ringkas",
-       "produk": "Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone",
-       "tiktok": "Sering jengkel karena colokan stopkontak tertutup adaptor besar yang memakan tempat? Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone punya bentuk ringkas berdaya 20W-45W. Dapatkan sekarang di keranjang kuning!",
-       "threads": "Terminal listrik meja kerja sering penuh cuma gara-gara ukuran kepala charger yang kegedean. Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone bisa jadi alternatif colokan ringkas buat perangkat iPhone kamu. (link afiliasi)",
-       "facebook": "Deretan stopkontak pada terminal listrik meja kerja sering kali tidak bisa dimanfaatkan secara maksimal karena terhalang oleh adaptor pengisi daya yang berukuran bongsor. Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone hadir dengan teknologi GaN dan rentang daya 20W hingga 45W Type-C ke Lightning, menawarkan desain pengisi daya yang ringkas untuk mengoptimalkan ruang colokan yang sempit.",
-       "hashtag": [
-        "#ChargerGaNRAPAtech",
-        "#ChargeriPhone",
-        "#AksesorisMejaKerja",
-        "#ChargerTypeCtoLightning"
-       ]
-      }
-     ]
-    }
-   },
-   "rahma": {
-    "nama": "Rahma",
-    "divisi": "Sekretariat",
-    "peran": "Sekretaris CEO",
-    "hasil": {
-     "laporan_ceo": "Malam, Pak Gembi. Rahma mau melaporkan bahwa seluruh tugas tim malam ini selesai 100% (Gendol, Paero, Bonyek, Botak, dan Mahim rampung). Tidak ada kendala atau tugas yang gagal malam ini. Draf materi video Shorts global dan 5 teks affiliate lokal sudah terkumpul rapi dan menunggu keputusan serta posting manual dari Bapak.",
-     "perlu_dicek": [
-      "Final cut video Shorts misteri mercusuar hasil editan Bonyek agar hook cerita selaras dengan visual.",
-      "Kesesuaian 5 caption produk affiliate buatan Mahim dengan tautan produk riset Botak.",
-      "Jadwal dan jam tayang antrean posting 3 hari ke depan sebelum Bapak eksekusi manual."
-     ],
-     "antrean": [
-      {
-       "hari": "Hari 1",
-       "jam_wib": "12:15",
-       "platform": "TikTok / Shopee Video (Affiliate)",
-       "isi": "Efisiensi Ritual Kafein Harian untuk Melengkapi Setup Meja Kerja Produktif",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "19:30",
-       "platform": "TikTok / Instagram Reels (Affiliate)",
-       "isi": "Peredaman Suara Bising Lingkungan untuk Menjaga Fokus di Ruang Terbuka",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "21:30",
-       "platform": "YouTube Shorts (Global)",
-       "isi": "Three lighthouse keepers vanished, but their logbook recorded a storm that never existed.",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "12:30",
-       "platform": "TikTok / Shopee Video (Affiliate)",
-       "isi": "Optimasi Ruang Colokan Terminal Sempit dengan Desain Adaptor Ringkas",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "19:45",
-       "platform": "TikTok / Instagram Reels (Affiliate)",
-       "isi": "Menjaga Responsivitas Sentuhan dan Kejernihan Layar di Bawah Terik Matahari",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 3",
-       "jam_wib": "12:15",
-       "platform": "TikTok / Shopee Video (Affiliate)",
-       "isi": "Manajemen Penyimpanan Koleksi Video Offline Raksasa untuk Perjalanan Jauh",
        "status": "nunggu persetujuan CEO"
       }
      ]
