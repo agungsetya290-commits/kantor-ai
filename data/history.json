@@ -1,5 +1,328 @@
 [
  {
+  "tanggal": "2026-12-20",
+  "jam": "15:00 WIB",
+  "status": "selesai",
+  "model": "gemini-3.6-flash",
+  "agents": {
+   "gendol": {
+    "nama": "Gendol",
+    "divisi": "Shorts & Editor",
+    "peran": "Trend hunter",
+    "catatan": "12 judul terbaca dari RSS",
+    "hasil": {
+     "ide": [
+      {
+       "judul_kerja": "The 1518 Dancing Plague: Shared Madness in History",
+       "sudut": "Mengangkat tren 'Monoculture' dan 'Community Entertainment' dari berita dengan kisah nyata histeria massal paling mengerikan dalam sejarah Eropa.",
+       "kenapa_nonton": "Narasi bahasa Inggris yang mencekam dipadukan dengan visual atmosferik 9:16 tanpa wajah dan soundscape ambient yang bikin penasaran penonton internasional.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "The Dark History of Korea's Most Haunted Location",
+       "sudut": "Memanfaatkan sorotan tren media Korea (Korea's biggest trends) untuk mengulas sejarah kelam dan legenda urban atmosferik di Rumah Sakit Jiwa Gonjiam.",
+       "kenapa_nonton": "Mengincar penonton global penyuka urban legend Asia dengan format dokumenter mikro sinematik berdurasi singkat tanpa perlu menunjukkan wajah di kamera.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "3 A.M. Whispers in an Abandoned Victorian Lighthouse",
+       "sudut": "Konsep asli gabungan ambience suara hujan/laut malam hari dengan narasi mikro-horor 60 detik tentang penjaga mercusuar yang hilang secara misterius.",
+       "kenapa_nonton": "Pengalaman audio binaural yang memicu efek merinding (ASMR horor), sangat disukai penonton luar negeri yang mencari konten relaksasi misterius sebelum tidur.",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "paero": {
+    "nama": "Paero",
+    "divisi": "Shorts & Editor",
+    "peran": "Naskah",
+    "hasil": {
+     "hook": "In 1518, hundreds danced until their hearts literally burst.",
+     "naskah": [
+      {
+       "detik": "0-3",
+       "narasi": "In 1518, hundreds of people danced until their hearts literally burst.",
+       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'DANCED TO DEATH' | Rapid Glitch + Zoom-In Animation]"
+      },
+      {
+       "detik": "3-9",
+       "narasi": "It started in Strasbourg when one woman stepped into the street and began dancing uncontrollably for six straight days.",
+       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'ONE WOMAN... 6 DAYS' | Kinetic Typewriter + Fade-Slide Animation]"
+      },
+      {
+       "detik": "9-16",
+       "narasi": "Within a month, over four hundred people joined. No music was playing, yet they writhed under the scorching summer heat.",
+       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: '400+ INFECTED' | Heartbeat Pulse + Blood-Red Flash Animation]"
+      },
+      {
+       "detik": "16-24",
+       "narasi": "Bones splintered inside their shoes, feet bled raw, and up to fifteen victims collapsed dead every single day.",
+       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: '15 DEATHS PER DAY' | Violent Screen Shake + Shatter Text Effect]"
+      },
+      {
+       "detik": "24-33",
+       "narasi": "Authorities actually hired musicians thinking more dancing would cure it, only fueling the horrifying communal trance.",
+       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'THE FATAL MISTAKE' | Smoky Dissolve-In Animation]"
+      },
+      {
+       "detik": "33-40",
+       "narasi": "Was it toxic rye mold, or the most terrifying mass psychogenic hysteria in recorded human history?",
+       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'CONTAGIOUS MADNESS?' | Floating Distortion Wave Animation]"
+      }
+     ],
+     "cta": "Could a shared psychological hysteria spread through our connected world today?",
+     "durasi_detik": 40
+    }
+   },
+   "bonyek": {
+    "nama": "Bonyek",
+    "divisi": "Shorts & Editor",
+    "peran": "Editor video",
+    "hasil": {
+     "shot": [
+      {
+       "detik": "0-3",
+       "visual": "Extreme close-up dramatis pada kaki berdebu yang menari liar tanpa henti di jalanan berbatu abad pertengahan, depth of field sempit dengan color grading dark gritty desaturated.",
+       "teks": "DANCED TO DEATH",
+       "animasi_teks": "Rapid Glitch In (0.4s) + Zoom-In Scale 100% to 115% loop (2.6s)",
+       "transisi": "Hard Flash Cut to Black (0.1s)",
+       "sfx": "Heavy sub-bass impact boom dipadu glitch risers dan detak jantung panik"
+      },
+      {
+       "detik": "3-9",
+       "visual": "Wide shot Strasbourg tahun 1518, memperlihatkan satu wanita menari histeris sendirian di tengah lorong kota tua yang suram, debu beterbangan di bawah terik matahari pucat.",
+       "teks": "ONE WOMAN... 6 DAYS",
+       "animasi_teks": "Kinetic Typewriter In (1.2s) + Fade-Slide Down Out (0.5s)",
+       "transisi": "Whip Pan Left cepat (0.3s)",
+       "sfx": "Gesekan kasar sol sepatu di atas batu jalanan, desah nafas berat kelelahan, dan ambient drone berfrekuensi rendah"
+      },
+      {
+       "detik": "9-16",
+       "visual": "Shot massa memperlihatkan ratusan orang menari tanpa irama, pakaian robek, ekspresi penuh siksaan dan penderitaan di bawah panas menyengat, handheld camera shake.",
+       "teks": "400+ INFECTED",
+       "animasi_teks": "Heartbeat Pulse Scale 100%-120% (0.6s/beat) + Blood-Red Flash strobe overlay",
+       "transisi": "Zoom Blur In (0.4s)",
+       "sfx": "Kompilasi rintihan tersengal massal, suara gemuruh rendah, serta ketukan drum monoton bertempo cepat"
+      },
+      {
+       "detik": "16-24",
+       "visual": "Macro shot sepatu kulit robek berlumuran darah, close-up retakan tulang kaki di tanah, diikuti jatuhnya korban secara mendadak membentur batu keras.",
+       "teks": "15 DEATHS PER DAY",
+       "animasi_teks": "Violent Screen Shake Text (0.3s) + Shatter Fracture Effect In (0.5s)",
+       "transisi": "Glitch Static Distortion (0.3s)",
+       "sfx": "Snap renyah patahan tulang (bone crack), dentuman tubuh jatuh terhempas, dan high-pitched tinnitus ring"
+      },
+      {
+       "detik": "24-33",
+       "visual": "Panggung kayu darurat di alun-alun kota tempat para musisi tiup dan perkusi abad pertengahan dipaksa memainkan musik tempo cepat dengan wajah cemas dan asap tipis mengelilingi.",
+       "teks": "THE FATAL MISTAKE",
+       "animasi_teks": "Smoky Vapor Dissolve-In (0.8s) + Slow Drift Glow Expansion (1.5s)",
+       "transisi": "Film Burn Flash Transition (0.4s)",
+       "sfx": "Alunan seruling abad pertengahan terdistorsi/out of tune bercampur genderang menggebu dan riuh histeria"
+      },
+      {
+       "detik": "33-40",
+       "visual": "Visual makro spora jamur gandum ergot gelap yang berubah perlahan menjadi distorsi psikologis abstrak, ditutup siluet kerumunan di era modern yang menatap layar ponsel.",
+       "teks": "CONTAGIOUS MADNESS?",
+       "animasi_teks": "Floating Distortion Wave (1.0s) + Chromatic Aberration Pulse Out (0.7s)",
+       "transisi": "Dip to Pitch Black (0.8s)",
+       "sfx": "Shepard tone riser berputar di latar lalu cut mendadak diiringi desah hening total"
+      }
+     ],
+     "musik": "Cinematic dark historical horror: intro drone berbalut detak jantung lambat, naik bertahap menjadi orkestra gesek disonan bertempo cepat tanpa ketukan ritmis stabil, diakhiri klimaks tensi tinggi yang terputus mendadak.",
+     "safe_area": "Format vertikal 9:16; safe zone teks utama pada center frame (Y: 48%-58%) dengan batas horizontal 10% kiri-kanan agar terhindar dari UI engagement TikTok, Reels, dan Shorts.",
+     "by_agung": "Top Center (posisi Y: 8%), ukuran font 14pt tipis/clean sans-serif warna putih pucat (#EEEEEE), opacity 70% dengan animasi Subtle Glow kontinu dari detik 0 hingga 40."
+    }
+   },
+   "botak": {
+    "nama": "Botak",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Riset produk",
+    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
+    "hasil": {
+     "ide": [
+      {
+       "topik": "Pengawasan keamanan pengisian daya semalaman dengan sistem pendingin aktif dan pemantau watt digital",
+       "masalah_penonton": "Kekhawatiran adaptor charger mengalami panas ekstrem dan memicu korsleting listrik saat ditinggal tidur semalaman.",
+       "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
+       "hook": "Masih berani ngecas HP ditinggal tidur semalaman pakai kepala charger yang gampang panas tanpa proteksi suhu?",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Kepastian aktivasi mode fast charging sekilas pandang lewat animasi mata interaktif",
+       "masalah_penonton": "Sering terkecoh mengira baterai sudah terisi cepat, padahal colokan longgar dan daya masuk lambat.",
+       "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
+       "hook": "Capek bolak-balik nyalain layar HP cuma buat mastiin daya cepatnya beneran jalan atau malah kendor?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Proteksi tonjolan kamera ekstra tebal dari gesekan permukaan meja kasar dan trotoar",
+       "masalah_penonton": "Rasa waswas modul kamera boba iPhone baret ketika diletakkan terbalik di atas meja semen atau permukaan outdoor.",
+       "produk": "Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max",
+       "hook": "Bagian paling bikin deg-degan waktu naruh HP di meja kafe outdoor itu bukan bodi belakangnya, tapi tonjolan kameranya.",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Pemanfaatan stabilisasi Action Mode dan efisiensi render video untuk alur kerja kreator mobile",
+       "masalah_penonton": "Kebutuhan merekam video jalan kaki yang mulus tanpa gimbal serta proses ekspor video konten yang bebas patah-patah.",
+       "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
+       "hook": "Merekam video stabil ala kamera sinema saat jalan cepat ternyata nggak wajib bawa gimbal berat kalau fitur ini dimaksimalkan.",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Kepraktisan manajemen kabel tarik bebas kusut saat mobilitas padat di transportasi umum",
+       "masalah_penonton": "Kabel charger power bank sering tersangkut tali ransel atau terjepit pintu saat berdesakan di kereta dan busway.",
+       "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
+       "hook": "Pernah nggak kabel power bank kamu nyangkut di tas orang lain pas lagi buru-buru keluar dari gerbong KRL?",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "mahim": {
+    "nama": "Mahim",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Caption",
+    "hasil": {
+     "paket": [
+      {
+       "topik": "Pengawasan keamanan pengisian daya semalaman dengan sistem pendingin aktif dan pemantau watt digital",
+       "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
+       "tiktok": "Masih berani ngecas HP semalaman tanpa pantau suhunya? Charger GaN 45W RAPAtech ION ini dilengkapi layar daya dan pendingin untuk bantu cek pengisian daya. Cek keranjang kuning sekarang!",
+       "threads": "Ngecas HP sambil ditinggal tidur sering bikin kepikiran adaptor kepanasan. Buat yang butuh pantauan daya dan pendingin, ada Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin. Info lengkap di bio (link afiliasi)",
+       "facebook": "Kebiasaan mengisi daya ponsel semalaman terkadang memicu rasa khawatir terkait panas berlebih pada adaptor. Kehadiran Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin dapat menjadi opsi bagi pengguna yang ingin memantau output daya secara langsung melalui layar digital sekaligus memanfaatkan sistem pendingin pada adaptor GaN 45W ini saat pengisian daya berlangsung.",
+       "hashtag": [
+        "#ChargerGaN",
+        "#RAPAtech",
+        "#AksesorisHP",
+        "#GadgetLife"
+       ]
+      },
+      {
+       "topik": "Kepastian aktivasi mode fast charging sekilas pandang lewat animasi mata interaktif",
+       "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
+       "tiktok": "Sering nggak sadar HP ngecas lambat gara-gara colokan kendor? Charger TORRAS FlashEyes GaN 45W punya layar digital interaktif biar status daya langsung kelihatan. Yuk cek keranjang kuning!",
+       "threads": "Kadang malas bolak-balik menyalakan layar HP cuma untuk memastikan daya masuk normal. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif ini bisa jadi solusi penanda visual langsung pada colokan. (link afiliasi)",
+       "facebook": "Memastikan daya fast charging benar-benar masuk tanpa harus menyalakan layar ponsel berulang kali kini lebih mudah dilihat. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif menampilkan indikator langsung pada adaptor berteknologi GaN 45W ini, sehingga pengguna dapat mengetahui status pengisian daya secara sekilas.",
+       "hashtag": [
+        "#Torras",
+        "#ChargerTORRAS",
+        "#FastCharging",
+        "#TechGadget"
+       ]
+      },
+      {
+       "topik": "Proteksi tonjolan kamera ekstra tebal dari gesekan permukaan meja kasar dan trotoar",
+       "produk": "Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max",
+       "tiktok": "Meletakkan ponsel di permukaan kasar sering bikin waswas tonjolan kamera tergores. Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max hadir memberi proteksi ekstra. Klik keranjang kuning ya!",
+       "threads": "Bagi yang sering menaruh HP di meja kafe outdoor, perlindungan bodi dan area kamera sangat penting. Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max ini menggunakan bahan silikon cair dan mendukung fitur MagSafe. (link afiliasi)",
+       "facebook": "Bagi pengguna ponsel dengan tonjolan modul kamera, gesekan dengan permukaan meja semen atau area luar ruangan tentu menjadi kekhawatiran tersendiri. Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max dirancang dari bahan liquid silicone serta mendukung koneksi MagSafe guna melindungi bodi perangkat saat diletakkan di berbagai bidang permukaan.",
+       "hashtag": [
+        "#CaseiPhone",
+        "#Getgard",
+        "#iPhoneAccessories",
+        "#PelindungHP"
+       ]
+      },
+      {
+       "topik": "Pemanfaatan stabilisasi Action Mode dan efisiensi render video untuk alur kerja kreator mobile",
+       "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
+       "tiktok": "Bikin video stabil saat jalan cepat tanpa gimbal bisa memanfaatkan fitur ponsel. Unit iPhone 16 / 16 Plus second 128GB-512GB ini bisa jadi pilihan untuk kebutuhan rekam dan render video konten kreator. Cek keranjang kuning sekarang!",
+       "threads": "Kebutuhan rekam video yang minim guncangan dan render video cepat bisa dipenuhi lewat perangkat iPhone 16 / 16 Plus second 128GB-512GB. Ini adalah unit second atau bekas dengan varian kapasitas 128GB hingga 512GB. (link afiliasi)",
+       "facebook": "Kebutuhan alur kerja kreator konten mobile seperti perekaman video yang stabil serta proses render yang lancar dapat diakomodasi oleh perangkat ponsel mumpuni. Bagi yang mencari opsi perangkat bekas, iPhone 16 / 16 Plus second 128GB-512GB hadir sebagai pilihan unit second dengan kapasitas penyimpanan mulai dari 128GB hingga 512GB untuk mendukung aktivitas produksi video harian.",
+       "hashtag": [
+        "#iPhoneSecond",
+        "#iPhone16Second",
+        "#KontenKreator",
+        "#GadgetBekas"
+       ]
+      },
+      {
+       "topik": "Kepraktisan manajemen kabel tarik bebas kusut saat mobilitas padat di transportasi umum",
+       "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
+       "tiktok": "Situasi berdesakan di KRL atau busway rawan bikin kabel power bank nyangkut. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik bikin ngecas jadi lebih ringkas. Dapatkan di keranjang kuning!",
+       "threads": "Ngecas di transportasi umum sering ribet kalau kabel menjuntai ke mana-mana. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik memudahkan penyimpanan tanpa repot kabel kusut. (link afiliasi)",
+       "facebook": "Mobilitas tinggi saat menggunakan transportasi umum menuntut perangkat daya cadangan yang praktis dan tidak merepotkan. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik hadir dengan kapasitas daya 10.000mAh dan output PD40W, dilengkapi mekanisme kabel Type-C tarik terintegrasi sehingga meminimalkan risiko kabel tersangkut barang bawaan lain saat bepergian.",
+       "hashtag": [
+        "#PowerBank",
+        "#RAPAtech",
+        "#PowerBankKabelTarik",
+        "#KomuterLife"
+       ]
+      }
+     ]
+    }
+   },
+   "rahma": {
+    "nama": "Rahma",
+    "divisi": "Sekretariat",
+    "peran": "Sekretaris CEO",
+    "hasil": {
+     "laporan_ceo": "Selamat malam Pak Gembi. Laporan kerja tim malam ini: semua tugas selesai 100% (Gendol, Paero, Bonyek, Botak, dan Mahim). Tidak ada kendala maupun materi yang gagal diproduksi. Semua draf naskah, video Shorts global, dan 5 copy affiliate lokal telah rampung dan siap bapak tinjau.",
+     "perlu_dicek": [
+      "Final render video YouTube Shorts (Dancing Plague 1518) hasil edit Bonyek dan naskah Paero",
+      "Kesesuaian tautan produk dan 5 caption affiliate gadget dari Mahim & riset Botak",
+      "Persetujuan jadwal antrean sebelum Bapak posting secara manual"
+     ],
+     "antrean": [
+      {
+       "hari": "Hari 1",
+       "jam_wib": "12:15 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate)",
+       "isi": "Pengawasan keamanan pengisian daya semalaman dengan sistem pendingin aktif dan pemantau watt digital",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 1",
+       "jam_wib": "21:00 WIB",
+       "platform": "YouTube Shorts (Global US/EU)",
+       "isi": "Hook: 'In 1518, hundreds danced until their hearts literally burst.'",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "12:30 WIB",
+       "platform": "Instagram Reels / TikTok (Affiliate)",
+       "isi": "Kepastian aktivasi mode fast charging sekilas pandang lewat animasi mata interaktif",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "19:30 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate)",
+       "isi": "Proteksi tonjolan kamera ekstra tebal dari gesekan permukaan meja kasar dan trotoar",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "12:15 WIB",
+       "platform": "Instagram Reels / TikTok (Affiliate)",
+       "isi": "Pemanfaatan stabilisasi Action Mode dan efisiensi render video untuk alur kerja kreator mobile",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "20:00 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate)",
+       "isi": "Kepraktisan manajemen kabel tarik bebas kusut saat mobilitas padat di transportasi umum",
+       "status": "nunggu persetujuan CEO"
+      }
+     ]
+    }
+   }
+  },
+  "log": [
+   "Gendol trend hunter selesai",
+   "Paero naskah selesai",
+   "Bonyek editor video selesai",
+   "Botak riset produk selesai",
+   "Mahim caption selesai",
+   "Rahma sekretaris ceo selesai"
+  ],
+  "error": null
+ },
+ {
   "tanggal": "2026-12-19",
   "jam": "15:00 WIB",
   "status": "selesai",
@@ -1826,334 +2149,6 @@
        "jam_wib": "12:30 WIB",
        "platform": "TikTok / Shopee Video (Affiliate)",
        "isi": "Tampilan Unik Bertekstur Kain Anti Licin dan Bebas Masalah Menguning untuk Penggunaan Harian Kasual",
-       "status": "nunggu persetujuan CEO"
-      }
-     ]
-    }
-   }
-  },
-  "log": [
-   "Gendol trend hunter selesai",
-   "Paero naskah selesai",
-   "Bonyek editor video selesai",
-   "Botak riset produk selesai",
-   "Mahim caption selesai",
-   "Rahma sekretaris ceo selesai"
-  ],
-  "error": null
- },
- {
-  "tanggal": "2026-12-13",
-  "jam": "15:00 WIB",
-  "status": "selesai",
-  "model": "gemini-3.8-flash",
-  "agents": {
-   "gendol": {
-    "nama": "Gendol",
-    "divisi": "Shorts & Editor",
-    "peran": "Trend hunter",
-    "catatan": "12 judul terbaca dari RSS",
-    "hasil": {
-     "ide": [
-      {
-       "judul_kerja": "The Broadcast That Never Ended (1978)",
-       "sudut": "Format microdrama atmosferik 60 detik dengan visual rekaman analog/CRT dan distorsi audio vintage, menceritakan transmisi misterius frekuensi rendah di kota terbengkalai tanpa menampilkan wajah.",
-       "kenapa_nonton": "Menunggangi tren 'microdramas' di YouTube Shorts; penonton luar sangat menyukai sensasi 'found footage' dan misteri analog dengan hook suara seram di 3 detik pertama.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "The Black Plague Village That Walked into the Mist",
-       "sudut": "Visualisasi dark aesthetic bergaya indie animation/shadow art dengan narasi bahasa Inggris dingin dan soundscape angin malam, mengangkat sejarah riil desa terpencil di Eropa yang lenyap dalam semalam.",
-       "kenapa_nonton": "Memanfaatkan tren lonjakan 'indie animation wave' di YouTube; estetika animasi gelap berpadu horor sejarah terbukti menghasilkan retensi dan replay tinggi di audiens global.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "Why 3:17 AM in Liminal Spaces Feels Illegal",
-       "sudut": "Eksplorasi ambience horor psikologis faceless, menyorot rekaman lambat koridor rumah sakit tua dan tangga sepi dengan audio binaural detak jam mati untuk memicu efek sonder dan dread.",
-       "kenapa_nonton": "Audiens internasional pecinta liminal space dan night-scroll mudah terhipnotis oleh audio immersive ASMR horor tanpa butuh jump scare murah.",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "paero": {
-    "nama": "Paero",
-    "divisi": "Shorts & Editor",
-    "peran": "Naskah",
-    "hasil": {
-     "hook": "If you are hearing this static, turn your volume down right now.",
-     "naskah": [
-      {
-       "detik": "0-3",
-       "narasi": "If you are hearing this static, turn your volume down right now.",
-       "teks_layar": "[Top: by Agung - Subtle Fade] [Center: DO NOT LISTEN ALONE - Glitch Shake]"
-      },
-      {
-       "detik": "3-9",
-       "narasi": "October 1978. A rogue signal hijacked every television in an isolated mountain valley.",
-       "teks_layar": "[Top: by Agung] [Center: OCTOBER 1978 // UNKNOWN SIGNAL - CRT Pulse]"
-      },
-      {
-       "detik": "9-17",
-       "narasi": "No emergency alert. Just a sickening low frequency, followed by a faint whisper reciting three coordinates.",
-       "teks_layar": "[Top: by Agung] [Center: 44.182 // -71.054 // 00.000 - Typewriter Glitch]"
-      },
-      {
-       "detik": "17-25",
-       "narasi": "Police raided the relay station within an hour. The doors were locked from the inside, thick with undisturbed dust.",
-       "teks_layar": "[Top: by Agung] [Center: RELAY STATION: EMPTY - Static Dissolve]"
-      },
-      {
-       "detik": "25-33",
-       "narasi": "Every power cable had been severed years ago. Yet the broadcast monitor was glowing red, transmitting into the void.",
-       "teks_layar": "[Top: by Agung] [Center: ZERO POWER SOURCE - Neon Distortion Blink]"
-      },
-      {
-       "detik": "33-40",
-       "narasi": "To this day, analog radios in that valley still catch the hum at 3 AM. Would you dare to track that signal down?",
-       "teks_layar": "[Top: by Agung] [Center: WOULD YOU TRACK IT? - Chromatic Aberration Fade Out]"
-      }
-     ],
-     "cta": "Drop your theory in the comments and subscribe for more lost archives.",
-     "durasi_detik": 40
-    }
-   },
-   "bonyek": {
-    "nama": "Bonyek",
-    "divisi": "Shorts & Editor",
-    "peran": "Editor video",
-    "hasil": {
-     "shot": [
-      {
-       "detik": "0-3",
-       "visual": "Noise statis TV analog hitam-putih intensif dengan scanline CRT berkedip cepat, diselingi siluet ruangan gelap.",
-       "teks": "DO NOT LISTEN ALONE",
-       "animasi_teks": "Glitch Shake (In: 0.4s Flash Shake, Loop: Subtle RGB split jitter, Out: Glitch Disappear 0.2s)",
-       "transisi": "Hard Cut dengan Flash White 0.1s",
-       "sfx": "Loud burst of white noise statik TV bertegangan tinggi disusul sub-bass drop menggelegar"
-      },
-      {
-       "detik": "3-9",
-       "visual": "Footage arsip bergaya VHS 1978 memperlihatkan lembah berkabut dingin, lalu zoom cepat ke layar TV tabung kuno menampilkan color bar rusak.",
-       "teks": "OCTOBER 1978 // UNKNOWN SIGNAL",
-       "animasi_teks": "CRT Pulse (In: Typewriter 0.8s, Loop: Horizontal scanline flicker berkelanjutan, Out: TV Flicker Fade 0.5s)",
-       "transisi": "Glitch Slice / Channel Change 0.3s",
-       "sfx": "Suara tape hiss analog, distorsi tuning frekuensi radio vintage, dan dengungan 60Hz hum"
-      },
-      {
-       "detik": "9-17",
-       "visual": "Grafik gelombang osiloskop hijau berdenyut liar dalam kegelapan, berganti ke siluet menara pemancar transmisi radio terpencil di puncak bukit berkabut.",
-       "teks": "44.182 // -71.054 // 00.000",
-       "animasi_teks": "Typewriter Glitch (In: Fast Digital Decode 1.2s, Loop: Chromatic Aberration pulse tiap detik, Out: Fast Zoom Blur 0.3s)",
-       "transisi": "Whip Pan Left disertai efek Film Grain Burn 0.4s",
-       "sfx": "Sickening low-frequency drone (40Hz binaural thrum) dipadukan bisikan terbalik yang samar dan bergema"
-      },
-      {
-       "detik": "17-25",
-       "visual": "Sudut pandang orang pertama (POV) senter menyorot lorong bunker pemancar yang dipenuhi debu melayang tebal, menyorot pintu besi berkunci gembok dari dalam.",
-       "teks": "RELAY STATION: EMPTY",
-       "animasi_teks": "Static Dissolve (In: Fade In + Particle Drift 0.6s, Loop: Low opacity flicker 10%, Out: Glitch Wipe Up 0.4s)",
-       "transisi": "Blackout Cut 0.2s lalu Flash Cut ke visual berikutnya",
-       "sfx": "Langkah kaki pelan di lantai beton berdebu, desau angin dingin berongga, dan suara derit pintu besi berkarat"
-      },
-      {
-       "detik": "25-33",
-       "visual": "Sorotan makro pada kabel-kabel tembaga tebal yang terputus total dan berkarat, kamera menoleh perlahan ke monitor tabung yang menyala merah darah di ruangan gulita.",
-       "teks": "ZERO POWER SOURCE",
-       "animasi_teks": "Neon Distortion Blink (In: Strobe On 0.5s, Loop: Red Glow breathing pulse, Out: Flicker Off 0.3s)",
-       "transisi": "Red Light Leak Dissolve 0.5s",
-       "sfx": "Percikan listrik tak kasat mata (electric arc spark), dengung medan elektromagnetik yang mengiris telinga"
-      },
-      {
-       "detik": "33-40",
-       "visual": "Close-up jarum frekuensi radio analog bergetar pelan di waktu jam dinding menunjukkan 03:00, diakhiri layar hitam perlahan memudar dengan teks CTA.",
-       "teks": "WOULD YOU TRACK IT?\n(Drop your theory & subscribe)",
-       "animasi_teks": "Chromatic Aberration Fade Out (In: Zoom In + RGB Split 0.7s, Loop: Pulsing Red-Cyan Glow, Out: Old TV Turn-Off Dot Shrink 0.5s)",
-       "transisi": "Retro TV Power-Down (garis horizontal menyusut menjadi titik hitam)",
-       "sfx": "Radio static berangsur mengecil menjadi nada tinggi monoton sebelum hening total mendadak"
-      }
-     ],
-     "musik": "Dark Ambient Drone / Horror Soundscape bertempo lambat dengan distorsi lo-fi analog, tanpa ketukan drum konvensional, mengutamakan atmosfer klaustrofobik yang semakin menekan hingga akhir.",
-     "safe_area": "9:16 Vertical Video (TikTok/Reels/Shorts). Margin atas: 15% (ruang 'by Agung' aman dari status bar), Margin bawah: 22% (aman dari caption, audio title, dan deskripsi), Margin samping: 10% (aman dari ikon interaksi like/share).",
-     "by_agung": "Posisi Top Center, koordinat Y: 7% dari batas atas frame. Teks: 'by Agung', Font: Montserrat/Inter Semi-Bold ukuran kecil (12-14pt), warna putih dengan Opacity 65%, animasi: Smooth Fade In (durasi 1.0s di awal video) dan statis transparan hingga akhir."
-    }
-   },
-   "botak": {
-    "nama": "Botak",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Riset produk",
-    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
-    "hasil": {
-     "ide": [
-      {
-       "topik": "Deteksi Otomatis Visual Case dan Cengkeraman Mantap Saat Mengetik Satu Tangan",
-       "masalah_penonton": "Sering ragu apakah case magnetik terpasang presisi sekaligus butuh tekstur bodi yang tidak licin saat dioperasikan satu tangan",
-       "produk": "Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max",
-       "hook": "Bukan cuma sekadar nempel, tapi transisi animasi di layarnya itu yang bikin puas tiap kali ganti casing.",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Kemudahan Pantau Aktivitas Real-Time Lewat Dynamic Island Tanpa Mengganggu Alur Kerja",
-       "masalah_penonton": "Repot harus bolak-balik berpindah aplikasi saat menunggu status perjalanan atau timer pekerjaan",
-       "produk": "iPhone 15 / 15 Plus second",
-       "hook": "Gak perlu lagi bolak-balik switch aplikasi cuma buat ngecek progres pesanan atau timer yang lagi jalan.",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Dukungan Daya Nirkabel Protokol Cepat Qi2 untuk Efisiensi Meja Kerja Selama Panggilan Video",
-       "masalah_penonton": "Baterai drop di tengah rapat daring panjang sementara meja kerja sudah terlalu padat oleh kabel",
-       "produk": "Power bank wireless RAPAtech 10.000mAh Qi2.2 35W",
-       "hook": "Meeting online berjam-jam tapi posisi ponsel tetap tegak rapi dan daya terisi kencang tanpa juntaian kabel.",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Optimasi Pencahayaan Lembut untuk Dokumentasi Kuliner Malam Hari Tanpa Glare Kasar",
-       "masalah_penonton": "Hasil jepretan foto makanan di tempat makan malam remang-remang sering kali belang atau terkena kilatan lampu kilat yang terlalu keras",
-       "produk": "VIVO V70 5G 8GB/256GB",
-       "hook": "Foto menu makanan di tempat redup hasilnya tetap merata natural tanpa silau menyengat dari lampu kilat biasa.",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Peningkatan Fokus Belajar Lewat Pembagian Layar Ganda untuk Membaca Modul dan Mencatat Sekaligus",
-       "masalah_penonton": "Mata lelah dan repot berganti aplikasi di layar kecil ponsel saat harus membaca referensi sambil merangkum catatan",
-       "produk": "Tablet Android (cek merek dan tipe di halaman produk)",
-       "hook": "Bikin rangkuman materi kuliah gak perlu lagi buka laptop berat atau pusing gonta-ganti tab di layar HP sempit.",
-       "sumber": "berita"
-      }
-     ]
-    }
-   },
-   "mahim": {
-    "nama": "Mahim",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Caption",
-    "hasil": {
-     "paket": [
-      {
-       "topik": "Deteksi Otomatis Visual Case dan Cengkeraman Mantap Saat Mengetik Satu Tangan",
-       "produk": "Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max",
-       "tiktok": "Bukan cuma sekadar nempel, tapi transisi animasi di layarnya itu yang bikin puas tiap kali ganti casing. Cek Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max ini di keranjang kuning!",
-       "threads": "Transisi animasi di layar saat casing dipasang memang memberi kepuasan tersendiri, ditambah bahan silicone yang mantap digenggam. Buat pengguna iPhone 18 Pro / Pro Max, opsi Silicone Case MagSafe Animation ini menarik dilirik. (link afiliasi)",
-       "facebook": "Bukan cuma sekadar nempel, tapi transisi animasi di layarnya itu yang bikin puas tiap kali ganti casing. Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max ini menghadirkan respons visual otomatis saat terpasang sekaligus kenyamanan bahan silicone agar ponsel tidak mudah licin saat digunakan mengetik dengan satu tangan. Pilihan pas untuk melengkapi perlindungan ponsel Anda.",
-       "hashtag": [
-        "#SiliconeCase",
-        "#iPhone18Pro",
-        "#iPhone18ProMax",
-        "#MagSafeAnimation",
-        "#AksesorisPonsel"
-       ]
-      },
-      {
-       "topik": "Kemudahan Pantau Aktivitas Real-Time Lewat Dynamic Island Tanpa Mengganggu Alur Kerja",
-       "produk": "iPhone 15 / 15 Plus second",
-       "tiktok": "Gak perlu lagi bolak-balik switch aplikasi cuma buat ngecek progres pesanan atau timer yang lagi jalan. Unit iPhone 15 / 15 Plus second bisa langsung kamu cek di keranjang kuning!",
-       "threads": "Memantau aktivitas yang sedang berjalan kini lebih praktis tanpa harus buka-tutup aplikasi berulang kali. Untuk yang sedang mencari ponsel bekas, iPhone 15 / 15 Plus second bisa jadi pertimbangan. (link afiliasi)",
-       "facebook": "Gak perlu lagi bolak-balik switch aplikasi cuma buat ngecek progres pesanan atau timer yang lagi jalan. Fitur Dynamic Island membantu memantau informasi penting secara real-time tanpa memecah fokus pekerjaan Anda. Bagi Anda yang mencari opsi unit bekas, iPhone 15 / 15 Plus second kini dapat dilihat langsung ketersediaannya untuk mendukung mobilitas harian.",
-       "hashtag": [
-        "#iPhone15Second",
-        "#iPhone15PlusSecond",
-        "#DynamicIsland",
-        "#PonselBekas",
-        "#GadgetSecond"
-       ]
-      },
-      {
-       "topik": "Dukungan Daya Nirkabel Protokol Cepat Qi2 untuk Efisiensi Meja Kerja Selama Panggilan Video",
-       "produk": "Power bank wireless RAPAtech 10.000mAh Qi2.2 35W",
-       "tiktok": "Meeting online berjam-jam tapi posisi ponsel tetap tegak rapi dan daya terisi kencang tanpa juntaian kabel. Yuk dapatkan Power bank wireless RAPAtech 10.000mAh Qi2.2 35W di keranjang kuning!",
-       "threads": "Area meja kerja jadi jauh lebih teratur saat panggilan video berlangsung lama tanpa semrawut kabel. Power bank wireless RAPAtech 10.000mAh Qi2.2 35W ini siap jadi solusi pengisian daya nirkabel praktis. (link afiliasi)",
-       "facebook": "Meeting online berjam-jam tapi posisi ponsel tetap tegak rapi dan daya terisi kencang tanpa juntaian kabel. Dengan kapasitas 10.000mAh serta dukungan daya nirkabel protokol Qi2.2 hingga 35W, Power bank wireless RAPAtech 10.000mAh Qi2.2 35W membantu menjaga perangkat tetap aktif selama rapat jarak jauh sekaligus menjaga kerapian meja kerja Anda dari tumpukan kabel.",
-       "hashtag": [
-        "#RAPAtech",
-        "#PowerBankWireless",
-        "#Qi2",
-        "#WirelessCharger",
-        "#MejaKerjaRapi"
-       ]
-      },
-      {
-       "topik": "Optimasi Pencahayaan Lembut untuk Dokumentasi Kuliner Malam Hari Tanpa Glare Kasar",
-       "produk": "VIVO V70 5G 8GB/256GB",
-       "tiktok": "Foto menu makanan di tempat redup hasilnya tetap merata natural tanpa silau menyengat dari lampu kilat biasa. Cek VIVO V70 5G 8GB/256GB sekarang di keranjang kuning!",
-       "threads": "Mengambil foto hidangan di restoran malam yang temaram kini tidak perlu khawatir hasil fotonya silau berlebihan atau belang. VIVO V70 5G 8GB/256GB bisa jadi perangkat andalan untuk dokumentasi santap malam. (link afiliasi)",
-       "facebook": "Foto menu makanan di tempat redup hasilnya tetap merata natural tanpa silau menyengat dari lampu kilat biasa. Mengabadikan momen kuliner malam hari membutuhkan pencahayaan yang lembut agar detail makanan terlihat lezat. Dilengkapi penyimpanan 8GB/256GB serta konektivitas 5G, VIVO V70 5G 8GB/256GB hadir sebagai opsi smartphone untuk Anda yang gemar membuat konten makanan kapan saja.",
-       "hashtag": [
-        "#VIVOV705G",
-        "#VIVOV70",
-        "#Smartphone5G",
-        "#FoodPhotography",
-        "#PonselKamera"
-       ]
-      },
-      {
-       "topik": "Peningkatan Fokus Belajar Lewat Pembagian Layar Ganda untuk Membaca Modul dan Mencatat Sekaligus",
-       "produk": "Tablet Android (cek merek dan tipe di halaman produk)",
-       "tiktok": "Bikin rangkuman materi kuliah gak perlu lagi buka laptop berat atau pusing gonta-ganti tab di layar HP sempit. Temukan Tablet Android (cek merek dan tipe di halaman produk) di keranjang kuning!",
-       "threads": "Proses mencatat poin-poin pelajaran sambil membaca referensi jauh lebih nyaman kalau layarnya cukup luas untuk dibagi dua. Tablet Android (cek merek dan tipe di halaman produk) bisa jadi teman belajar yang efisien. (link afiliasi)",
-       "facebook": "Bikin rangkuman materi kuliah gak perlu lagi buka laptop berat atau pusing gonta-ganti tab di layar HP sempit. Memanfaatkan fitur pembagian layar ganda membuat aktivitas membaca modul sekaligus merangkum catatan berjalan berdampingan tanpa menguras fokus. Lihat langsung Tablet Android (cek merek dan tipe di halaman produk) untuk informasi spesifikasi dan pilihan yang tersedia bagi kebutuhan belajar Anda.",
-       "hashtag": [
-        "#TabletAndroid",
-        "#AlatBelajar",
-        "#CatatanDigital",
-        "#ProduktivitasBelajar",
-        "#LayarGanda"
-       ]
-      }
-     ]
-    }
-   },
-   "rahma": {
-    "nama": "Rahma",
-    "divisi": "Sekretariat",
-    "peran": "Sekretaris CEO",
-    "hasil": {
-     "laporan_ceo": "Malam Pak Gembi, Rahma mau lapor: seluruh tim (Gendol, Paero, Bonyek, Botak, Mahim) telah menuntaskan tugas masing-masing 100% dan tidak ada kendala/kegagalan malam ini. Semua bahan konten affiliate dan YouTube Shorts global sudah siap dan kini menunggu keputusan serta eksekusi posting manual dari Bapak.",
-     "perlu_dicek": [
-      "Final cut video dari Bonyek apakah hook audio static sudah sinkron dan tidak melanggar batasan audio YouTube Shorts",
-      "Kesesuaian 5 opsi caption buatan Mahim dengan tautan produk affiliate riset Botak",
-      "Persetujuan jadwal antrean jam tayang 3 hari ke depan sebelum diposting manual oleh Bapak"
-     ],
-     "antrean": [
-      {
-       "hari": "Hari 1",
-       "jam_wib": "12:15 WIB",
-       "platform": "TikTok / Shopee Video (Affiliate Indo)",
-       "isi": "Caption: Deteksi Otomatis Visual Case dan Cengkeraman Mantap Saat Mengetik Satu Tangan",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "19:30 WIB",
-       "platform": "Instagram Reels (Affiliate Indo)",
-       "isi": "Caption: Kemudahan Pantau Aktivitas Real-Time Lewat Dynamic Island Tanpa Mengganggu Alur Kerja",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "21:30 WIB",
-       "platform": "YouTube Shorts (US/EU Peak)",
-       "isi": "Hook: If you are hearing this static, turn your volume down right now.",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "12:30 WIB",
-       "platform": "TikTok / Shopee Video (Affiliate Indo)",
-       "isi": "Caption: Dukungan Daya Nirkabel Protokol Cepat Qi2 untuk Efisiensi Meja Kerja Selama Panggilan Video",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "20:00 WIB",
-       "platform": "Instagram Reels / TikTok (Affiliate Indo)",
-       "isi": "Caption: Optimasi Pencahayaan Lembut untuk Dokumentasi Kuliner Malam Hari Tanpa Glare Kasar",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 3",
-       "jam_wib": "19:00 WIB",
-       "platform": "TikTok / Shopee Video (Affiliate Indo)",
-       "isi": "Caption: Peningkatan Fokus Belajar Lewat Pembagian Layar Ganda untuk Membaca Modul dan Mencatat Sekaligus",
        "status": "nunggu persetujuan CEO"
       }
      ]

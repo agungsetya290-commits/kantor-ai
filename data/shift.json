@@ -1,8 +1,8 @@
 {
- "tanggal": "2026-12-19",
+ "tanggal": "2026-12-20",
  "jam": "15:00 WIB",
  "status": "selesai",
- "model": "gemini-3.8-flash",
+ "model": "gemini-3.6-flash",
  "agents": {
   "gendol": {
    "nama": "Gendol",
@@ -12,21 +12,21 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "The Day One Broadcast Terrified 50 Million People",
-      "sudut": "Kisah sejarah atmosferik terinspirasi dari tren kembalinya 'monoculture'; mengangkat fenomena histeria massal siaran radio retro dengan rekaman audio statis, foto arsip gerak lambat, dan efek suara berdesir tanpa wajah.",
-      "kenapa_nonton": "Menghadirkan nostalgia mencekam tentang era ketika seluruh dunia hanya mendengarkan satu frekuensi bersamaan, memicu rasa penasaran psikologis penonton global.",
+      "judul_kerja": "The 1518 Dancing Plague: Shared Madness in History",
+      "sudut": "Mengangkat tren 'Monoculture' dan 'Community Entertainment' dari berita dengan kisah nyata histeria massal paling mengerikan dalam sejarah Eropa.",
+      "kenapa_nonton": "Narasi bahasa Inggris yang mencekam dipadukan dengan visual atmosferik 9:16 tanpa wajah dan soundscape ambient yang bikin penasaran penonton internasional.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "The 3:15 AM TV Test Signal Incident",
-      "sudut": "Horor analog berlatar fenomena konsumsi layar TV malam hari; simulasi siaran uji coba stasiun TV 1980-an yang tiba-tiba menyiarkan peringatan darurat fiksi/anomali di ruang tamu gelap kosong (liminal space).",
-      "kenapa_nonton": "Memanfaatkan tren tontonan layar kaca dan genre analog horror internasional yang sangat adiktif serta viral di Shorts tanpa membutuhkan narator di kamera.",
+      "judul_kerja": "The Dark History of Korea's Most Haunted Location",
+      "sudut": "Memanfaatkan sorotan tren media Korea (Korea's biggest trends) untuk mengulas sejarah kelam dan legenda urban atmosferik di Rumah Sakit Jiwa Gonjiam.",
+      "kenapa_nonton": "Mengincar penonton global penyuka urban legend Asia dengan format dokumenter mikro sinematik berdurasi singkat tanpa perlu menunjukkan wajah di kamera.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "The Lighthouse of Eilean Mor: Unfinished Dinners",
-      "sudut": "Kisah horor-sejarah nyata hilangnya 3 penjaga mercusuar Skotlandia tahun 1900 secara misterius; mengandalkan ambience angin badai samudra, interior mercusuar temaram lilin, dan jam dinding yang mati.",
-      "kenapa_nonton": "Misteri nyata tak terpecahkan (unsolved history) dengan visual sinematik kelam selalu memiliki retensi tinggi bagi audiens internasional penyuka eerie ambience.",
+      "judul_kerja": "3 A.M. Whispers in an Abandoned Victorian Lighthouse",
+      "sudut": "Konsep asli gabungan ambience suara hujan/laut malam hari dengan narasi mikro-horor 60 detik tentang penjaga mercusuar yang hilang secara misterius.",
+      "kenapa_nonton": "Pengalaman audio binaural yang memicu efek merinding (ASMR horor), sangat disukai penonton luar negeri yang mencari konten relaksasi misterius sebelum tidur.",
       "sumber": "lab"
      }
     ]
@@ -37,40 +37,40 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "A single radio frequency once convinced millions of people that Earth was under attack.",
+    "hook": "In 1518, hundreds danced until their hearts literally burst.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "On Halloween night in 1938, a single radio frequency convinced millions the world was ending.",
-      "teks_layar": "[Top: 'by Agung' (Static Fade)] \n'OCTOBER 30, 1938' [Analog Glitch In & CRT Scanline Effect]"
+      "narasi": "In 1518, hundreds of people danced until their hearts literally burst.",
+      "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'DANCED TO DEATH' | Rapid Glitch + Zoom-In Animation]"
      },
      {
       "detik": "3-9",
-      "narasi": "There was no internet to verify truth. Just soothing dance music abruptly cut off by frantic breaking reports.",
-      "teks_layar": "[Top: 'by Agung'] \n'URGENT: REGULAR BROADCAST INTERRUPTED' [Vintage Typewriter Slide & Red Pulse]"
+      "narasi": "It started in Strasbourg when one woman stepped into the street and began dancing uncontrollably for six straight days.",
+      "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'ONE WOMAN... 6 DAYS' | Kinetic Typewriter + Fade-Slide Animation]"
      },
      {
-      "detik": "9-17",
-      "narasi": "Reporters described massive extraterrestrial war machines incinerating civilians in New Jersey with deadly heat-rays.",
-      "teks_layar": "[Top: 'by Agung'] \n'MARTIAN CYLINDER LANDS' [Chromatic Aberration Shake + Radio Wave Ripple]"
+      "detik": "9-16",
+      "narasi": "Within a month, over four hundred people joined. No music was playing, yet they writhed under the scorching summer heat.",
+      "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: '400+ INFECTED' | Heartbeat Pulse + Blood-Red Flash Animation]"
      },
      {
-      "detik": "17-25",
-      "narasi": "Chaos erupted. Families fled into the dark with wet towels over their faces, completely overloading emergency phone lines.",
-      "teks_layar": "[Top: 'by Agung'] \n'NATIONWIDE MASS PANIC' [Aggressive Kinetic Zoom & Distortion Blur]"
+      "detik": "16-24",
+      "narasi": "Bones splintered inside their shoes, feet bled raw, and up to fifteen victims collapsed dead every single day.",
+      "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: '15 DEATHS PER DAY' | Violent Screen Shake + Shatter Text Effect]"
      },
      {
-      "detik": "25-33",
-      "narasi": "It was just Orson Welles performing 'War of the Worlds' as audio drama, yet it exposed the chilling hypnosis of unified media.",
-      "teks_layar": "[Top: 'by Agung'] \n'A SCRIPTED HOAX?' [Slow Ghostly Dissolve & Static Flicker]"
+      "detik": "24-33",
+      "narasi": "Authorities actually hired musicians thinking more dancing would cure it, only fueling the horrifying communal trance.",
+      "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'THE FATAL MISTAKE' | Smoky Dissolve-In Animation]"
      },
      {
       "detik": "33-40",
-      "narasi": "If every screen went black tonight and only one mysterious broadcast remained... would you believe it?",
-      "teks_layar": "[Top: 'by Agung'] \n'WOULD YOU BELIEVE IT?' [Heartbeat Pulse Glow & Fade to Black]"
+      "narasi": "Was it toxic rye mold, or the most terrifying mass psychogenic hysteria in recorded human history?",
+      "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'CONTAGIOUS MADNESS?' | Floating Distortion Wave Animation]"
      }
     ],
-    "cta": "If all modern media collapsed and only one frequency broadcasted an alien invasion, would you panic?",
+    "cta": "Could a shared psychological hysteria spread through our connected world today?",
     "durasi_detik": 40
    }
   },
@@ -82,56 +82,56 @@
     "shot": [
      {
       "detik": "0-3",
-      "visual": "Extreme close-up radio tabung vintage 1930-an menyala temaram di ruangan gelap, jarum frekuensi bergetar halus dengan filter grain 35mm dan CRT scanline.",
-      "teks": "OCTOBER 30, 1938",
-      "animasi_teks": "Glitch Analog In (0.5s) + Loop CRT Flicker + Fade Out (0.3s)",
-      "transisi": "Fade In dari hitam (0.5s)",
-      "sfx": "Radio static white noise mendesis bercampur deep sub-bass drop"
+      "visual": "Extreme close-up dramatis pada kaki berdebu yang menari liar tanpa henti di jalanan berbatu abad pertengahan, depth of field sempit dengan color grading dark gritty desaturated.",
+      "teks": "DANCED TO DEATH",
+      "animasi_teks": "Rapid Glitch In (0.4s) + Zoom-In Scale 100% to 115% loop (2.6s)",
+      "transisi": "Hard Flash Cut to Black (0.1s)",
+      "sfx": "Heavy sub-bass impact boom dipadu glitch risers dan detak jantung panik"
      },
      {
       "detik": "3-9",
-      "visual": "Piringan hitam gramofon yang berputar mendadak terhenti tergores, kamera zoom cepat ke mikrofon retro studio CBS berguncang pelan.",
-      "teks": "URGENT: REGULAR BROADCAST INTERRUPTED",
-      "animasi_teks": "Typewriter In (0.8s) + Loop Pulse Merah Menyala + Slide Left Out (0.4s)",
-      "transisi": "Whip Pan kanan cepat (0.3s)",
-      "sfx": "Vinyl scratch kasar mendadak disusul nada sinyal darurat morse/alarm tegang"
+      "visual": "Wide shot Strasbourg tahun 1518, memperlihatkan satu wanita menari histeris sendirian di tengah lorong kota tua yang suram, debu beterbangan di bawah terik matahari pucat.",
+      "teks": "ONE WOMAN... 6 DAYS",
+      "animasi_teks": "Kinetic Typewriter In (1.2s) + Fade-Slide Down Out (0.5s)",
+      "transisi": "Whip Pan Left cepat (0.3s)",
+      "sfx": "Gesekan kasar sol sepatu di atas batu jalanan, desah nafas berat kelelahan, dan ambient drone berfrekuensi rendah"
      },
      {
-      "detik": "9-17",
-      "visual": "Siluet mesin perang tripod alien menjulang di atas ladang berkabut New Jersey, sinar laser panas membelah kegelapan dengan partikel bara api melayang.",
-      "teks": "MARTIAN CYLINDER LANDS",
-      "animasi_teks": "Stomp Zoom In (0.4s) + Chromatic Aberration Shake berkelanjutan + Glitch Out (0.4s)",
-      "transisi": "Glitch Flash Distortion Cut (0.3s)",
-      "sfx": "Suara metalik berdengung berat ala tripod horn alien dipadu ledakan dentuman rendah"
+      "detik": "9-16",
+      "visual": "Shot massa memperlihatkan ratusan orang menari tanpa irama, pakaian robek, ekspresi penuh siksaan dan penderitaan di bawah panas menyengat, handheld camera shake.",
+      "teks": "400+ INFECTED",
+      "animasi_teks": "Heartbeat Pulse Scale 100%-120% (0.6s/beat) + Blood-Red Flash strobe overlay",
+      "transisi": "Zoom Blur In (0.4s)",
+      "sfx": "Kompilasi rintihan tersengal massal, suara gemuruh rendah, serta ketukan drum monoton bertempo cepat"
      },
      {
-      "detik": "17-25",
-      "visual": "Montase cepat monokrom: warga panik menutupi wajah dengan kain basah, jalanan macet berasap, dan operator telepon manual sibuk mencolok kabel.",
-      "teks": "NATIONWIDE MASS PANIC",
-      "animasi_teks": "Kinetic Pop In (0.3s) + Chaos Jitter Loop + Motion Blur Zoom Out (0.4s)",
-      "transisi": "Smash Cut dengan efek Camera Shake (0.2s)",
-      "sfx": "Suara teriakan massa samar, klakson mobil 1930-an bersahutan, dan dering telepon panik bertubi-tubi"
+      "detik": "16-24",
+      "visual": "Macro shot sepatu kulit robek berlumuran darah, close-up retakan tulang kaki di tanah, diikuti jatuhnya korban secara mendadak membentur batu keras.",
+      "teks": "15 DEATHS PER DAY",
+      "animasi_teks": "Violent Screen Shake Text (0.3s) + Shatter Fracture Effect In (0.5s)",
+      "transisi": "Glitch Static Distortion (0.3s)",
+      "sfx": "Snap renyah patahan tulang (bone crack), dentuman tubuh jatuh terhempas, dan high-pitched tinnitus ring"
      },
      {
-      "detik": "25-33",
-      "visual": "Medium shot dramatis Orson Welles muda tersenyum tipis di balik mikrofon studio radio, membalik naskah drama sambil mengembuskan asap rokok.",
-      "teks": "A SCRIPTED HOAX?",
-      "animasi_teks": "Ghostly Dissolve In (0.7s) + Soft Static Glow Loop + Blur Fade Down (0.5s)",
-      "transisi": "Smooth Cross Dissolve (0.6s)",
-      "sfx": "Suara kertas naskah dibalik pelan diiringi detak jam dinding mekanik bergaung lambat"
+      "detik": "24-33",
+      "visual": "Panggung kayu darurat di alun-alun kota tempat para musisi tiup dan perkusi abad pertengahan dipaksa memainkan musik tempo cepat dengan wajah cemas dan asap tipis mengelilingi.",
+      "teks": "THE FATAL MISTAKE",
+      "animasi_teks": "Smoky Vapor Dissolve-In (0.8s) + Slow Drift Glow Expansion (1.5s)",
+      "transisi": "Film Burn Flash Transition (0.4s)",
+      "sfx": "Alunan seruling abad pertengahan terdistorsi/out of tune bercampur genderang menggebu dan riuh histeria"
      },
      {
       "detik": "33-40",
-      "visual": "Kamera mundur perlahan dari televisi tabung di ruangan modern yang gambarnya mendadak mati menjadi titik putih kecil di tengah kegelapan total.",
-      "teks": "WOULD YOU BELIEVE IT?",
-      "animasi_teks": "Tracking Expand In (0.6s) + Heartbeat Pulse Glow Loop + Fade to Black (1.0s)",
-      "transisi": "CRT TV Shut-off collapse effect (0.8s)",
-      "sfx": "Detak jantung (heartbeat thud) bergaung 3 kali disusul nada frekuensi tinggi TV mati lalu senyap total"
+      "visual": "Visual makro spora jamur gandum ergot gelap yang berubah perlahan menjadi distorsi psikologis abstrak, ditutup siluet kerumunan di era modern yang menatap layar ponsel.",
+      "teks": "CONTAGIOUS MADNESS?",
+      "animasi_teks": "Floating Distortion Wave (1.0s) + Chromatic Aberration Pulse Out (0.7s)",
+      "transisi": "Dip to Pitch Black (0.8s)",
+      "sfx": "Shepard tone riser berputar di latar lalu cut mendadak diiringi desah hening total"
      }
     ],
-    "musik": "Dimulai dengan alunan musik ballroom 1930-an bernuansa vintage vinil yang terdistorsi, berubah mendadak menjadi dark cinematic drone & ticking suspense yang memuncak intens, lalu berhenti hening di detik ke-38.",
-    "safe_area": "Format vertikal 9:16 (CapCut/Reels/TikTok). Posisi teks utama di vertikal 45%-60% agar aman dari UI caption bawah dan tombol aksi samping.",
-    "by_agung": "Posisi Top Center (Y: 6%), font sans-serif modern ukuran 12pt warna putih semi-transparan (Opacity 70%), animasi masuk 'Soft Fade In' (0.5s) statis sepanjang video tanpa watermark tambahan."
+    "musik": "Cinematic dark historical horror: intro drone berbalut detak jantung lambat, naik bertahap menjadi orkestra gesek disonan bertempo cepat tanpa ketukan ritmis stabil, diakhiri klimaks tensi tinggi yang terputus mendadak.",
+    "safe_area": "Format vertikal 9:16; safe zone teks utama pada center frame (Y: 48%-58%) dengan batas horizontal 10% kiri-kanan agar terhindar dari UI engagement TikTok, Reels, dan Shorts.",
+    "by_agung": "Top Center (posisi Y: 8%), ukuran font 14pt tipis/clean sans-serif warna putih pucat (#EEEEEE), opacity 70% dengan animasi Subtle Glow kontinu dari detik 0 hingga 40."
    }
   },
   "botak": {
@@ -142,38 +142,38 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Kenyamanan fitting ergonomis TWS untuk sesi nonton maraton film tanpa rasa pegal di telinga",
-      "masalah_penonton": "Telinga sering terasa sakit atau pegal saat memakai earbuds terlalu lama sambil tiduran santai nonton serial.",
-      "produk": "TWS earbuds JBL Wave 200",
-      "hook": "Baru nonton dua episode tapi daun telinga sudah ngilu karena housing earbuds yang terlalu kaku dan menekan?",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Kepraktisan hiburan duet karaoke instan untuk memeriahkan kumpul arisan keluarga di ruang tamu",
-      "masalah_penonton": "Ingin menghidupkan suasana kumpul keluarga dengan bernyanyi bersama tetapi malas repot menyambung kabel dan sound system besar.",
-      "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
-      "hook": "Mau bikin suasana kumpul keluarga lebih seru tanpa harus ribet pasang kabel sound system yang berantakan di lantai?",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Kompatibilitas pengisian daya cepat lintas ekosistem Samsung dan iPhone cukup dengan satu adaptor ringkas",
-      "masalah_penonton": "Repot membawa banyak kepala charger berbeda karena perangkat pribadi dan perangkat kantor memakai protokol fast charging yang berlainan.",
-      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
-      "hook": "Masih menuhin tas kerja dengan dua kepala charger berbeda cuma buat ngecas HP Samsung dan iPhone kamu?",
+      "topik": "Pengawasan keamanan pengisian daya semalaman dengan sistem pendingin aktif dan pemantau watt digital",
+      "masalah_penonton": "Kekhawatiran adaptor charger mengalami panas ekstrem dan memicu korsleting listrik saat ditinggal tidur semalaman.",
+      "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
+      "hook": "Masih berani ngecas HP ditinggal tidur semalaman pakai kepala charger yang gampang panas tanpa proteksi suhu?",
       "sumber": "berita"
      },
      {
-      "topik": "Keamanan sertifikasi resmi MFi untuk mencegah notifikasi aksesori tidak didukung pada iPhone port Lightning",
-      "masalah_penonton": "iPhone seri lama sering mendadak memutus pengisian daya dan menampilkan peringatan tidak kompatibel akibat memakai charger sembarangan.",
-      "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
-      "hook": "Lagi buru-buru ngecas iPhone lama tapi malah muncul tulisan 'Accessory Not Supported' di layar?",
+      "topik": "Kepastian aktivasi mode fast charging sekilas pandang lewat animasi mata interaktif",
+      "masalah_penonton": "Sering terkecoh mengira baterai sudah terisi cepat, padahal colokan longgar dan daya masuk lambat.",
+      "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
+      "hook": "Capek bolak-balik nyalain layar HP cuma buat mastiin daya cepatnya beneran jalan atau malah kendor?",
       "sumber": "lab"
      },
      {
-      "topik": "Pemantauan status pengisian daya aktif lewat indikator ekspresi visual interaktif di meja kerja",
-      "masalah_penonton": "Pengguna harus berulang kali menyalakan layar ponsel hanya untuk memastikan apakah daya baterai sudah terisi penuh atau belum.",
-      "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
-      "hook": "Bosan lihat kepala charger yang kaku dan nggak ngasih tanda jelas apakah HP kamu sudah terisi penuh?",
+      "topik": "Proteksi tonjolan kamera ekstra tebal dari gesekan permukaan meja kasar dan trotoar",
+      "masalah_penonton": "Rasa waswas modul kamera boba iPhone baret ketika diletakkan terbalik di atas meja semen atau permukaan outdoor.",
+      "produk": "Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max",
+      "hook": "Bagian paling bikin deg-degan waktu naruh HP di meja kafe outdoor itu bukan bodi belakangnya, tapi tonjolan kameranya.",
+      "sumber": "berita"
+     },
+     {
+      "topik": "Pemanfaatan stabilisasi Action Mode dan efisiensi render video untuk alur kerja kreator mobile",
+      "masalah_penonton": "Kebutuhan merekam video jalan kaki yang mulus tanpa gimbal serta proses ekspor video konten yang bebas patah-patah.",
+      "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
+      "hook": "Merekam video stabil ala kamera sinema saat jalan cepat ternyata nggak wajib bawa gimbal berat kalau fitur ini dimaksimalkan.",
+      "sumber": "lab"
+     },
+     {
+      "topik": "Kepraktisan manajemen kabel tarik bebas kusut saat mobilitas padat di transportasi umum",
+      "masalah_penonton": "Kabel charger power bank sering tersangkut tali ransel atau terjepit pintu saat berdesakan di kereta dan busway.",
+      "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
+      "hook": "Pernah nggak kabel power bank kamu nyangkut di tas orang lain pas lagi buru-buru keluar dari gerbong KRL?",
       "sumber": "lab"
      }
     ]
@@ -186,73 +186,68 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Kenyamanan fitting ergonomis TWS untuk sesi nonton maraton film tanpa rasa pegal di telinga",
-      "produk": "TWS earbuds JBL Wave 200",
-      "tiktok": "Sering merasa telinga ngilu pas maraton serial berjam-jam? TWS earbuds JBL Wave 200 bisa jadi pilihan pas buat kamu yang cari audio ringkas tanpa kabel. Cek keranjang kuning sekarang!",
-      "threads": "Maraton nonton film favorit sering kali terganggu karena earbuds terasa menekan daun telinga. TWS earbuds JBL Wave 200 hadir buat melengkapi kebutuhan audio harian kamu secara praktis. (link afiliasi)",
-      "facebook": "Menghabiskan waktu santai dengan menonton film maraton memang menyenangkan, apalagi jika audio yang digunakan terasa nyaman. TWS earbuds JBL Wave 200 menawarkan kemudahan mendengarkan audio secara nirkabel untuk menemani waktu istirahat kamu di rumah. Cocok untuk penggunaan sehari-hari saat menonton maupun mendengarkan musik.",
+      "topik": "Pengawasan keamanan pengisian daya semalaman dengan sistem pendingin aktif dan pemantau watt digital",
+      "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
+      "tiktok": "Masih berani ngecas HP semalaman tanpa pantau suhunya? Charger GaN 45W RAPAtech ION ini dilengkapi layar daya dan pendingin untuk bantu cek pengisian daya. Cek keranjang kuning sekarang!",
+      "threads": "Ngecas HP sambil ditinggal tidur sering bikin kepikiran adaptor kepanasan. Buat yang butuh pantauan daya dan pendingin, ada Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin. Info lengkap di bio (link afiliasi)",
+      "facebook": "Kebiasaan mengisi daya ponsel semalaman terkadang memicu rasa khawatir terkait panas berlebih pada adaptor. Kehadiran Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin dapat menjadi opsi bagi pengguna yang ingin memantau output daya secara langsung melalui layar digital sekaligus memanfaatkan sistem pendingin pada adaptor GaN 45W ini saat pengisian daya berlangsung.",
       "hashtag": [
-       "#tws",
-       "#jblwave200",
-       "#earbuds",
-       "#audioharian",
-       "#nontonfilm"
+       "#ChargerGaN",
+       "#RAPAtech",
+       "#AksesorisHP",
+       "#GadgetLife"
       ]
      },
      {
-      "topik": "Kepraktisan hiburan duet karaoke instan untuk memeriahkan kumpul arisan keluarga di ruang tamu",
-      "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
-      "tiktok": "Kumpul keluarga terasa sepi tanpa nyanyi bareng? Coba pakai Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon ini. Langsung klik keranjang kuning buat detailnya!",
-      "threads": "Acara arisan atau kumpul keluarga di ruang tamu bakal makin hidup dengan hiburan musik yang simpel. Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon siap dipakai duet tanpa repot kabel berantakan. (link afiliasi)",
-      "facebook": "Menghadirkan suasana hangat saat kumpul keluarga atau arisan kini lebih praktis dengan perangkat audio yang tepat. Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon memungkinkan kamu bernyanyi duet bersama kerabat di ruang tamu. Koneksi Bluetooth membuatnya fleksibel ditempatkan di mana saja tanpa perlu instalasi rumit.",
+      "topik": "Kepastian aktivasi mode fast charging sekilas pandang lewat animasi mata interaktif",
+      "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
+      "tiktok": "Sering nggak sadar HP ngecas lambat gara-gara colokan kendor? Charger TORRAS FlashEyes GaN 45W punya layar digital interaktif biar status daya langsung kelihatan. Yuk cek keranjang kuning!",
+      "threads": "Kadang malas bolak-balik menyalakan layar HP cuma untuk memastikan daya masuk normal. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif ini bisa jadi solusi penanda visual langsung pada colokan. (link afiliasi)",
+      "facebook": "Memastikan daya fast charging benar-benar masuk tanpa harus menyalakan layar ponsel berulang kali kini lebih mudah dilihat. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif menampilkan indikator langsung pada adaptor berteknologi GaN 45W ini, sehingga pengguna dapat mengetahui status pengisian daya secara sekilas.",
       "hashtag": [
-       "#speakerkaraoke",
-       "#lenyess861",
-       "#karaokedirumah",
-       "#kumpulkeluarga",
-       "#bluetoothspeaker"
+       "#Torras",
+       "#ChargerTORRAS",
+       "#FastCharging",
+       "#TechGadget"
       ]
      },
      {
-      "topik": "Kompatibilitas pengisian daya cepat lintas ekosistem Samsung dan iPhone cukup dengan satu adaptor ringkas",
-      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
-      "tiktok": "Isi tas kerja sering penuh cuma gara-gara bawa banyak kepala colokan? Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung ini solusinya. Yuk, dapatkan di keranjang kuning!",
-      "threads": "Membawa perangkat dari ekosistem berbeda sering kali bikin repot saat harus membawa adaptor masing-masing. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung bisa mengisi daya perangkat harian kamu dengan lebih ringkas. (link afiliasi)",
-      "facebook": "Bagi pengguna ponsel lintas merek, efisiensi saat bepergian atau bekerja di kantor sangatlah penting. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung hadir dengan teknologi GaN berdaya 60W, dirancang untuk mendukung pengisian daya cepat perangkat iPhone maupun Samsung sehingga kamu tidak perlu menumpuk banyak adaptor di dalam tas.",
+      "topik": "Proteksi tonjolan kamera ekstra tebal dari gesekan permukaan meja kasar dan trotoar",
+      "produk": "Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max",
+      "tiktok": "Meletakkan ponsel di permukaan kasar sering bikin waswas tonjolan kamera tergores. Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max hadir memberi proteksi ekstra. Klik keranjang kuning ya!",
+      "threads": "Bagi yang sering menaruh HP di meja kafe outdoor, perlindungan bodi dan area kamera sangat penting. Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max ini menggunakan bahan silikon cair dan mendukung fitur MagSafe. (link afiliasi)",
+      "facebook": "Bagi pengguna ponsel dengan tonjolan modul kamera, gesekan dengan permukaan meja semen atau area luar ruangan tentu menjadi kekhawatiran tersendiri. Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max dirancang dari bahan liquid silicone serta mendukung koneksi MagSafe guna melindungi bodi perangkat saat diletakkan di berbagai bidang permukaan.",
       "hashtag": [
-       "#rapatech",
-       "#chargergan",
-       "#fastcharging",
-       "#chargersamsung",
-       "#chargeriphone"
+       "#CaseiPhone",
+       "#Getgard",
+       "#iPhoneAccessories",
+       "#PelindungHP"
       ]
      },
      {
-      "topik": "Keamanan sertifikasi resmi MFi untuk mencegah notifikasi aksesori tidak didukung pada iPhone port Lightning",
-      "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
-      "tiktok": "Pernah mendadak muncul peringatan aksesori tidak didukung di layar HP? Pakai Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama agar proses pengisian lancar. Tap keranjang kuning!",
-      "threads": "Masalah pengisian daya yang tiba-tiba terputus pada port Lightning tentu mengganggu aktivitas. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama hadir sebagai opsi pengisian daya yang sesuai standar MFi. (link afiliasi)",
-      "facebook": "Pengguna iPhone dengan port Lightning kerap menghadapi notifikasi aksesori yang tidak terbaca saat menggunakan adaptor sembarangan. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama dirancang khusus dengan sertifikasi MFi serta teknologi GaN 20W guna memberikan proses pengisian daya yang stabil untuk seri iPhone lama kamu.",
+      "topik": "Pemanfaatan stabilisasi Action Mode dan efisiensi render video untuk alur kerja kreator mobile",
+      "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
+      "tiktok": "Bikin video stabil saat jalan cepat tanpa gimbal bisa memanfaatkan fitur ponsel. Unit iPhone 16 / 16 Plus second 128GB-512GB ini bisa jadi pilihan untuk kebutuhan rekam dan render video konten kreator. Cek keranjang kuning sekarang!",
+      "threads": "Kebutuhan rekam video yang minim guncangan dan render video cepat bisa dipenuhi lewat perangkat iPhone 16 / 16 Plus second 128GB-512GB. Ini adalah unit second atau bekas dengan varian kapasitas 128GB hingga 512GB. (link afiliasi)",
+      "facebook": "Kebutuhan alur kerja kreator konten mobile seperti perekaman video yang stabil serta proses render yang lancar dapat diakomodasi oleh perangkat ponsel mumpuni. Bagi yang mencari opsi perangkat bekas, iPhone 16 / 16 Plus second 128GB-512GB hadir sebagai pilihan unit second dengan kapasitas penyimpanan mulai dari 128GB hingga 512GB untuk mendukung aktivitas produksi video harian.",
       "hashtag": [
-       "#ugreen",
-       "#chargermfi",
-       "#iphonetips",
-       "#chargergan",
-       "#portlightning"
+       "#iPhoneSecond",
+       "#iPhone16Second",
+       "#KontenKreator",
+       "#GadgetBekas"
       ]
      },
      {
-      "topik": "Pemantauan status pengisian daya aktif lewat indikator ekspresi visual interaktif di meja kerja",
-      "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
-      "tiktok": "Mau meja kerja kelihatan lebih interaktif dan fungsional? Ada Charger TORRAS Big Eye 60W dengan layar ekspresi wajah yang siap melengkapi setup kamu. Jangan lupa cek keranjang kuning!",
-      "threads": "Memeriksa kondisi baterai tidak harus selalu menyalakan layar ponsel berulang kali. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah memberi petunjuk visual yang unik langsung dari adaptor di meja kerja. (link afiliasi)",
-      "facebook": "Bagi yang sering menghabiskan waktu di meja kerja, penataan aksesori yang informatif tentu menambah kenyamanan kerja. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah hadir dengan kapasitas daya 60W serta tampilan ekspresi visual, memudahkan kamu melihat status perangkat tanpa harus sering menyalakan layar ponsel.",
+      "topik": "Kepraktisan manajemen kabel tarik bebas kusut saat mobilitas padat di transportasi umum",
+      "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
+      "tiktok": "Situasi berdesakan di KRL atau busway rawan bikin kabel power bank nyangkut. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik bikin ngecas jadi lebih ringkas. Dapatkan di keranjang kuning!",
+      "threads": "Ngecas di transportasi umum sering ribet kalau kabel menjuntai ke mana-mana. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik memudahkan penyimpanan tanpa repot kabel kusut. (link afiliasi)",
+      "facebook": "Mobilitas tinggi saat menggunakan transportasi umum menuntut perangkat daya cadangan yang praktis dan tidak merepotkan. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik hadir dengan kapasitas daya 10.000mAh dan output PD40W, dilengkapi mekanisme kabel Type-C tarik terintegrasi sehingga meminimalkan risiko kabel tersangkut barang bawaan lain saat bepergian.",
       "hashtag": [
-       "#torras",
-       "#charger60w",
-       "#desktour",
-       "#setupmejakerja",
-       "#aksesorishp"
+       "#PowerBank",
+       "#RAPAtech",
+       "#PowerBankKabelTarik",
+       "#KomuterLife"
       ]
      }
     ]
@@ -263,53 +258,53 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Malam, Pak Gembi. Seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menuntaskan tugas masing-masing tanpa ada kendala atau tugas yang gagal malam ini. Materi video Shorts global dan 5 materi caption affiliate lokal sudah siap di meja Bapak untuk kurasi akhir dan eksekusi posting manual.",
+    "laporan_ceo": "Selamat malam Pak Gembi. Laporan kerja tim malam ini: semua tugas selesai 100% (Gendol, Paero, Bonyek, Botak, dan Mahim). Tidak ada kendala maupun materi yang gagal diproduksi. Semua draf naskah, video Shorts global, dan 5 copy affiliate lokal telah rampung dan siap bapak tinjau.",
     "perlu_dicek": [
-     "Final cut video Shorts dan keselarasan hook radio frequency garapan Bonyek & Paero",
-     "Kesesuaian 5 draf caption affiliate Mahim dengan link produk serta stok temuan Botak",
-     "Pilihan platform final untuk eksekusi posting affiliate lokal"
+     "Final render video YouTube Shorts (Dancing Plague 1518) hasil edit Bonyek dan naskah Paero",
+     "Kesesuaian tautan produk dan 5 caption affiliate gadget dari Mahim & riset Botak",
+     "Persetujuan jadwal antrean sebelum Bapak posting secara manual"
     ],
     "antrean": [
      {
       "hari": "Hari 1",
       "jam_wib": "12:15 WIB",
-      "platform": "TikTok / Shopee Video",
-      "isi": "Kenyamanan fitting ergonomis TWS untuk sesi nonton maraton film tanpa rasa pegal di telinga",
+      "platform": "TikTok / Shopee Video (Affiliate)",
+      "isi": "Pengawasan keamanan pengisian daya semalaman dengan sistem pendingin aktif dan pemantau watt digital",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 1",
-      "jam_wib": "21:30 WIB",
-      "platform": "YouTube Shorts (Target US/EU)",
-      "isi": "A single radio frequency once convinced millions of people that Earth was under attack.",
+      "jam_wib": "21:00 WIB",
+      "platform": "YouTube Shorts (Global US/EU)",
+      "isi": "Hook: 'In 1518, hundreds danced until their hearts literally burst.'",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
       "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Instagram Reels",
-      "isi": "Kompatibilitas pengisian daya cepat lintas ekosistem Samsung dan iPhone cukup dengan satu adaptor ringkas",
+      "platform": "Instagram Reels / TikTok (Affiliate)",
+      "isi": "Kepastian aktivasi mode fast charging sekilas pandang lewat animasi mata interaktif",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
       "jam_wib": "19:30 WIB",
-      "platform": "TikTok / Shopee Video",
-      "isi": "Kepraktisan hiburan duet karaoke instan untuk memeriahkan kumpul arisan keluarga di ruang tamu",
+      "platform": "TikTok / Shopee Video (Affiliate)",
+      "isi": "Proteksi tonjolan kamera ekstra tebal dari gesekan permukaan meja kasar dan trotoar",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 3",
       "jam_wib": "12:15 WIB",
-      "platform": "TikTok / Shopee Video",
-      "isi": "Keamanan sertifikasi resmi MFi untuk mencegah notifikasi aksesori tidak didukung pada iPhone port Lightning",
+      "platform": "Instagram Reels / TikTok (Affiliate)",
+      "isi": "Pemanfaatan stabilisasi Action Mode dan efisiensi render video untuk alur kerja kreator mobile",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 3",
-      "jam_wib": "19:45 WIB",
-      "platform": "TikTok / Instagram Reels",
-      "isi": "Pemantauan status pengisian daya aktif lewat indikator ekspresi visual interaktif di meja kerja",
+      "jam_wib": "20:00 WIB",
+      "platform": "TikTok / Shopee Video (Affiliate)",
+      "isi": "Kepraktisan manajemen kabel tarik bebas kusut saat mobilitas padat di transportasi umum",
       "status": "nunggu persetujuan CEO"
      }
     ]
