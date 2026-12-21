@@ -1,8 +1,8 @@
 {
  "tanggal": "2026-12-21",
- "jam": "15:00 WIB",
+ "jam": "19:00 WIB",
  "status": "sebagian",
- "model": "gemini-3.6-flash",
+ "model": "gemini-3.8-flash",
  "agents": {
   "gendol": {
    "nama": "Gendol",
@@ -10,62 +10,54 @@
    "peran": "Trend hunter",
    "catatan": "12 judul terbaca dari RSS",
    "hasil": {
-    "ide": [
-     {
-      "judul_kerja": "The 1920s Phantom Broadcast: A Micro-Horror Mystery",
-      "sudut": "Microdrama horor-sejarah faceless berdurasi 50 detik tentang rekaman sinyal radio radio misterius tahun 1920-an yang memprediksi peristiwa tragis. Menggunakan narasi bahasa Inggris yang dingin dan audio ambience radio tua.",
-      "kenapa_nonton": "Mengombinasikan tren 'microdrama' cepat dengan estetika horor atmosferik yang langsung mengaitkan penonton di 3 detik pertama tanpa perlu memperlihatkan wajah.",
-      "sumber": "berita"
-     },
-     {
-      "judul_kerja": "The Media Hoax That Fooled the World (1835)",
-      "sudut": "Kisah sejarah singkat (faceless) tentang 'Great Moon Hoax' tahun 1835 ketika media membuat seluruh kota percaya ada peradaban di bulan. Narasi bahasa Inggris penuh suspense dengan visual dokumen dan ilustrasi vintage.",
-      "kenapa_nonton": "Relevan dengan tren pembahasan 'Monoculture' dan pembagian media, dibungkus sebagai kisah sejarah misterius yang memicu rasa penasaran tinggi di kalangan penonton global.",
-      "sumber": "berita"
-     },
-     {
-      "judul_kerja": "The Whispering Fog of Eyam (1665)",
-      "sudut": "Eksperimen horor atmosferik murni bertema POV kabut malam di desa karantina plague tahun 1665. Mengandalkan narasi bisikan bahasa Inggris (ASMR horor) dan soundscape binaural yang mencekam tanpa sosok manusia di kamera.",
-      "kenapa_nonton": "Menjual pengalaman imersif (ambience/ASMR horor) yang mendorong penonton luar negeri menggunakan earphone dan menonton sampai detik terakhir.",
-      "sumber": "lab"
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "paero": {
    "nama": "Paero",
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "In 1927, radios across America picked up a broadcast that shouldn't exist.",
+    "hook": "Touching this single leaf can make you want to end your own life.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "In 1927, radios across America picked up a broadcast that shouldn't exist.",
-      "teks_layar": "[Atas: 'by Agung' (teks kecil)] [Tengah: '1927 PHANTOM SIGNAL' - Efek Glitch Text]"
+      "narasi": "Touching this single leaf can make you want to end your own life.",
+      "teks_layar": "[Top: 'by Agung' | Soft Pulse] [Word-by-word Kinetic Pop & Red Glow] NEVER TOUCH THIS LEAF 💀"
      },
      {
-      "detik": "4-11",
-      "narasi": "A cold, monotonic voice read names and exact timestamps of tragic disasters... hours before they happened.",
-      "teks_layar": "[Atas: 'by Agung' (teks kecil)] [Tengah: 'Predicting Tragedies' - Efek Typewriter Fade]"
+      "detik": "3-9",
+      "narasi": "Meet the Gympie-Gympie, Australia's infamous 'Suicide Plant'.",
+      "teks_layar": "[Top: 'by Agung'] [Glitch Slide-in & Zoom] The Gympie-Gympie 🌿⚠️"
      },
      {
-      "detik": "12-20",
-      "narasi": "It accurately predicted the 1929 Market Crash, down to the exact minute of total panic.",
-      "teks_layar": "[Atas: 'by Agung' (teks kecil)] [Tengah: 'OCTOBER 24, 1929' - Efek Zoom In Shake]"
+      "detik": "9-16",
+      "narasi": "Its surface is covered in millions of microscopic silica needles that inject a neurotoxin deep into your skin.",
+      "teks_layar": "[Top: 'by Agung'] [Fast Staggered Scale-up & Cyan Shiver] Microscopic Needles + Deadly Neurotoxin 💉"
      },
      {
-      "detik": "21-30",
-      "narasi": "When engineers finally traced the signal, it led to an empty, abandoned field with zero radio equipment.",
-      "teks_layar": "[Atas: 'by Agung' (teks kecil)] [Tengah: 'Location: Unknown' - Efek Signal Noise Pulse]"
+      "detik": "16-24",
+      "narasi": "Victims describe the agony as being burned with hot acid and electrocuted at the exact same time.",
+      "teks_layar": "[Top: 'by Agung'] [Violent Shake & Fire-Sparks Effect] HOT ACID + ELECTROCUTION 🔥⚡"
      },
      {
-      "detik": "31-40",
-      "narasi": "The final transmission cut out after broadcasting a timestamp matching tomorrow's date at 3:14 AM.",
-      "teks_layar": "[Atas: 'by Agung' (teks kecil)] [Tengah: 'TOMORROW 03:14 AM' - Efek Red Glow Distortion]"
+      "detik": "24-31",
+      "narasi": "The worst part? The pain doesn't stop. It can linger for months—or even years—every time you shower.",
+      "teks_layar": "[Top: 'by Agung'] [Smooth Wipe-up & Heartbeat Pulse] Lingers For YEARS... ⏳"
+     },
+     {
+      "detik": "31-36",
+      "narasi": "Even standing nearby can trigger severe nosebleeds as invisible toxic hairs drift through the air.",
+      "teks_layar": "[Top: 'by Agung'] [Flicker & Blood-Red Smoke Animation] Air Itself Is Toxic 🩸💨"
+     },
+     {
+      "detik": "36-40",
+      "narasi": "Would you risk walking through this forest for one million dollars?",
+      "teks_layar": "[Top: 'by Agung'] [Bouncing Yellow Highlight & Question Mark Pop] Risk It For $1,000,000? 🤔👇"
      }
     ],
-    "cta": "Would you answer if your radio suddenly broadcasted your name tonight?",
+    "cta": "Would you risk walking through this forest for one million dollars?",
     "durasi_detik": 40
    }
   },
@@ -74,9 +66,68 @@
    "divisi": "Shorts & Editor",
    "peran": "Editor video",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
-   },
-   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    "shot": [
+     {
+      "detik": "0-3",
+      "visual": "Extreme close-up macro daun Gympie-Gympie dengan bulu-bulu halus berkilau misterius, slow zoom-in intens, gradasi gelap dan vignette tebal.",
+      "teks": "NEVER TOUCH THIS LEAF 💀",
+      "animasi_teks": "Word-by-word Kinetic Pop (in: 0.3s) + Red Glow Pulse loop (durasi 2.7s)",
+      "transisi": "Cut to next shot dengan Flash Black (0.2s)",
+      "sfx": "Heavy Sub Bass Drop + Eerie Drone Whoosh"
+     },
+     {
+      "detik": "3-9",
+      "visual": "Drone shot cepat menembus hutan Australia lalu snap-zoom ke semak Gympie-Gympie berdaun lebar dengan motion tracking warning sign.",
+      "teks": "The Gympie-Gympie 🌿⚠️",
+      "animasi_teks": "Glitch Slide-in dari kiri (in: 0.4s) + Slow Scale Up 100% ke 110% (durasi 5.6s)",
+      "transisi": "Whip Pan Right cepat (0.3s)",
+      "sfx": "Glitch static digital buzz + low frequency riser"
+     },
+     {
+      "detik": "9-16",
+      "visual": "Render 3D / footage mikroskop elektron memperlihatkan jarum silika transparan menembus pori-pori kulit dan menyuntikkan cairan racun bercahaya.",
+      "teks": "Microscopic Needles + Deadly Neurotoxin 💉",
+      "animasi_teks": "Fast Staggered Scale-up (in: 0.5s) + Cyan Shiver & Chromatic Aberration loop (durasi 6.5s)",
+      "transisi": "Zoom In Blur transition (0.3s)",
+      "sfx": "Jarum menusuk tajam (sharp syringe sting) + suara desis racun menyebar"
+     },
+     {
+      "detik": "16-24",
+      "visual": "Montase split-screen cepat: cairan asam melepuh berasap berdampingan dengan percikan listrik petir menyengat tubuh siluet manusia.",
+      "teks": "HOT ACID + ELECTROCUTION 🔥⚡",
+      "animasi_teks": "Violent Screen Shake (in: 0.3s) + Fire-Sparks particle highlight glow (durasi 7.7s)",
+      "transisi": "Lightning White Flash overlay (0.2s)",
+      "sfx": "Suara asam mendidih mendesis keras + ledakan tegangan listrik kejut (electric shock zap)"
+     },
+     {
+      "detik": "24-31",
+      "visual": "Siluet seseorang meringis kesakitan di bawah pancuran air shower dingin, transisi visual kalender robek melambangkan berbulan-bulan waktu berlalu.",
+      "teks": "Lingers For YEARS... ⏳",
+      "animasi_teks": "Smooth Wipe-up (in: 0.4s) + Heartbeat Pulse scale 100%-106% berulang (durasi 6.6s)",
+      "transisi": "Smooth Dissolve kabut air (0.4s)",
+      "sfx": "Percikan air shower deras + detak jantung berdegup berat (muffled heartbeat) + detak jarum jam"
+     },
+     {
+      "detik": "31-36",
+      "visual": "Partikel jarum mikroskopis melayang di udara tertiup angin disertai kabut merah tipis, orang di latar belakang memegangi hidung mimisan.",
+      "teks": "Air Itself Is Toxic 🩸💨",
+      "animasi_teks": "Text Flicker In (in: 0.3s) + Blood-Red Smoke dissolve overlay loop (durasi 4.7s)",
+      "transisi": "Fast Zoom Out (0.3s)",
+      "sfx": "Hembusan angin beracun (wind whoosh) + suara tarikan napas sesak / batuk tertahan"
+     },
+     {
+      "detik": "36-40",
+      "visual": "POV kamera melangkah masuk ke jalan setapak hutan lebat Gympie-Gympie, muncul tumpukan uang tunai 3D bergoyang di tengah layar.",
+      "teks": "Risk It For $1,000,000? 🤔👇",
+      "animasi_teks": "Bouncing Pop-in (in: 0.4s) + Yellow Neon Highlight Pulse berulang (durasi 3.6s)",
+      "transisi": "Slow Fade to Black (0.5s)",
+      "sfx": "Cash Register 'Ka-ching' + Cinematic Impact Boom penutup"
+     }
+    ],
+    "musik": "Dark suspense cinematic thriller BGM (Tempo 110-120 BPM, heavy low brass, creeping metallic synth, intensitas meningkat dramatis di detik 16 dan drop klimaks di detik 36).",
+    "safe_area": "Format Vertikal 9:16 (1080x1920). Safe area teks utama: Margin atas 220px, margin bawah 320px (menghindari UI TikTok/Reels), margin samping 70px.",
+    "by_agung": "Posisi fix di Top-Center, koordinat Y: 110px dari batas atas layar. Font: Montserrat Medium, 22pt, warna putih, Opacity 65% dengan efek Soft Pulse berkelanjutan."
+   }
   },
   "botak": {
    "nama": "Botak",
@@ -86,39 +137,39 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Kemudahan Pratinjau Framing Kamera HP Flagship untuk Foto dan Vlog Solo",
-      "masalah_penonton": "Kesulitan melihat hasil angle foto atau video dari kamera belakang tanpa bantuan orang lain saat membuat konten solo.",
-      "produk": "Samsung Galaxy S25 Series",
-      "hook": "Mau dapet foto dengan angle kamera belakang HP flagship tapi bingung cek framing-nya karena sendirian?",
-      "sumber": "berita"
-     },
-     {
-      "topik": "Kemudahan Pemantauan Kesehatan dan Notifikasi Ringkas dalam Ekosistem Pintar",
-      "masalah_penonton": "Sering terdistraksi notifikasi HP saat ingin fokus melihat statistik aktivitas dan waktu latihan.",
+      "topik": "Kemudahan sinkronisasi notifikasi dan pelacakan aktivitas harian di pergelangan tangan",
+      "masalah_penonton": "Kerap ketinggalan pesan penting atau terdistraksi layar HP saat sedang fokus bekerja di meja kantor",
       "produk": "Smartwatch Infinix GT Watch 5 Pro",
-      "hook": "Capek terdistraksi layar HP terus-terusan padahal cuma mau cek statistik aktivitas harian?",
+      "hook": "Stop bolak-balik buka kunci HP tiap ada getaran pas lagi fokus ngetik, mending lirik layar jam ini sedetik.",
       "sumber": "berita"
      },
      {
-      "topik": "Efisiensi Multitasking Dokumen Proyek dan Keleluasaan Memori Lapang",
-      "masalah_penonton": "Tablet sering lambat dan kehabisan memori internal saat harus mengelola banyak file dokumen kerja dan media sekaligus.",
+      "topik": "Kelancaran multitasking split-screen dan penyimpanan dokumen materi belajar kapasitas besar",
+      "masalah_penonton": "Memori perangkat cepat sesak saat menyimpan puluhan e-book dan aplikasi sering menutup paksa saat membuka dua jendela bersamaan",
       "produk": "Tablet Pro11 16GB/512GB",
-      "hook": "Tablet kamu sering tersendat atau memori cepat penuh pas harus buka banyak file dokumen proyek?",
+      "hook": "Lagi baca modul PDF ratusan halaman sambil nyatet materi di sebelah, tapi aplikasinya malah reload sendiri?",
       "sumber": "lab"
      },
      {
-      "topik": "Solusi Hiburan Audio dan Penerangan Cadangan Saat Pemadaman Listrik",
-      "masalah_penonton": "Suasana ruangan menjadi sunyi dan gelap gulita saat pemadaman listrik mendadak di rumah.",
+      "topik": "Fleksibilitas hiburan siaran radio FM analog dan penerangan darurat saat jaringan offline",
+      "masalah_penonton": "Suasana hening membosankan saat kuota internet mendadak habis atau sinyal ponsel hilang di sudut ruangan",
       "produk": "Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED",
-      "hook": "Listrik rumah mendadak mati dan suasana langsung sepi serta gelap tanpa hiburan?",
+      "hook": "Kuota internet abis total dan rumah mendadak sepi? Tinggal pencet mode analog ini buat denger siaran lokal tanpa WiFi.",
       "sumber": "lab"
      },
      {
-      "topik": "Kemandirian Penanganan Darurat Ban Kempes dan Aki Drop di Perjalanan Sepi",
-      "masalah_penonton": "Kepanikan saat kendaraan mengalami kendala tekanan ban atau aki lemah di tempat jauh dari bengkel.",
+      "topik": "Solusi mandiri mengatasi ban mobil kempes mendadak di area parkir tanpa tukang tambal",
+      "masalah_penonton": "Kebingungan dan panik saat tekanan ban kendaraan drop di basement parkiran sepi saat malam hari",
       "produk": "USEMO CI30 jump starter dan pompa ban 12000mAh",
-      "hook": "Pernah kebayang repotnya kalau tiba-tiba ban kurang angin atau aki mobil drop di jalanan sepi?",
+      "hook": "Pernah ngalamin ban mobil tiba-tiba kempes di parkiran sepi malem-malem dan ga ada kompresor terdekat?",
       "sumber": "lab"
+     },
+     {
+      "topik": "Proteksi menyeluruh layar responsif dan pengisian daya optimal dalam satu paket instan untuk perangkat baru",
+      "masalah_penonton": "Khawatir layar kehilangan sensitivitas sentuhan serta bodi tergores akibat repot membeli proteksi dan charger secara terpisah",
+      "produk": "Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro",
+      "hook": "Baru kelar unboxing tapi bingung milih antigores yang tetap licin responsif plus charger kencang sekaligus?",
+      "sumber": "berita"
      }
     ]
    }
@@ -128,27 +179,76 @@
    "divisi": "Affiliate & Sosmed",
    "peran": "Caption",
    "hasil": {
-    "gagal": "batas waktu shift tercapai, agent ini dilewati"
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
    },
-   "error": "batas waktu shift tercapai, agent ini dilewati"
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "rahma": {
    "nama": "Rahma",
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "gagal": "batas waktu shift tercapai, agent ini dilewati"
-   },
-   "error": "batas waktu shift tercapai, agent ini dilewati"
+    "laporan_ceo": "Selamat malam, Bos Gembi. Laporan malam ini: Paero (naskah), Bonyek (video), dan Botak (riset produk) telah menyelesaikan tugas mereka. Namun, Gendol dan Mahim gagal generate akibat server error HTTP 503 pada model gemini-3.5-flash. Konten Shorts berbahasa Inggris sudah ada hook-nya tapi caption masih kosong. Berikut saya siapkan draf antrean posting 3 hari ke depan untuk jam padat audiens ID (affiliate) dan US/EU (Shorts global). Keputusan akhir dan eksekusi posting manual sepenuhnya di tangan Bos Gembi.",
+    "perlu_dicek": [
+     "Hasil editan video Bonyek dan kesesuaian hook naskah Paero ('Touching this single leaf can make you want to end your own life').",
+     "Pembuatan caption Shorts Inggris karena data caption masih kosong.",
+     "Daftar rekomendasi produk dari Botak untuk konten affiliate.",
+     "Penjadwalan ulang/retry task Gendol dan Mahim setelah kendala API HTTP 503 teratasi."
+    ],
+    "antrean": [
+     {
+      "hari": "Hari 1",
+      "jam_wib": "12:30",
+      "platform": "TikTok & Shopee Video",
+      "isi": "Konten Affiliate Produk (Riset Botak) - Menjangkau jam istirahat siang audiens Indonesia",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 1",
+      "jam_wib": "21:00",
+      "platform": "YouTube Shorts",
+      "isi": "Shorts Global: 'Touching this single leaf...' - Target jam prime time EU (sore) dan US (pagi-siang)",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
+      "jam_wib": "19:15",
+      "platform": "TikTok & Shopee Video",
+      "isi": "Konten Affiliate Produk ID Lanjutan - Prime time malam belanja Indonesia",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
+      "jam_wib": "01:30",
+      "platform": "YouTube Shorts / Instagram Reels",
+      "isi": "Shorts Global Gympie-Gympie Leaf (Distribusi malam US / prime time US EST)",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "12:00",
+      "platform": "Shopee Video",
+      "isi": "Konten Affiliate Promo Hari Ketiga - Traffic istirahat siang lokal",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "20:30",
+      "platform": "YouTube Shorts",
+      "isi": "Follow-up Shorts / Konten Viral Global Lanjutan - Prime time EU & US weekend traffic",
+      "status": "nunggu persetujuan CEO"
+     }
+    ]
+   }
   }
  },
  "log": [
-  "Gendol trend hunter selesai",
+  "Gendol gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
   "Paero naskah selesai",
-  "Bonyek gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Bonyek editor video selesai",
   "Botak riset produk selesai",
-  "Mahim gagal: batas waktu shift tercapai, agent ini dilewati",
-  "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
+  "Mahim gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Rahma sekretaris ceo selesai"
  ],
- "error": "3 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+ "error": "2 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
 }
