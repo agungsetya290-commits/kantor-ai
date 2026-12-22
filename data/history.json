@@ -1,8 +1,8 @@
 [
  {
   "tanggal": "2026-12-22",
-  "jam": "07:00 WIB",
-  "status": "gagal",
+  "jam": "11:00 WIB",
+  "status": "sebagian",
   "model": "gemini-3.8-flash",
   "agents": {
    "gendol": {
@@ -11,9 +11,9 @@
     "peran": "Trend hunter",
     "catatan": "12 judul terbaca dari RSS",
     "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+     "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
     },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
    },
    "paero": {
     "nama": "Paero",
@@ -29,9 +29,44 @@
     "divisi": "Shorts & Editor",
     "peran": "Editor video",
     "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+     "shot": [
+      {
+       "detik": "00:00 - 00:03",
+       "visual": "Close-up ekspresi kaget/penasaran menghadap kamera, zoom-in cepat (punch in)",
+       "teks": "STOP SCROLLING! 🚨",
+       "animasi_teks": "Bounce In (0.4s) + Glitch Effect",
+       "transisi": "Cut langsung / Zoom In",
+       "sfx": "Whoosh impact + Vine boom"
+      },
+      {
+       "detik": "00:03 - 00:07",
+       "visual": "B-roll screen recording masalah umum / footage B-roll relevan dengan overlay filter noise tipis",
+       "teks": "Pernah ngalamin masalah ini?",
+       "animasi_teks": "Typewriter (0.8s) + Text Tracking expand",
+       "transisi": "Whip Pan ke kanan",
+       "sfx": "Keyboard click + Fast swoosh"
+      },
+      {
+       "detik": "00:07 - 00:11",
+       "visual": "Screen showcase solusi praktis, highlight bagian penting dengan kotak merah bercahaya",
+       "teks": "Pakai trik rahasia ini!",
+       "animasi_teks": "Slide Up (0.5s) + Pop Up Glow",
+       "transisi": "Flash White / Light Leak",
+       "sfx": "Ding / Bell success chime"
+      },
+      {
+       "detik": "00:11 - 00:15",
+       "visual": "Talent kembali ke kamera, tersenyum sambil menunjuk ke arah tombol follow/like di layar",
+       "teks": "Simpan & coba sekarang juga! 💡",
+       "animasi_teks": "Wave Jump (0.6s) + Pulse Loop",
+       "transisi": "Fade to Black (0.3s)",
+       "sfx": "Pop sound + Smooth risers to cut"
+      }
+     ],
+     "musik": "Upbeat Lo-fi Hip-Hop / Trending Phonk (BPM 120, Volume 18% ducking otomatis saat ada voice-over)",
+     "safe_area": "Format 9:16 (Toleransi 150px dari atas, 250px dari bawah agar aman dari UI TikTok/Reels)",
+     "by_agung": "Posisi Top Center (margin 60px dari batas atas frame), Font Montserrat Semi-Bold 14pt, Opacity 65%, Static tanpa animasi"
+    }
    },
    "botak": {
     "nama": "Botak",
@@ -39,38 +74,122 @@
     "peran": "Riset produk",
     "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
     "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+     "ide": [
+      {
+       "topik": "Kesiapan darurat ban kempis dan aki drop saat perjalanan malam sepi",
+       "masalah_penonton": "Kepanikan pengemudi ketika mendadak mengalami ban kempis atau mesin mogok di area tanpa bengkel terdekat.",
+       "produk": "USEMO CI30 jump starter dan pompa ban 12000mAh",
+       "hook": "Nggak perlu nunggu bantuan derek berjam-jam cuma gara-gara ban mendadak kempes tengah malam.",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Paket proteksi bodi dan layar responsif langsung pakai sejak unboxing",
+       "masalah_penonton": "Kekhawatiran layar berkurang responsivitasnya dan bodi lecet akibat salah pilih perlengkapan awal HP baru.",
+       "produk": "Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro",
+       "hook": "Banyak yang takut layar jadi lemot gara-gara tempered glass sembarangan, padahal solusinya ada di satu paket ini.",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Efisiensi pengisian daya cepat berteknologi GaN yang tetap dingin di seri iPhone lama",
+       "masalah_penonton": "Kekhawatiran charger non-original bikin suhu perangkat meningkat drastis saat mengejar waktu cas singkat.",
+       "produk": "Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14",
+       "hook": "Masih pakai iPhone port Lightning tapi mau ngecas secepat seri baru tanpa bikin bodi panas?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Kemudahan mengambil sudut pandang tinggi saat solo traveling tanpa bantuan orang lain",
+       "masalah_penonton": "Sulitnya merekam pemandangan luas secara mandiri dengan ketinggian setara pandangan mata tanpa tripod goyah.",
+       "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
+       "hook": "Trik bikin video traveling estetik sendirian tanpa harus minta tolong orang asing buat megangin HP.",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Ketahanan material kabel berdaya tinggi untuk transfer file dan daya laptop tanpa putus",
+       "masalah_penonton": "Kabel bawaan mudah terkelupas di bagian leher konektor saat dipakai kerja berat multi-perangkat.",
+       "produk": "Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W",
+       "hook": "Bukan cuma soal daya ratusan watt, ketahanan serat kabel ini bikin kamu berhenti beli kabel berkali-kali.",
+       "sumber": "berita"
+      }
+     ]
+    }
    },
    "mahim": {
     "nama": "Mahim",
     "divisi": "Affiliate & Sosmed",
     "peran": "Caption",
     "hasil": {
-     "gagal": "bahan dari agent sebelumnya kosong, agent ini dilewati"
+     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
     },
-    "error": "bahan dari agent sebelumnya kosong, agent ini dilewati"
+    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
    },
    "rahma": {
     "nama": "Rahma",
     "divisi": "Sekretariat",
     "peran": "Sekretaris CEO",
     "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+     "laporan_ceo": "Selamat malam Pak Gembi, Rahma izin melaporkan progres tim malam ini. Botak (riset produk) dan Bonyek (editor video) telah selesai mengerjakan tugasnya. Namun, Gendol, Paero, dan Mahim mengalami kegagalan akibat limit dan downtime API (HTTP 429 & 503), sehingga hook Shorts dan caption belum terbuat secara otomatis. Semua draft materi memerlukan review manual dari Bapak sebelum diposting.",
+     "perlu_dicek": [
+      "Hasil riset produk oleh Botak untuk validasi kelayakan promo affiliate",
+      "Hasil editing video oleh Bonyek untuk penyesuaian visual final",
+      "Status limit/kredit API AI terkait kendala HTTP 429 dan 503 pada Gendol, Paero, dan Mahim",
+      "Penyusunan hook Shorts dan caption secara manual/alternatif sebelum posting"
+     ],
+     "antrean": [
+      {
+       "hari": "Hari 1 (Besok)",
+       "jam_wib": "12:30 WIB",
+       "platform": "TikTok / Shopee Video (Affiliate Lokal)",
+       "isi": "Video review produk hasil riset Botak & editan Bonyek (fokus target prime time istirahat siang audiens Indonesia)",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 1 (Besok)",
+       "jam_wib": "20:00 WIB",
+       "platform": "YouTube Shorts (English / Target US-EU)",
+       "isi": "Shorts video editan Bonyek dengan copy Inggris (sesuai jam pagi/siang waktu US & prime time Eropa)",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "19:15 WIB",
+       "platform": "Instagram Reels / TikTok (Affiliate Lokal)",
+       "isi": "Konten showcase fitur produk hasil kurasi riset Botak (peak hour santai malam audiens Indonesia)",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 2",
+       "jam_wib": "23:00 WIB",
+       "platform": "YouTube Shorts (English / Target US)",
+       "isi": "Shorts edukasi/entertainment produk global (prime time sore hari East Coast / siang West Coast US)",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "12:00 WIB",
+       "platform": "TikTok Affiliate / Shopee Video",
+       "isi": "Video komparasi dan rekomendasi produk untuk spill link affiliate (jam belanja siang Indonesia)",
+       "status": "nunggu persetujuan CEO"
+      },
+      {
+       "hari": "Hari 3",
+       "jam_wib": "07:00 WIB",
+       "platform": "YouTube Shorts (English / Target US)",
+       "isi": "Shorts edisi penutup batch mingguan berbahasa Inggris (menjangkau prime time malam hari US)",
+       "status": "nunggu persetujuan CEO"
+      }
+     ]
+    }
    }
   },
   "log": [
-   "Gendol gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+   "Gendol gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
    "Paero gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-   "Bonyek gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-   "Botak gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-   "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
-   "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   "Bonyek editor video selesai",
+   "Botak riset produk selesai",
+   "Mahim gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+   "Rahma sekretaris ceo selesai"
   ],
-  "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+  "error": "3 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
  },
  {
   "tanggal": "2026-12-21",
