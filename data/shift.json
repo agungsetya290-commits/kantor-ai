@@ -1,7 +1,7 @@
 {
  "tanggal": "2026-12-22",
- "jam": "15:00 WIB",
- "status": "sebagian",
+ "jam": "19:00 WIB",
+ "status": "gagal",
  "model": "gemini-3.8-flash",
  "agents": {
   "gendol": {
@@ -10,129 +10,27 @@
    "peran": "Trend hunter",
    "catatan": "12 judul terbaca dari RSS",
    "hasil": {
-    "ide": [
-     {
-      "judul_kerja": "The 48-Second Escape: Dyatlov's Cut Tent",
-      "sudut": "Format microdrama episodik kilat yang merekonstruksi 48 detik kepanikan para pendaki merobek tenda dari dalam, diiringi soundscape ambient badai salju Ural dan arsip foto hitam-putih tanpa wajah manusia secara jelas.",
-      "kenapa_nonton": "Menunggangi tren format microdrama di YouTube Shorts untuk memicu retensi maksimal lewat pacing ketat, misteri sejarah tak terpecahkan, dan atmosfer dingin yang mencekam.",
-      "sumber": "berita"
-     },
-     {
-      "judul_kerja": "1951: The Night a Whole French Village Went Mad",
-      "sudut": "Kisah horor sejarah tentang histeria massal Pont-Saint-Esprit akibat keracunan ergot; disajikan lewat narasi bahasa Inggris bergaya dokumenter radio jadul berlatar ambient dengung statik dan sketsa ilustrasi vintage.",
-      "kenapa_nonton": "Mengangkat fenomena ketakutan kolektif yang relevan dengan tren konten berbasis dinamika komunitas, menyajikan fakta sejarah aneh yang membuat audiens luar negeri penasaran mencari tahu kelanjutannya.",
-      "sumber": "berita"
-     },
-     {
-      "judul_kerja": "Forest Service Log: Mile 42 Abandoned Cabin",
-      "sudut": "Eksperimen analog horror fiktif berupa transmisi radio ranger hutan tahun 1974 yang sunyi, diselimuti ambient suara angin hutan cemara berkabut tebal dan detak meteran Geiger lambat tanpa pernah menampakkan sosok monster.",
-      "kenapa_nonton": "Penonton global menyukai horor psikologis 'liminal space' dan audio ambience imersif yang membiarkan imajinasi mereka menciptakan wujud teror sendiri di kolom komentar.",
-      "sumber": "lab"
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "paero": {
    "nama": "Paero",
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "Why did nine seasoned hikers slash open their own tent from the inside, just to freeze to death?",
-    "naskah": [
-     {
-      "detik": "0-3",
-      "narasi": "Why did nine seasoned hikers slash open their own tent from the inside, just to freeze to death?",
-      "teks_layar": "[Top static: by Agung]\n[Glitch Snap] SLASHED FROM INSIDE"
-     },
-     {
-      "detik": "3-10",
-      "narasi": "February 1959, Dyatlov Pass. In forty-eight seconds of blinding panic, something compelled them to escape.",
-      "teks_layar": "[Top static: by Agung]\n[Foggy Fade-in] 48 SECONDS OF PURE PANIC"
-     },
-     {
-      "detik": "10-18",
-      "narasi": "They didn't use the zipper. They carved through heavy canvas from within, fleeing into a minus-thirty-degree blizzard.",
-      "teks_layar": "[Top static: by Agung]\n[Violent Shake] NO SHOES. NO COATS. -30°C."
-     },
-     {
-      "detik": "18-27",
-      "narasi": "Investigators found no prints of any attacker—only bare, socked footprints sprinting down the frozen slope.",
-      "teks_layar": "[Top static: by Agung]\n[Slow Pulse Zoom] BARE FOOTPRINTS IN THE SNOW"
-     },
-     {
-      "detik": "27-35",
-      "narasi": "Months later, searchers found crushed ribcages, high radiation, and missing facial tissue, with zero external wounds.",
-      "teks_layar": "[Top static: by Agung]\n[High-Contrast Flicker] MASSIVE INTERNAL DAMAGE"
-     },
-     {
-      "detik": "35-42",
-      "narasi": "What was terrifying enough to make freezing in the dark feel like the safer choice? Tell me your theory below.",
-      "teks_layar": "[Top static: by Agung]\n[Subtle Creep Zoom] WHAT WAS OUT THERE?"
-     }
-    ],
-    "cta": "What was terrifying enough to make freezing in the dark feel like the safer choice? Tell me your theory below.",
-    "durasi_detik": 42
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "bonyek": {
    "nama": "Bonyek",
    "divisi": "Shorts & Editor",
    "peran": "Editor video",
    "hasil": {
-    "shot": [
-     {
-      "detik": "0-3",
-      "visual": "Close-up Makro kain tenda terpal tebal yang sobek dari dalam, bergoyang hebat ditiup angin badai salju malam hari dengan tonasi warna biru dingin gelap.",
-      "teks": "SLASHED FROM INSIDE",
-      "animasi_teks": "Glitch Snap (Durasi masuk: 0.3s, Durasi keluar: 0.2s)",
-      "transisi": "Flash Cut (0.1s)",
-      "sfx": "SFX Sobekan Kain Kencang (Fabric Tear) + Desir Angin Badai Tajam"
-     },
-     {
-      "detik": "3-10",
-      "visual": "Foto arsip vintage tahun 1959 pegunungan Dyatlov Pass dilapis efek partikel salju tebal dan efek film grain tua.",
-      "teks": "48 SECONDS OF PURE PANIC",
-      "animasi_teks": "Foggy Fade-in (Durasi masuk: 0.8s, Durasi keluar: 0.5s)",
-      "transisi": "Wipe Left dengan Motion Blur (0.3s)",
-      "sfx": "SFX Detak Jantung Cepat (Heartbeat) + Suara Angin Malam Gunung"
-     },
-     {
-      "detik": "10-18",
-      "visual": "POV kamera berlari kencang di tengah badai salju gelap, senter bergoyang liar memperlihatkan jejak di salju tebal.",
-      "teks": "NO SHOES. NO COATS. -30°C.",
-      "animasi_teks": "Violent Shake & Typewriter (Durasi: 0.5s per baris)",
-      "transisi": "Glitch Dissolve (0.2s)",
-      "sfx": "SFX Napas Terengah-engah di Udara Dingin + Derak Salju Terinjak"
-     },
-     {
-      "detik": "18-27",
-      "visual": "B-roll top-down (sudut pandang atas) memperlihatkan deretan jejak kaki bertelanjang/kaos kaki di atas permukaan es menuju kegelapan.",
-      "teks": "BARE FOOTPRINTS IN THE SNOW",
-      "animasi_teks": "Slow Pulse Zoom (Durasi loop: 1.0s)",
-      "transisi": "Zoom In Push (0.4s)",
-      "sfx": "SFX Drone Ambient Horror Nada Rendah + Siulan Angin Misterius"
-     },
-     {
-      "detik": "27-35",
-      "visual": "Montase foto dokumen forensik retro dengan hamparan garis pemindai radiasi dan efek warna merah kontras tinggi.",
-      "teks": "MASSIVE INTERNAL DAMAGE",
-      "animasi_teks": "High-Contrast Flicker (Durasi siklus glitch: 0.4s)",
-      "transisi": "Camera Shutter Flash (0.2s)",
-      "sfx": "SFX Geiger Counter Ticking Cepat + Metallic Riser Impact"
-     },
-     {
-      "detik": "35-42",
-      "visual": "Wide shot tenda sendirian di tengah padang es gelap di bawah langit aurora es yang mencekam, kamera perlahan creep zoom out.",
-      "teks": "WHAT WAS OUT THERE?",
-      "animasi_teks": "Subtle Creep Zoom & Glow Fade (Durasi masuk: 0.6s)",
-      "transisi": "Fade to Black (1.0s)",
-      "sfx": "SFX Sub-Bass Drop Dalam + Gema Angin Menghilang (Fade Out)"
-     }
-    ],
-    "musik": "Dark Ominous Horror Ambient Synth, 80 BPM, volume -14dB, intensitas naik pada detik ke-27, fade out pada detik ke-42",
-    "safe_area": "Format Vertikal 9:16 (1080x1920), area teks utama berada di 20% - 80% tinggi layar agar tidak tertutup UI platform",
-    "by_agung": "Posisi tulisan kecil 'by Agung' berada di bagian paling atas tengah frame (Y: 5%, X: 50%), font sans-serif 12pt warna putih transparansi 50%, bersifat statis sepanjang video"
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   },
   "botak": {
    "nama": "Botak",
@@ -140,9 +38,9 @@
    "peran": "Riset produk",
    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    "gagal": "batas waktu shift tercapai, agent ini dilewati"
    },
-   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   "error": "batas waktu shift tercapai, agent ini dilewati"
   },
   "mahim": {
    "nama": "Mahim",
@@ -158,18 +56,18 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    "gagal": "batas waktu shift tercapai, agent ini dilewati"
    },
-   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   "error": "batas waktu shift tercapai, agent ini dilewati"
   }
  },
  "log": [
-  "Gendol trend hunter selesai",
-  "Paero naskah selesai",
-  "Bonyek editor video selesai",
-  "Botak gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Gendol gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Paero gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Bonyek gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+  "Botak gagal: batas waktu shift tercapai, agent ini dilewati",
   "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
-  "Rahma gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+  "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
  ],
- "error": "3 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+ "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
 }
