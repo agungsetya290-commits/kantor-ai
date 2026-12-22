@@ -1,5 +1,78 @@
 [
  {
+  "tanggal": "2026-12-22",
+  "jam": "07:00 WIB",
+  "status": "gagal",
+  "model": "gemini-3.8-flash",
+  "agents": {
+   "gendol": {
+    "nama": "Gendol",
+    "divisi": "Shorts & Editor",
+    "peran": "Trend hunter",
+    "catatan": "12 judul terbaca dari RSS",
+    "hasil": {
+     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    },
+    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   },
+   "paero": {
+    "nama": "Paero",
+    "divisi": "Shorts & Editor",
+    "peran": "Naskah",
+    "hasil": {
+     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    },
+    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   },
+   "bonyek": {
+    "nama": "Bonyek",
+    "divisi": "Shorts & Editor",
+    "peran": "Editor video",
+    "hasil": {
+     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    },
+    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   },
+   "botak": {
+    "nama": "Botak",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Riset produk",
+    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
+    "hasil": {
+     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    },
+    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   },
+   "mahim": {
+    "nama": "Mahim",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Caption",
+    "hasil": {
+     "gagal": "bahan dari agent sebelumnya kosong, agent ini dilewati"
+    },
+    "error": "bahan dari agent sebelumnya kosong, agent ini dilewati"
+   },
+   "rahma": {
+    "nama": "Rahma",
+    "divisi": "Sekretariat",
+    "peran": "Sekretaris CEO",
+    "hasil": {
+     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    },
+    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   }
+  },
+  "log": [
+   "Gendol gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+   "Paero gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+   "Bonyek gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+   "Botak gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+   "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
+   "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+  ],
+  "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+ },
+ {
   "tanggal": "2026-12-21",
   "jam": "23:00 WIB",
   "status": "sebagian",
@@ -1661,275 +1734,5 @@
    "Rahma sekretaris ceo selesai"
   ],
   "error": null
- },
- {
-  "tanggal": "2026-12-15",
-  "jam": "15:00 WIB",
-  "status": "sebagian",
-  "model": "gemini-3.6-flash",
-  "agents": {
-   "gendol": {
-    "nama": "Gendol",
-    "divisi": "Shorts & Editor",
-    "peran": "Trend hunter",
-    "catatan": "12 judul terbaca dari RSS",
-    "hasil": {
-     "ide": [
-      {
-       "judul_kerja": "Micro-Horror Drama: The Apartment Above Room 404",
-       "sudut": "Format microdrama 60 detik seram bertema serial mini tanpa wajah, dipadukan dengan narasi bahasa Inggris yang mencekam, visual POV cinematic ruangan gelap, dan sound design ambient.",
-       "kenapa_nonton": "Memanfaatkan tren besar 'microdrama' di YouTube Shorts; format cerita pendek berantai dengan cliffhanger kuat sangat ampuh mengikat retensi penonton global.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "Korean Dark Folklore: The Phantom of Han River",
-       "sudut": "Menceritakan sejarah mitos dan cerita horor lokal Korea secara ringkas menggunakan arsip visual moody, sinematik udara 9:16, ambience mistis, dan voiceover bahasa Inggris berpola misteri.",
-       "kenapa_nonton": "Mengambil momentum meledaknya tren konten YouTube Korea di tingkat global, memadukan ketertarikan publik pada budaya Korea dengan genre horor atmosferik.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "1988 Analog Horror: The Midnight Radio Signal",
-       "sudut": "Simulasi rekaman sinyal radio darurat fiktif dari tahun 1980-an yang diiringi ambience suara hujan deras (ASMR) dan visual radio tua menyala di ruangan gelap tanpa memperlihatkan wajah.",
-       "kenapa_nonton": "Menggabungkan niche horor analog dan pencinta ambience hujan; menciptakan pengalaman imersif yang disukai audiens luar negeri untuk didengarkan pakai earphone.",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "paero": {
-    "nama": "Paero",
-    "divisi": "Shorts & Editor",
-    "peran": "Naskah",
-    "hasil": {
-     "hook": "Never answer the footsteps coming from an empty floor.",
-     "naskah": [
-      {
-       "detik": "0-3",
-       "narasi": "Never answer the footsteps coming from an empty floor.",
-       "teks_layar": "[Top: by Agung] [Animasi: Glitch Shake Text] DO NOT ANSWER THE FOOTSTEPS"
-      },
-      {
-       "detik": "3-9",
-       "narasi": "I live in Apartment 404, on the top floor of this old building.",
-       "teks_layar": "[Top: by Agung] [Animasi: Typewriter Effect] Apartment 404 - Top Floor"
-      },
-      {
-       "detik": "9-17",
-       "narasi": "Every single night at 3:03 AM, heavy pacing footsteps echo directly above my ceiling.",
-       "teks_layar": "[Top: by Agung] [Animasi: Pulse Red Glow] 03:03 AM... Heavy footsteps above"
-      },
-      {
-       "detik": "17-25",
-       "narasi": "I finally complained to the landlord today. He went pale and said, 'Son, Room 504 was demolished twenty years ago.'",
-       "teks_layar": "[Top: by Agung] [Animasi: Zoom In Drop Shadow] 'Room 504 was demolished 20 years ago...'"
-      },
-      {
-       "detik": "25-33",
-       "narasi": "Just now, the footsteps stopped. Dark liquid started dripping onto my bed from the ceiling...",
-       "teks_layar": "[Top: by Agung] [Animasi: Blur Fade In] Dark liquid dripping..."
-      },
-      {
-       "detik": "33-40",
-       "narasi": "...and a slow, heavy knock just came from INSIDE my closet.",
-       "teks_layar": "[Top: by Agung] [Animasi: Fast Kinetic Flash] *KNOCK KNOCK* FROM INSIDE THE CLOSET"
-      }
-     ],
-     "cta": "If you heard that knock inside your room right now, would you open the door?",
-     "durasi_detik": 40
-    }
-   },
-   "bonyek": {
-    "nama": "Bonyek",
-    "divisi": "Shorts & Editor",
-    "peran": "Editor video",
-    "hasil": {
-     "by_agung": "Posisi teratas (Top-Center), ukuran font 12pt, opacity 75%, statis di semua shot",
-     "safe_area": "Format Vertikal 9:16 (Margin atas 150px, bawah 200px, kiri-kanan 50px)",
-     "musik": "Dark Ambient Horror Drone & Distorted Synth Pulse (Volume -18dB, pitch mendalam menjelang akhir)",
-     "shot": [
-      {
-       "detik": "0-3",
-       "visual": "Close-up lorong apartemen tua yang gelap dengan pencahayaan merah remang dan efek flickering light.",
-       "teks": "DO NOT ANSWER THE FOOTSTEPS",
-       "animasi_teks": "Glitch Shake Text (Durasi: 0.5s di awal, berulang setiap 1s)",
-       "transisi": "Fade to Black (Durasi: 0.3s)",
-       "sfx": "Loud Static Glitch + Low Frequency Bass Drop"
-      },
-      {
-       "detik": "3-9",
-       "visual": "Medium shot sudut ruangan Kamar 404 yang lembap, kamera perlahan slow zoom-in ke arah langit-langit.",
-       "teks": "Apartment 404 - Top Floor",
-       "animasi_teks": "Typewriter Effect (Durasi: 1.5s)",
-       "transisi": "Whip Pan Left (Durasi: 0.4s)",
-       "sfx": "Creaky Wooden Floor + Typing SFX"
-      },
-      {
-       "detik": "9-17",
-       "visual": "Jam digital meja menunjukkan angka 03:03 AM menyala merah, diselingi bayangan langkah kaki menekan plafon.",
-       "teks": "03:03 AM... Heavy footsteps above",
-       "animasi_teks": "Pulse Red Glow (Durasi: 2.0s pulse berkelanjutan)",
-       "transisi": "Zoom In Fast (Durasi: 0.3s)",
-       "sfx": "Heavy Footsteps Walking on Ceiling + Clock Ticking"
-      },
-      {
-       "detik": "17-25",
-       "visual": "Wajah pria tua (landlord) berwajah pucat dengan ekspresi ketakutan di depan pintu kayu tua.",
-       "teks": "'Room 504 was demolished 20 years ago...'",
-       "animasi_teks": "Zoom In Drop Shadow (Durasi: 1.0s)",
-       "transisi": "Hard Cut (Durasi: 0s)",
-       "sfx": "Slow Heartbeat + Dramatic Horror Riser"
-      },
-      {
-       "detik": "25-33",
-       "visual": "Macro shot tetesan cairan hitam kental jatuh berulang kali menetes ke atas seprai kamar tidur (slow motion).",
-       "teks": "Dark liquid dripping...",
-       "animasi_teks": "Blur Fade In (Durasi: 0.8s)",
-       "transisi": "Cross Dissolve (Durasi: 0.5s)",
-       "sfx": "Echoing Liquid Drip Sound + Sub-bass Silence"
-      },
-      {
-       "detik": "33-40",
-       "visual": "Kamera mengarah ke pintu lemari pakaian yang tertutup rapat di sudut kamar gelap, pintu sedikit bergetar.",
-       "teks": "*KNOCK KNOCK* FROM INSIDE THE CLOSET",
-       "animasi_teks": "Fast Kinetic Flash (Durasi: 0.3s per ketukan)",
-       "transisi": "Flash Cut to Black (Durasi: 0.2s)",
-       "sfx": "Loud Heavy Wood Knocking (3x) + Terrifying Screamer Stinger"
-      }
-     ]
-    }
-   },
-   "botak": {
-    "nama": "Botak",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Riset produk",
-    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
-    "hasil": {
-     "ide": [
-      {
-       "topik": "Kelancaran Navigasi Peta Visual dan Aplikasi Pemutar Musik Saat Perjalanan",
-       "masalah_penonton": "HP sering terasa lambat atau jeda saat membuka aplikasi peta petunjuk jalan bersamaan dengan streaming lagu di perjalanan.",
-       "produk": "iPhone 13 second 128GB / 512GB",
-       "hook": "Masih suka nyasar cuma gara-gara HP kamu nge-lag pas navigasi peta lagi krusial di jalan?",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Kepraktisan Pengisian Daya Tanpa Kabel untuk Aktivitas Dokumentasi Luar Ruangan",
-       "masalah_penonton": "Kabel pengisi daya sering tersangkut di tali tas atau pakaian saat harus merekam momen sambil mencharge HP.",
-       "produk": "Power bank RAPAtech Origin ON 10.000/5.000mAh wireless",
-       "hook": "Capek kan, kabel pengisi daya selalu nyangkut di strap tas tiap kali mau rekam video sambil ngecas?",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Kenyamanan Area Kerja Visual untuk Editing Foto Ringan dan Membaca Dokumen Panjang",
-       "masalah_penonton": "Mata cepat lelah dan area pandang terbatas saat harus memeriksa dokumen PDF berhalaman banyak di layar smartphone.",
-       "produk": "Tablet Infinix Pad 12 Pro",
-       "hook": "Mata makin pegal gara-gara maksa baca file dokumen tebal cuma lewat layar HP yang serba sempit?",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Pendamping Audio Suara Nyaring untuk Ruang Dapur Saat Beraktivitas Memasak",
-       "masalah_penonton": "Suara keluaran dari speaker bawaan smartphone kalah nyaring dari bisingnya aktivitas memasak atau peralatan dapur.",
-       "produk": "Speaker Bluetooth portable GOOJODOQ dengan radio FM",
-       "hook": "Lagi seru dengar musik sambil masak, tapi suaranya malah ketutupan bisingnya kompor dan penggorengan?",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Kepraktisan Manajemen Kabel Tarik Otomatis untuk Kerapian Isi Tas Kerja",
-       "masalah_penonton": "Kabel charger panjang sering melilit barang lain dan bikin isi tas kerja kelihatan berantakan.",
-       "produk": "Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17",
-       "hook": "Bosan tiap butuh casan harus ribet ngurai kabel berbelit yang bikin tas kamu makin berantakan?",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "mahim": {
-    "nama": "Mahim",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Caption",
-    "hasil": {
-     "paket": [
-      {
-       "topik": "Kelancaran Navigasi Peta Visual dan Aplikasi Pemutar Musik Saat Perjalanan",
-       "produk": "iPhone 13 second 128GB / 512GB",
-       "tiktok": "Masih suka nyasar cuma gara-gara HP kamu nge-lag pas navigasi peta lagi krusial di jalan? Menjalankan aplikasi pemutar lagu bersamaan dengan peta bisa diproses dengan perangkat iPhone 13 second 128GB / 512GB. Catatan: ini merupakan produk second/bekas. Temukan produknya di keranjang kuning!",
-       "threads": "Momen krusial di jalan malah terganggu gara-gara navigasi peta sering lambat saat diselingi pemutar musik. Penggunaan perangkat seperti iPhone 13 second 128GB / 512GB bisa membantu menjalankan aplikasi tersebut secara beriringan. Produk ini berstatus second/bekas. (link afiliasi)",
-       "facebook": "Pernah mengalami hambatan navigasi akibat aplikasi peta terhenti saat memutar musik di tengah perjalanan? Kendala ini kerap terjadi saat perangkat bekerja ekstra menjalankan aplikasi secara bersamaan. Opsi perangkat seperti iPhone 13 second 128GB / 512GB hadir untuk mendukung kebutuhan harian Anda. Harap diperhatikan bahwa unit yang ditawarkan berstatus second atau bekas. Informasi lengkap tersedia pada tautan.",
-       "hashtag": [
-        "#iPhone13Second",
-        "#NavigasiPeta",
-        "#PetaDanMusik"
-       ]
-      },
-      {
-       "topik": "Kepraktisan Pengisian Daya Tanpa Kabel untuk Aktivitas Dokumentasi Luar Ruangan",
-       "produk": "Power bank RAPAtech Origin ON 10.000/5.000mAh wireless",
-       "tiktok": "Capek kan, kabel pengisi daya selalu nyangkut di strap tas tiap kali mau rekam video sambil ngecas? Power bank RAPAtech Origin ON 10.000/5.000mAh wireless hadir sebagai solusi isi daya tanpa kabel yang ringkas. Klik keranjang kuning sekarang!",
-       "threads": "Sering merasa riweh saat merekam video di luar ruangan karena kabel daya tersangkut di mana-mana? Pengisian daya nirkabel menggunakan Power bank RAPAtech Origin ON 10.000/5.000mAh wireless membantu menjaga pergerakan tetap leluasa tanpa gangguan kabel. (link afiliasi)",
-       "facebook": "Proses dokumentasi luar ruangan sering terganggu oleh kabel charger yang tersangkut pada pakaian atau tali tas saat merekam momen. Untuk mendukung kepraktisan pengisian daya saat beraktivitas outdoor, Power bank RAPAtech Origin ON 10.000/5.000mAh wireless menyediakan fitur wireless pengisian daya tanpa kabel. Simak detail produknya pada link berikut.",
-       "hashtag": [
-        "#PowerBankWireless",
-        "#RAPAtech",
-        "#PengisiDayaTanpaKabel"
-       ]
-      },
-      {
-       "topik": "Kenyamanan Area Kerja Visual untuk Editing Foto Ringan dan Membaca Dokumen Panjang",
-       "produk": "Tablet Infinix Pad 12 Pro",
-       "tiktok": "Mata makin pegal gara-gara maksa baca file dokumen tebal cuma lewat layar HP yang serba sempit? Saatnya beralih ke layar yang lebih luas dengan Tablet Infinix Pad 12 Pro untuk kenyamanan membaca berkas dan edit foto ringan. Cek keranjang kuning sekarang!",
-       "threads": "Membaca berkas panjang di layar smartphone yang terbatas kerap membuat mata lekas lelah. Menambah luas area pandang visual menggunakan Tablet Infinix Pad 12 Pro memberikan ruang lebih nyaman untuk membaca dokumen maupun kebutuhan editing foto ringan. (link afiliasi)",
-       "facebook": "Membuka dan memeriksa berkas PDF berhalaman banyak di layar ponsel sering kali membatasi jarak pandang dan membuat mata cepat lelah. Menjawab kebutuhan area kerja visual yang lebih lega, Tablet Infinix Pad 12 Pro menawarkan ruang layar yang memadai untuk membaca dokumen tebal dan melakukan editing foto ringan. Detail lengkap dapat dilihat melalui tautan.",
-       "hashtag": [
-        "#InfinixPad12Pro",
-        "#TabletKerja",
-        "#LayarLega"
-       ]
-      },
-      {
-       "topik": "Pendamping Audio Suara Nyaring untuk Ruang Dapur Saat Beraktivitas Memasak",
-       "produk": "Speaker Bluetooth portable GOOJODOQ dengan radio FM",
-       "tiktok": "Lagi seru dengar musik sambil masak, tapi suaranya malah ketutupan bisingnya kompor dan penggorengan? Speaker Bluetooth portable GOOJODOQ dengan radio FM siap jadi pendamping audio dapur kamu. Yuk, checkout di keranjang kuning!",
-       "threads": "Suara ketukan wajan dan minyak goreng kadang membuat audio bawaan ponsel tidak terdengar di dapur. Speaker Bluetooth portable GOOJODOQ dengan radio FM hadir sebagai opsi pendamping audio yang praktis saat memasak, dilengkapi juga dengan pilihan siaran radio FM. (link afiliasi)",
-       "facebook": "Aktivitas memasak kerap diiringi kebisingan dari kompor dan peralatan dapur yang mengalahkan suara dari speaker bawaan smartphone. Penggunaan Speaker Bluetooth portable GOOJODOQ dengan radio FM membantu menghadirkan suara musik atau siaran radio FM yang lebih nyaring di area dapur Anda. Informasi lengkap tersedia di link.",
-       "hashtag": [
-        "#GOOJODOQ",
-        "#SpeakerBluetooth",
-        "#SpeakerPortable"
-       ]
-      },
-      {
-       "topik": "Kepraktisan Manajemen Kabel Tarik Otomatis untuk Kerapian Isi Tas Kerja",
-       "produk": "Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17",
-       "tiktok": "Bosan tiap butuh casan harus ribet ngurai kabel berbelit yang bikin tas kamu makin berantakan? Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17 bikin penyimpanan kabel jadi rapi seketika. Beli di keranjang kuning sekarang!",
-       "threads": "Kerapian isi tas sering kali berantakan akibat kabel charger panjang yang melilit barang-barang lain. Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17 membantu menjaga kerapian tas dengan mekanisme kabel tarik Type-C yang praktis. (link afiliasi)",
-       "facebook": "Membawa kabel charger panjang di dalam tas kerja sering kali menimbulkan masalah kabel berbelit dengan peralatan kerja lainnya. Charger RAPAtech Power Loop GaN 45W kabel Type-C tarik untuk iPhone 17 dirancang untuk mengatasi masalah kerapian tersebut melalui fitur kabel tarik Type-C yang mudah disimpan. Kunjungi tautan untuk info selengkapnya.",
-       "hashtag": [
-        "#RAPAtechPowerLoop",
-        "#ChargerKabelTarik",
-        "#AksesoriCharger"
-       ]
-      }
-     ]
-    }
-   },
-   "rahma": {
-    "nama": "Rahma",
-    "divisi": "Sekretariat",
-    "peran": "Sekretaris CEO",
-    "hasil": {
-     "gagal": "batas waktu shift tercapai, agent ini dilewati"
-    },
-    "error": "batas waktu shift tercapai, agent ini dilewati"
-   }
-  },
-  "log": [
-   "Gendol trend hunter selesai",
-   "Paero naskah selesai",
-   "Bonyek editor video selesai",
-   "Botak riset produk selesai",
-   "Mahim caption selesai",
-   "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
-  ],
-  "error": "1 agent gagal: batas waktu shift tercapai, agent ini dilewati"
  }
 ]
