@@ -1,6 +1,6 @@
 {
  "tanggal": "2026-12-22",
- "jam": "11:00 WIB",
+ "jam": "15:00 WIB",
  "status": "sebagian",
  "model": "gemini-3.8-flash",
  "agents": {
@@ -10,18 +10,69 @@
    "peran": "Trend hunter",
    "catatan": "12 judul terbaca dari RSS",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
-   },
-   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    "ide": [
+     {
+      "judul_kerja": "The 48-Second Escape: Dyatlov's Cut Tent",
+      "sudut": "Format microdrama episodik kilat yang merekonstruksi 48 detik kepanikan para pendaki merobek tenda dari dalam, diiringi soundscape ambient badai salju Ural dan arsip foto hitam-putih tanpa wajah manusia secara jelas.",
+      "kenapa_nonton": "Menunggangi tren format microdrama di YouTube Shorts untuk memicu retensi maksimal lewat pacing ketat, misteri sejarah tak terpecahkan, dan atmosfer dingin yang mencekam.",
+      "sumber": "berita"
+     },
+     {
+      "judul_kerja": "1951: The Night a Whole French Village Went Mad",
+      "sudut": "Kisah horor sejarah tentang histeria massal Pont-Saint-Esprit akibat keracunan ergot; disajikan lewat narasi bahasa Inggris bergaya dokumenter radio jadul berlatar ambient dengung statik dan sketsa ilustrasi vintage.",
+      "kenapa_nonton": "Mengangkat fenomena ketakutan kolektif yang relevan dengan tren konten berbasis dinamika komunitas, menyajikan fakta sejarah aneh yang membuat audiens luar negeri penasaran mencari tahu kelanjutannya.",
+      "sumber": "berita"
+     },
+     {
+      "judul_kerja": "Forest Service Log: Mile 42 Abandoned Cabin",
+      "sudut": "Eksperimen analog horror fiktif berupa transmisi radio ranger hutan tahun 1974 yang sunyi, diselimuti ambient suara angin hutan cemara berkabut tebal dan detak meteran Geiger lambat tanpa pernah menampakkan sosok monster.",
+      "kenapa_nonton": "Penonton global menyukai horor psikologis 'liminal space' dan audio ambience imersif yang membiarkan imajinasi mereka menciptakan wujud teror sendiri di kolom komentar.",
+      "sumber": "lab"
+     }
+    ]
+   }
   },
   "paero": {
    "nama": "Paero",
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-   },
-   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    "hook": "Why did nine seasoned hikers slash open their own tent from the inside, just to freeze to death?",
+    "naskah": [
+     {
+      "detik": "0-3",
+      "narasi": "Why did nine seasoned hikers slash open their own tent from the inside, just to freeze to death?",
+      "teks_layar": "[Top static: by Agung]\n[Glitch Snap] SLASHED FROM INSIDE"
+     },
+     {
+      "detik": "3-10",
+      "narasi": "February 1959, Dyatlov Pass. In forty-eight seconds of blinding panic, something compelled them to escape.",
+      "teks_layar": "[Top static: by Agung]\n[Foggy Fade-in] 48 SECONDS OF PURE PANIC"
+     },
+     {
+      "detik": "10-18",
+      "narasi": "They didn't use the zipper. They carved through heavy canvas from within, fleeing into a minus-thirty-degree blizzard.",
+      "teks_layar": "[Top static: by Agung]\n[Violent Shake] NO SHOES. NO COATS. -30°C."
+     },
+     {
+      "detik": "18-27",
+      "narasi": "Investigators found no prints of any attacker—only bare, socked footprints sprinting down the frozen slope.",
+      "teks_layar": "[Top static: by Agung]\n[Slow Pulse Zoom] BARE FOOTPRINTS IN THE SNOW"
+     },
+     {
+      "detik": "27-35",
+      "narasi": "Months later, searchers found crushed ribcages, high radiation, and missing facial tissue, with zero external wounds.",
+      "teks_layar": "[Top static: by Agung]\n[High-Contrast Flicker] MASSIVE INTERNAL DAMAGE"
+     },
+     {
+      "detik": "35-42",
+      "narasi": "What was terrifying enough to make freezing in the dark feel like the safer choice? Tell me your theory below.",
+      "teks_layar": "[Top static: by Agung]\n[Subtle Creep Zoom] WHAT WAS OUT THERE?"
+     }
+    ],
+    "cta": "What was terrifying enough to make freezing in the dark feel like the safer choice? Tell me your theory below.",
+    "durasi_detik": 42
+   }
   },
   "bonyek": {
    "nama": "Bonyek",
@@ -30,41 +81,57 @@
    "hasil": {
     "shot": [
      {
-      "detik": "00:00 - 00:03",
-      "visual": "Close-up ekspresi kaget/penasaran menghadap kamera, zoom-in cepat (punch in)",
-      "teks": "STOP SCROLLING! 🚨",
-      "animasi_teks": "Bounce In (0.4s) + Glitch Effect",
-      "transisi": "Cut langsung / Zoom In",
-      "sfx": "Whoosh impact + Vine boom"
+      "detik": "0-3",
+      "visual": "Close-up Makro kain tenda terpal tebal yang sobek dari dalam, bergoyang hebat ditiup angin badai salju malam hari dengan tonasi warna biru dingin gelap.",
+      "teks": "SLASHED FROM INSIDE",
+      "animasi_teks": "Glitch Snap (Durasi masuk: 0.3s, Durasi keluar: 0.2s)",
+      "transisi": "Flash Cut (0.1s)",
+      "sfx": "SFX Sobekan Kain Kencang (Fabric Tear) + Desir Angin Badai Tajam"
      },
      {
-      "detik": "00:03 - 00:07",
-      "visual": "B-roll screen recording masalah umum / footage B-roll relevan dengan overlay filter noise tipis",
-      "teks": "Pernah ngalamin masalah ini?",
-      "animasi_teks": "Typewriter (0.8s) + Text Tracking expand",
-      "transisi": "Whip Pan ke kanan",
-      "sfx": "Keyboard click + Fast swoosh"
+      "detik": "3-10",
+      "visual": "Foto arsip vintage tahun 1959 pegunungan Dyatlov Pass dilapis efek partikel salju tebal dan efek film grain tua.",
+      "teks": "48 SECONDS OF PURE PANIC",
+      "animasi_teks": "Foggy Fade-in (Durasi masuk: 0.8s, Durasi keluar: 0.5s)",
+      "transisi": "Wipe Left dengan Motion Blur (0.3s)",
+      "sfx": "SFX Detak Jantung Cepat (Heartbeat) + Suara Angin Malam Gunung"
      },
      {
-      "detik": "00:07 - 00:11",
-      "visual": "Screen showcase solusi praktis, highlight bagian penting dengan kotak merah bercahaya",
-      "teks": "Pakai trik rahasia ini!",
-      "animasi_teks": "Slide Up (0.5s) + Pop Up Glow",
-      "transisi": "Flash White / Light Leak",
-      "sfx": "Ding / Bell success chime"
+      "detik": "10-18",
+      "visual": "POV kamera berlari kencang di tengah badai salju gelap, senter bergoyang liar memperlihatkan jejak di salju tebal.",
+      "teks": "NO SHOES. NO COATS. -30°C.",
+      "animasi_teks": "Violent Shake & Typewriter (Durasi: 0.5s per baris)",
+      "transisi": "Glitch Dissolve (0.2s)",
+      "sfx": "SFX Napas Terengah-engah di Udara Dingin + Derak Salju Terinjak"
      },
      {
-      "detik": "00:11 - 00:15",
-      "visual": "Talent kembali ke kamera, tersenyum sambil menunjuk ke arah tombol follow/like di layar",
-      "teks": "Simpan & coba sekarang juga! 💡",
-      "animasi_teks": "Wave Jump (0.6s) + Pulse Loop",
-      "transisi": "Fade to Black (0.3s)",
-      "sfx": "Pop sound + Smooth risers to cut"
+      "detik": "18-27",
+      "visual": "B-roll top-down (sudut pandang atas) memperlihatkan deretan jejak kaki bertelanjang/kaos kaki di atas permukaan es menuju kegelapan.",
+      "teks": "BARE FOOTPRINTS IN THE SNOW",
+      "animasi_teks": "Slow Pulse Zoom (Durasi loop: 1.0s)",
+      "transisi": "Zoom In Push (0.4s)",
+      "sfx": "SFX Drone Ambient Horror Nada Rendah + Siulan Angin Misterius"
+     },
+     {
+      "detik": "27-35",
+      "visual": "Montase foto dokumen forensik retro dengan hamparan garis pemindai radiasi dan efek warna merah kontras tinggi.",
+      "teks": "MASSIVE INTERNAL DAMAGE",
+      "animasi_teks": "High-Contrast Flicker (Durasi siklus glitch: 0.4s)",
+      "transisi": "Camera Shutter Flash (0.2s)",
+      "sfx": "SFX Geiger Counter Ticking Cepat + Metallic Riser Impact"
+     },
+     {
+      "detik": "35-42",
+      "visual": "Wide shot tenda sendirian di tengah padang es gelap di bawah langit aurora es yang mencekam, kamera perlahan creep zoom out.",
+      "teks": "WHAT WAS OUT THERE?",
+      "animasi_teks": "Subtle Creep Zoom & Glow Fade (Durasi masuk: 0.6s)",
+      "transisi": "Fade to Black (1.0s)",
+      "sfx": "SFX Sub-Bass Drop Dalam + Gema Angin Menghilang (Fade Out)"
      }
     ],
-    "musik": "Upbeat Lo-fi Hip-Hop / Trending Phonk (BPM 120, Volume 18% ducking otomatis saat ada voice-over)",
-    "safe_area": "Format 9:16 (Toleransi 150px dari atas, 250px dari bawah agar aman dari UI TikTok/Reels)",
-    "by_agung": "Posisi Top Center (margin 60px dari batas atas frame), Font Montserrat Semi-Bold 14pt, Opacity 65%, Static tanpa animasi"
+    "musik": "Dark Ominous Horror Ambient Synth, 80 BPM, volume -14dB, intensitas naik pada detik ke-27, fade out pada detik ke-42",
+    "safe_area": "Format Vertikal 9:16 (1080x1920), area teks utama berada di 20% - 80% tinggi layar agar tidak tertutup UI platform",
+    "by_agung": "Posisi tulisan kecil 'by Agung' berada di bagian paling atas tengah frame (Y: 5%, X: 50%), font sans-serif 12pt warna putih transparansi 50%, bersifat statis sepanjang video"
    }
   },
   "botak": {
@@ -73,120 +140,36 @@
    "peran": "Riset produk",
    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
    "hasil": {
-    "ide": [
-     {
-      "topik": "Kesiapan darurat ban kempis dan aki drop saat perjalanan malam sepi",
-      "masalah_penonton": "Kepanikan pengemudi ketika mendadak mengalami ban kempis atau mesin mogok di area tanpa bengkel terdekat.",
-      "produk": "USEMO CI30 jump starter dan pompa ban 12000mAh",
-      "hook": "Nggak perlu nunggu bantuan derek berjam-jam cuma gara-gara ban mendadak kempes tengah malam.",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Paket proteksi bodi dan layar responsif langsung pakai sejak unboxing",
-      "masalah_penonton": "Kekhawatiran layar berkurang responsivitasnya dan bodi lecet akibat salah pilih perlengkapan awal HP baru.",
-      "produk": "Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro",
-      "hook": "Banyak yang takut layar jadi lemot gara-gara tempered glass sembarangan, padahal solusinya ada di satu paket ini.",
-      "sumber": "berita"
-     },
-     {
-      "topik": "Efisiensi pengisian daya cepat berteknologi GaN yang tetap dingin di seri iPhone lama",
-      "masalah_penonton": "Kekhawatiran charger non-original bikin suhu perangkat meningkat drastis saat mengejar waktu cas singkat.",
-      "produk": "Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14",
-      "hook": "Masih pakai iPhone port Lightning tapi mau ngecas secepat seri baru tanpa bikin bodi panas?",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Kemudahan mengambil sudut pandang tinggi saat solo traveling tanpa bantuan orang lain",
-      "masalah_penonton": "Sulitnya merekam pemandangan luas secara mandiri dengan ketinggian setara pandangan mata tanpa tripod goyah.",
-      "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
-      "hook": "Trik bikin video traveling estetik sendirian tanpa harus minta tolong orang asing buat megangin HP.",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Ketahanan material kabel berdaya tinggi untuk transfer file dan daya laptop tanpa putus",
-      "masalah_penonton": "Kabel bawaan mudah terkelupas di bagian leher konektor saat dipakai kerja berat multi-perangkat.",
-      "produk": "Kabel RAPAtech LINE Flash USB-C ke USB-C 60W/100W/240W",
-      "hook": "Bukan cuma soal daya ratusan watt, ketahanan serat kabel ini bikin kamu berhenti beli kabel berkali-kali.",
-      "sumber": "berita"
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "mahim": {
    "nama": "Mahim",
    "divisi": "Affiliate & Sosmed",
    "peran": "Caption",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    "gagal": "bahan dari agent sebelumnya kosong, agent ini dilewati"
    },
-   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   "error": "bahan dari agent sebelumnya kosong, agent ini dilewati"
   },
   "rahma": {
    "nama": "Rahma",
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Selamat malam Pak Gembi, Rahma izin melaporkan progres tim malam ini. Botak (riset produk) dan Bonyek (editor video) telah selesai mengerjakan tugasnya. Namun, Gendol, Paero, dan Mahim mengalami kegagalan akibat limit dan downtime API (HTTP 429 & 503), sehingga hook Shorts dan caption belum terbuat secara otomatis. Semua draft materi memerlukan review manual dari Bapak sebelum diposting.",
-    "perlu_dicek": [
-     "Hasil riset produk oleh Botak untuk validasi kelayakan promo affiliate",
-     "Hasil editing video oleh Bonyek untuk penyesuaian visual final",
-     "Status limit/kredit API AI terkait kendala HTTP 429 dan 503 pada Gendol, Paero, dan Mahim",
-     "Penyusunan hook Shorts dan caption secara manual/alternatif sebelum posting"
-    ],
-    "antrean": [
-     {
-      "hari": "Hari 1 (Besok)",
-      "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate Lokal)",
-      "isi": "Video review produk hasil riset Botak & editan Bonyek (fokus target prime time istirahat siang audiens Indonesia)",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 1 (Besok)",
-      "jam_wib": "20:00 WIB",
-      "platform": "YouTube Shorts (English / Target US-EU)",
-      "isi": "Shorts video editan Bonyek dengan copy Inggris (sesuai jam pagi/siang waktu US & prime time Eropa)",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "19:15 WIB",
-      "platform": "Instagram Reels / TikTok (Affiliate Lokal)",
-      "isi": "Konten showcase fitur produk hasil kurasi riset Botak (peak hour santai malam audiens Indonesia)",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "23:00 WIB",
-      "platform": "YouTube Shorts (English / Target US)",
-      "isi": "Shorts edukasi/entertainment produk global (prime time sore hari East Coast / siang West Coast US)",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 3",
-      "jam_wib": "12:00 WIB",
-      "platform": "TikTok Affiliate / Shopee Video",
-      "isi": "Video komparasi dan rekomendasi produk untuk spill link affiliate (jam belanja siang Indonesia)",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 3",
-      "jam_wib": "07:00 WIB",
-      "platform": "YouTube Shorts (English / Target US)",
-      "isi": "Shorts edisi penutup batch mingguan berbahasa Inggris (menjangkau prime time malam hari US)",
-      "status": "nunggu persetujuan CEO"
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   }
  },
  "log": [
-  "Gendol gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
-  "Paero gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+  "Gendol trend hunter selesai",
+  "Paero naskah selesai",
   "Bonyek editor video selesai",
-  "Botak riset produk selesai",
-  "Mahim gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-  "Rahma sekretaris ceo selesai"
+  "Botak gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
+  "Rahma gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
  ],
  "error": "3 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
 }
