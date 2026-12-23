@@ -1,6 +1,6 @@
 {
  "tanggal": "2026-12-23",
- "jam": "11:00 WIB",
+ "jam": "15:00 WIB",
  "status": "sebagian",
  "model": "gemini-3.6-flash",
  "agents": {
@@ -10,83 +10,27 @@
    "peran": "Trend hunter",
    "catatan": "12 judul terbaca dari RSS",
    "hasil": {
-    "ide": [
-     {
-      "judul_kerja": "The 3 AM Broadcast Mystery (1984)",
-      "sudut": "Horor microdrama faceless: Narasi bahasa Inggris yang mencekam tentang rekaman radio tua yang menangkap suara dari dimensi lain, dipadukan dengan visual rekaman VHS retro 9:16.",
-      "kenapa_nonton": "Memanfaatkan tren 'microdrama' yang disukai penonton Shorts karena format penceritaan beritme cepat dengan cliffhanger yang bikin penasaran.",
-      "sumber": "berita"
-     },
-     {
-      "judul_kerja": "The Frozen Ghost Ship: HMS Terror",
-      "sudut": "Kisah sejarah singkat beratmosfer: Dokumenter mini 50 detik dengan visual lingkungan kutub yang dingin dan sepi, menarasikan nasib tragis awak kapal yang hilang di es.",
-      "kenapa_nonton": "Cocok dengan tren konsumsi YouTube di TV layar lebar yang menyukai visual sinematik berkualitas tinggi dan topik sejarah misteri monokultur yang luas.",
-      "sumber": "berita"
-     },
-     {
-      "judul_kerja": "POV: Night Shift at a 1920s Haunted Library",
-      "sudut": "Ambience Horor ASMR: Loop visual 9:16 ruangan perpustakaan tua saat hujan badai, disertai narasi bisikan bahasa Inggris tentang entitas yang tidak terlihat.",
-      "kenapa_nonton": "Menggabungkan relaksasi suara latar (ambience) dengan sensasi merinding horor halus yang disukai audiens internasional tanpa perlu tampil wajah di kamera.",
-      "sumber": "lab"
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "paero": {
    "nama": "Paero",
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "In 1984, a radio station picked up a signal that wasn't from Earth.",
-    "naskah": [
-     {
-      "detik": "0-3",
-      "narasi": "In 1984, a local radio station picked up a signal that shouldn't exist.",
-      "teks_layar": "[Atas: by Agung] [Efek Animasi: Glitch Text] 1984: THE LOST SIGNAL"
-     },
-     {
-      "detik": "3-9",
-      "narasi": "At exactly 3:00 AM, the music stopped. It was replaced by distorted static... and a low voice whispering a list of names.",
-      "teks_layar": "[Atas: by Agung] [Efek Animasi: Fade & Flicker] 3:00 AM BROADCAST"
-     },
-     {
-      "detik": "9-16",
-      "narasi": "The night DJ thought it was a prank, until the voice accurately described three tragic accidents that hadn't happened yet.",
-      "teks_layar": "[Atas: by Agung] [Efek Animasi: Typewriter Red] IT KNEW THE FUTURE..."
-     },
-     {
-      "detik": "16-24",
-      "narasi": "When engineers tried to trace the signal, it wasn't coming from any radio tower. The frequency originated from deep underground.",
-      "teks_layar": "[Atas: by Agung] [Efek Animasi: Zoom Pulse] SIGNAL FROM UNDERGROUND"
-     },
-     {
-      "detik": "24-33",
-      "narasi": "The station abruptly cut the feed and locked the tapes in a vault. But urban legends say the broadcast never actually stopped.",
-      "teks_layar": "[Atas: by Agung] [Efek Animasi: VHS Distortion] TAPES LOCKED AWAY"
-     },
-     {
-      "detik": "33-40",
-      "narasi": "If you tune your radio to 104.9 FM at 3 AM tonight, you might still hear static... slowly spelling out your name.",
-      "teks_layar": "[Atas: by Agung] [Efek Animasi: Scary Shake] 104.9 FM AT 3 AM"
-     },
-     {
-      "detik": "40-42",
-      "narasi": "Would you dare to tune in?",
-      "teks_layar": "[Atas: by Agung] [Efek Animasi: Pop-up Neon Glow] WOULD YOU DARE TO LISTEN?"
-     }
-    ],
-    "cta": "Would you dare to tune in at 3 AM? Comment your thoughts below!",
-    "durasi_detik": 42
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "bonyek": {
    "nama": "Bonyek",
    "divisi": "Shorts & Editor",
    "peran": "Editor video",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
    },
-   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "botak": {
    "nama": "Botak",
@@ -96,39 +40,39 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Tampilan estetika casing silikon warna lembut dengan daya rekat magnetis MagSafe untuk kenyamanan genggaman harian",
-      "masalah_penonton": "Bosan dengan warna casing MagSafe yang kaku serta permukaan ponsel yang terasa licin saat dipegang",
-      "produk": "Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max",
-      "hook": "Siapa bilang casing MagSafe magnetis cuma ada warna bening atau hitam polos yang seragam?",
+      "topik": "Meredam kebisingan luar dengan fitur peredam bising aktif pada earbuds nirkabel untuk fokus maksimal",
+      "masalah_penonton": "Terganggu kebisingan suara sekitar saat berusaha fokus mendengarkan audio atau bekerja di area publik",
+      "produk": "Earbuds Anker soundcore R50i NC",
+      "hook": "Suka pusing dengerin audio tapi suara bising di luar tetap tembus pas lagi butuh fokus?",
       "sumber": "lab"
      },
      {
-      "topik": "Penggunaan konsistensi pemrosesan grafis dan optimasi ekosistem aplikasi untuk kelancaran pengerjaan konten visual",
-      "masalah_penonton": "Hasil unggahan video di media sosial sering mengalami penurunan kualitas dan patah-patah",
-      "produk": "iPhone 13 second 128GB-512GB",
-      "hook": "Sering kebingungan kenapa kualitas rekaman video turun drastis begitu selesai diunggah ke media sosial?",
+      "topik": "Solusi praktis pembuatan kopi segar otomatis di area kerja untuk menjaga efisiensi",
+      "masalah_penonton": "Kesulitan menyeduh kopi ala kafe secara cepat tanpa harus meninggalkan meja kerja atau mengotori dapur",
+      "produk": "Mesin kopi AZKO Kris",
+      "hook": "Mau ngopi ala kafe pas lembur tanpa perlu keluar rumah atau bikin meja kerja berantakan?",
       "sumber": "lab"
      },
      {
-      "topik": "Kepraktisan pengisian daya nirkabel langsung menempel di punggung ponsel tanpa kerepotan kabel melilit saat beraktivitas",
-      "masalah_penonton": "Rasa risih harus memegang kabel yang terurai dan berantakan ketika mengisi daya di luar ruangan",
-      "produk": "Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe",
-      "hook": "Capek memegang kabel melilit yang berantakan di tangan tiap kali mau nambah daya HP pas lagi mobilitas?",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Pemanfaatan kapasitas penyimpanan internal ultra besar untuk manajemen file proyek dan aset media berukuran tinggi",
-      "masalah_penonton": "Notifikasi ruang penyimpanan penuh yang terus bermunculan saat menyimpan berkas rekaman dan dokumen kerja",
-      "produk": "Apple iPhone Duo 256GB-2TB",
-      "hook": "Masih sering terganggu notifikasi memori hampir penuh saat harus menyimpan berkas proyek berukuran besar?",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Integrasi kenyamanan layar lebar ekosistem tablet untuk efisiensi pembacaan dokumen dan multitasking fleksibel",
-      "masalah_penonton": "Layar ponsel terlalu sempit untuk memeriksa dokumen kerja panjang dan spreadsheet saat tidak membawa laptop",
-      "produk": "Tablet Infinix XPAD 16GB+1024GB",
-      "hook": "Mata lelah harus koreksi dokumen panjang di layar HP yang sempit pas lagi di luar kantor?",
+      "topik": "Perhitungan kejelasan visual dan sensitivitas layar penuh melalui pelindung anti-reflektif",
+      "masalah_penonton": "Khawatir pemasangan kaca pelindung membuat respons layar menjadi lambat atau memicu pantulan silau",
+      "produk": "Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17",
+      "hook": "Takut pasang pelindung layar malah bikin sentuhan iPhone kamu lemot dan silau kena cahaya?",
       "sumber": "berita"
+     },
+     {
+      "topik": "Efisiensi pengisian daya cepat berteknologi GaN dengan ukuran adapter yang ringkas",
+      "masalah_penonton": "Adapter charger berukuran besar sering menghalangi lubang stopkontak lain di tempat umum atau meja kerja",
+      "produk": "Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone",
+      "hook": "Stopkontak sering penuh gara-gara kepala charger ukuran jumbo yang nutupin colokan sebelah?",
+      "sumber": "lab"
+     },
+     {
+      "topik": "Pengalaman visual interaktif saat pemasangan casing pelindung dengan tekstur lembut",
+      "masalah_penonton": "Merasa bosan dengan casing pelindung biasa yang tidak memiliki efek visual unik saat dipasangkan ke ponsel",
+      "produk": "Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max",
+      "hook": "Bosan sama casing HP biasa yang nggak ada efek visual animasi menarik pas baru dipasang?",
+      "sumber": "lab"
      }
     ]
    }
@@ -138,140 +82,27 @@
    "divisi": "Affiliate & Sosmed",
    "peran": "Caption",
    "hasil": {
-    "paket": [
-     {
-      "topik": "Tampilan estetika casing silikon warna lembut dengan daya rekat magnetis MagSafe untuk kenyamanan genggaman harian",
-      "produk": "Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max",
-      "tiktok": "Siapa bilang casing MagSafe cuma ada warna bening atau hitam polos? Coba tengok Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max ini. Tampilannya estetis dengan daya rekat magnetis MagSafe yang nyaman digenggam harian. Klik keranjang kuning untuk cek varian lengkapnya!",
-      "threads": "Buat yang bosan casing warna kaku, Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max ini bisa jadi pilihan menarik. Warnanya lembut dan ada fitur magnetis MagSafe untuk kenyamanan genggaman. (link afiliasi)",
-      "facebook": "Warna casing MagSafe yang beredar kerap kali terbatas pada warna polos. Casing Arasaka MagSafe silikon warna pastel untuk iPhone 11-18 Pro Max hadir memberikan alternatif tampilan estetis dengan pilihan warna lembut. Dibuat dari bahan silikon yang nyaman untuk genggaman harian serta dilengkapi daya rekat magnetis MagSafe.",
-      "hashtag": [
-       "#CasingSilikon",
-       "#MagSafe",
-       "#iPhoneCase",
-       "#AksesorisHP"
-      ]
-     },
-     {
-      "topik": "Penggunaan konsistensi pemrosesan grafis dan optimasi ekosistem aplikasi untuk kelancaran pengerjaan konten visual",
-      "produk": "iPhone 13 second 128GB-512GB",
-      "tiktok": "Sering pusing lihat kualitas video turun pas diunggah ke medsos? Pengolahan konten visual butuh perangkat yang pas seperti iPhone 13 second 128GB-512GB. Perangkat second ini cocok untuk kelancaran pengerjaan kontenmu. Cek keranjang kuning sekarang!",
-      "threads": "Mau pemrosesan konten visual lebih lancar tanpa drop kualitas pas diunggah? Ada pilihan iPhone 13 second 128GB-512GB. Perangkat bekas ini punya opsi kapasitas penyimpanan dari 128GB sampai 512GB. (link afiliasi)",
-      "facebook": "Unggahan video di media sosial sering kali mengalami penurunan kualitas jika pemrosesan grafis kurang optimal. iPhone 13 second 128GB-512GB bisa menjadi opsi bagi yang membutuhkan kelancaran pengerjaan konten visual dan ekosistem aplikasi. Produk ini ditawarkan sebagai barang second/bekas dengan pilihan kapasitas 128GB hingga 512GB.",
-      "hashtag": [
-       "#iPhone13Second",
-       "#KontenKreator",
-       "#PonselBekas",
-       "#GadgetOpsional"
-      ]
-     },
-     {
-      "topik": "Kepraktisan pengisian daya nirkabel langsung menempel di punggung ponsel tanpa kerepotan kabel melilit saat beraktivitas",
-      "produk": "Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe",
-      "tiktok": "Capek sama kabel melilit tiap kali mau isi daya HP pas lagi di luar? Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe ini praktis menempel di punggung ponsel secara nirkabel. Yuk, klik keranjang kuning buat dapatkan produknya!",
-      "threads": "Ngecas HP tanpa repot kabel berantakan pas mobilitas tinggi? Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe langsung menempel nirkabel di ponsel dengan daya 10.000mAh. (link afiliasi)",
-      "facebook": "Mengisi daya ponsel saat sedang beraktivitas di luar ruangan sering kali terganggu oleh kabel yang melilit. Power bank wireless RAPAtech Origin ON+ 10.000mAh MagSafe memberikan solusi pengisian daya nirkabel yang menempel langsung pada punggung ponsel. Dengan kapasitas 10.000mAh dan dukungan MagSafe, aktivitas harian jadi lebih praktis.",
-      "hashtag": [
-       "#PowerBankWireless",
-       "#RAPAtech",
-       "#MagSafePowerBank",
-       "#AksesorisGadget"
-      ]
-     },
-     {
-      "topik": "Pemanfaatan kapasitas penyimpanan internal ultra besar untuk manajemen file proyek dan aset media berukuran tinggi",
-      "produk": "Apple iPhone Duo 256GB-2TB",
-      "tiktok": "Terganggu notifikasi memori penuh pas simpan berkas proyek besar? Apple iPhone Duo 256GB-2TB siap menampung manajemen file proyek dan aset media berukuran tinggi. Langsung cek opsi kapasitasnya di keranjang kuning ya!",
-      "threads": "Buat yang butuh ruang simpan ekstra besar untuk aset media dan dokumen kerja, Apple iPhone Duo 256GB-2TB menyediakan opsi kapasitas hingga 2TB. (link afiliasi)",
-      "facebook": "Munculnya notifikasi ruang penyimpanan penuh tentu mengganggu efisiensi kerja, terutama saat mengelola file proyek berukuran tinggi. Apple iPhone Duo 256GB-2TB menawarkan pilihan kapasitas penyimpanan internal yang besar mulai dari 256GB hingga 2TB untuk kemudahan manajemen file dan aset media.",
-      "hashtag": [
-       "#AppleiPhoneDuo",
-       "#PenyimpananBesar",
-       "#ManajemenFile",
-       "#SmartphoneProyek"
-      ]
-     },
-     {
-      "topik": "Integrasi kenyamanan layar lebar ekosistem tablet untuk efisiensi pembacaan dokumen dan multitasking fleksibel",
-      "produk": "Tablet Infinix XPAD 16GB+1024GB",
-      "tiktok": "Mata lelah harus periksa dokumen di layar ponsel yang sempit? Tablet Infinix XPAD 16GB+1024GB menghadirkan kenyamanan layar lebar untuk efisiensi pembacaan dokumen dan multitasking fleksibel. Tekan keranjang kuning sekarang!",
-      "threads": "Koreksi dokumen panjang jadi lebih nyaman kalau pakai layar tablet. Tablet Infinix XPAD 16GB+1024GB hadir dengan kapasitas 16GB+1024GB untuk fleksibilitas multitasking harian. (link afiliasi)",
-      "facebook": "Memeriksa spreadsheet atau dokumen kerja yang panjang di layar ponsel memang kurang leluasa. Tablet Infinix XPAD 16GB+1024GB memberikan efisiensi kerja melalui kenyamanan layar lebar ekosistem tablet. Dilengkapi dengan spesifikasi 16GB RAM dan penyimpanan 1024GB, perangkat ini mendukung pembacaan berkas dan multitasking yang fleksibel.",
-      "hashtag": [
-       "#TabletInfinix",
-       "#InfinixXPAD",
-       "#TabletMultitasking",
-       "#LayarLebar"
-      ]
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "rahma": {
    "nama": "Rahma",
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Halo Bos Gembi, berikut laporan malam ini. Pekerjaan Gendol (trend hunter), Paero (naskah), Botak (riset produk), dan Mahim (caption) sudah selesai. Namun, Bonyek mengalami kegagalan pada semua model dengan error terakhir HTTP 429 (Rate Limit pada gemini-3.5-flash). Semua draft posting affiliate dan Shorts sudah disiapkan untuk 3 hari ke depan dan menunggu persetujuan Bos.",
-    "perlu_dicek": [
-     "Kendala Bonyek (HTTP 429 / API Rate Limit)",
-     "Naskah konten dari Paero & tren dari Gendol",
-     "Persetujuan jadwal antrean posting (Affiliate & Shorts)"
-    ],
-    "antrean": [
-     {
-      "hari": "Hari 1",
-      "jam_wib": "07:00 WIB",
-      "platform": "YouTube Shorts / TikTok (Target US/EU)",
-      "isi": "Hook: In 1984, a radio station picked up a signal that wasn't from Earth.",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 1",
-      "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Instagram (Affiliate ID)",
-      "isi": "Tampilan estetika casing silikon warna lembut dengan daya rekat magnetis MagSafe untuk kenyamanan genggaman harian",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 1",
-      "jam_wib": "19:15 WIB",
-      "platform": "Shopee Video / TikTok (Affiliate ID)",
-      "isi": "Penggunaan konsistensi pemrosesan grafis dan optimasi ekosistem aplikasi untuk kelancaran pengerjaan konten visual",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "12:00 WIB",
-      "platform": "TikTok / Instagram (Affiliate ID)",
-      "isi": "Kepraktisan pengisian daya nirkabel langsung menempel di punggung ponsel tanpa kerepotan kabel melilit saat beraktivitas",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "19:30 WIB",
-      "platform": "Shopee Video / Instagram (Affiliate ID)",
-      "isi": "Pemanfaatan kapasitas penyimpanan internal ultra besar untuk manajemen file proyek dan aset media berukuran tinggi",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 3",
-      "jam_wib": "19:00 WIB",
-      "platform": "TikTok / Instagram (Affiliate ID)",
-      "isi": "Integrasi kenyamanan layar lebar ekosistem tablet untuk efisiensi pembacaan dokumen dan multitasking fleksibel",
-      "status": "nunggu persetujuan CEO"
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   }
  },
  "log": [
-  "Gendol trend hunter selesai",
-  "Paero naskah selesai",
-  "Bonyek gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+  "Gendol gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Paero gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Bonyek gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
   "Botak riset produk selesai",
-  "Mahim caption selesai",
-  "Rahma sekretaris ceo selesai"
+  "Mahim gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
  ],
- "error": "1 agent gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+ "error": "5 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
 }
