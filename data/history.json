@@ -1,7 +1,7 @@
 [
  {
   "tanggal": "2026-12-24",
-  "jam": "07:00 WIB",
+  "jam": "11:00 WIB",
   "status": "sebagian",
   "model": "gemini-3.6-flash",
   "agents": {
@@ -11,60 +11,72 @@
     "peran": "Trend hunter",
     "catatan": "12 judul terbaca dari RSS",
     "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+     "ide": [
+      {
+       "judul_kerja": "The 3 AM Frequency: 45-Second Micro-Horror",
+       "sudut": "Microdrama horor atmosferik tanpa wajah menggunakan visual radio tua yang berdengung, visual seram estetik (cinematic vintage), dan narasi bahasa Inggris tentang frekuensi radio terlarang.",
+       "kenapa_nonton": "Memanfaatkan tren 'microdrama' yang disukai penonton global; menyajikan ketegangan instan dengan atmosferik sound design yang mencekam dalam 45 detik.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "1800s Stormy Lighthouse: Spooky History Ambience",
+       "sudut": "Video ambience visual sinematik 9:16 dari mercusuar di tengah badai malam hari, dipadu narasi bahasa Inggris tentang legenda sejarah hilangnya 3 penjaga mercusuar Flannan Isles.",
+       "kenapa_nonton": "Memanfaatkan tren tayangan Shorts di Smart TV yang memanjakan visual dan audio ambience, menggabungkan fakta sejarah nyata dengan nuansa horor dingin.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "The Cursed Photo of the Missing Expedition (1912)",
+       "sudut": "Slow-zoom sinematik foto tua hitam-putih dengan efek asap atmosferik dan narasi suara latar (English voiceover) bertempo lambat yang menceritakan detail janggal di balik foto sejarah.",
+       "kenapa_nonton": "Mengumpan rasa penasaran (curiosity hook) tanpa butuh jumpscare atau menampilkan wajah kreator, sangat cocok untuk penyuka sejarah misteri internasional.",
+       "sumber": "lab"
+      }
+     ]
+    }
    },
    "paero": {
     "nama": "Paero",
     "divisi": "Shorts & Editor",
     "peran": "Naskah",
     "hasil": {
-     "hook": "Your brain is actively sabotaging your success, and you don't even realize it!",
-     "naskah": [
-      {
-       "detik": "0-3",
-       "narasi": "Your brain is actively sabotaging your success, and you don't even realize it!",
-       "teks_layar": "(Top: by Agung) [Text Animation: Pop-in + Shake] YOUR BRAIN IS LYING TO YOU!"
-      },
-      {
-       "detik": "3-9",
-       "narasi": "Every time you get a great idea, you only have a 5-second window before hesitation kicks in.",
-       "teks_layar": "(Top: by Agung) [Text Animation: Slide Up + Glow] 5-SECOND WINDOW"
-      },
-      {
-       "detik": "9-17",
-       "narasi": "Your brain is designed to keep you safe, not successful. So it triggers fear to stop you from taking risks.",
-       "teks_layar": "(Top: by Agung) [Text Animation: Fade In + Pulse] SAFE ≠ SUCCESSFUL"
-      },
-      {
-       "detik": "17-26",
-       "narasi": "To bypass this, use the countdown rule. Count 5, 4, 3, 2, 1, and launch into action immediately.",
-       "teks_layar": "(Top: by Agung) [Text Animation: Zoom-in Countdown] 5... 4... 3... 2... 1... MOVE!"
-      },
-      {
-       "detik": "26-34",
-       "narasi": "Counting backwards distracts your control center and forces your brain to focus on taking action.",
-       "teks_layar": "(Top: by Agung) [Text Animation: Typewriter Effect] HIJACK YOUR BRAIN!"
-      },
-      {
-       "detik": "34-40",
-       "narasi": "Will you try this 5-second rule today, or will you let your brain win again?",
-       "teks_layar": "(Top: by Agung) [Text Animation: Glitch + Bounce] WILL YOU TRY IT TODAY?"
-      }
-     ],
-     "cta": "Will you try this 5-second rule today, or will you let your brain win again?",
-     "durasi_detik": 40
-    }
+     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+    },
+    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
    },
    "bonyek": {
     "nama": "Bonyek",
     "divisi": "Shorts & Editor",
     "peran": "Editor video",
     "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+     "shot": [
+      {
+       "detik": "00:00 - 00:03",
+       "visual": "Fast zoom-in ke wajah talent dengan ekspresi panik menatap layar smartphone, latar belakang studio dengan pencahayaan neon rim light.",
+       "teks": "STOP BIKIN KONTEN ASAL!",
+       "animasi_teks": "Bounce In (durasi 0.4 detik) + Glitch effect (0.2 detik)",
+       "transisi": "Flash White Cut (0.15 detik)",
+       "sfx": "Glitch distortion + heavy bass drop impact"
+      },
+      {
+       "detik": "00:03 - 00:08",
+       "visual": "Screen record dynamic split-screen: kiri perbandingan viewer sepi vs kanan timeline editing cepat dengan B-roll estetik.",
+       "teks": "Gunakan Pola Hook 3 Detik Ini",
+       "animasi_teks": "Typewriter (durasi 0.8 detik) + Pulse Highlight kuning neon",
+       "transisi": "Whip Pan Kanan (0.25 detik)",
+       "sfx": "Fast mechanical keyboard clack + camera click"
+      },
+      {
+       "detik": "00:08 - 00:15",
+       "visual": "Medium shot talent menunjuk ke arah bawah frame diiringi elemen grafis checklist animasi yang muncul satu per satu.",
+       "teks": "Save video ini biar feed lu gak flop!",
+       "animasi_teks": "Slide Up (durasi 0.5 detik) + Slow Float loop",
+       "transisi": "Zoom Out Blur (0.3 detik)",
+       "sfx": "Bell ding notification + subtle whoosh rise"
+      }
+     ],
+     "musik": "Phonk Beat Lo-Fi Energetic (BPM 128, volume -18dB saat voiceover, auto-ducking aktif)",
+     "safe_area": "Format 9:16 (1080x1920), margin atas 150px (area by Agung), margin bawah 320px (bebas UI TikTok/Reels), margin samping 80px",
+     "by_agung": "Top Center, Y-position 85px dari tepi atas frame, font Montserrat Semi-Bold 14pt, warna #FFFFFF dengan opacity 70% dan drop shadow tipis"
+    }
    },
    "botak": {
     "nama": "Botak",
@@ -96,14 +108,14 @@
    }
   },
   "log": [
-   "Gendol gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-   "Paero naskah selesai",
-   "Bonyek gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+   "Gendol trend hunter selesai",
+   "Paero gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+   "Bonyek editor video selesai",
    "Botak gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
    "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
    "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   ],
-  "error": "5 agent gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+  "error": "4 agent gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
  },
  {
   "tanggal": "2026-12-23",
