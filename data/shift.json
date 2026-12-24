@@ -1,6 +1,6 @@
 {
- "tanggal": "2026-12-23",
- "jam": "23:01 WIB",
+ "tanggal": "2026-12-24",
+ "jam": "07:00 WIB",
  "status": "sebagian",
  "model": "gemini-3.6-flash",
  "agents": {
@@ -8,70 +8,52 @@
    "nama": "Gendol",
    "divisi": "Shorts & Editor",
    "peran": "Trend hunter",
-   "catatan": "0 judul terbaca dari RSS",
+   "catatan": "12 judul terbaca dari RSS",
    "hasil": {
-    "ide": [
-     {
-      "judul_kerja": "The Bell Witch: The Haunting That Terrified a President",
-      "sudut": "Historical horror narrative detailing Andrew Jackson's legendary encounter with the Bell Witch, paired with eerie ambient soundscapes and atmospheric visuals.",
-      "kenapa_nonton": "Combines real American history with famous folklore, triggering curiosity and eerie fascination without needing a face on camera.",
-      "sumber": "lab"
-     },
-     {
-      "judul_kerja": "3 AM in a Japanese Alley: Unsettling Rain Ambience",
-      "sudut": "Atmospheric audio-visual experience combining relaxing rain sounds with subtle, creeping horror elements in a dark Tokyo alleyway.",
-      "kenapa_nonton": "Taps into the popular dark ASMR/ambience trend with a subtle paranormal twist that keeps viewers hooked to the end.",
-      "sumber": "lab"
-     },
-     {
-      "judul_kerja": "The Vanishing of the Flannan Isles Keepers",
-      "sudut": "A short, haunting historical mystery story about three Scottish lighthouse keepers who vanished without a trace in 1900.",
-      "kenapa_nonton": "Unsolved real-life mysteries evoke high engagement and drive comments and theories among global mystery fans.",
-      "sumber": "lab"
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   },
   "paero": {
    "nama": "Paero",
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "A U.S. President once fled in terror from a ghost.",
+    "hook": "Your brain is actively sabotaging your success, and you don't even realize it!",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "Did you know a future U.S. President was terrified by a vengeful spirit?",
-      "teks_layar": "[Top Overlay: by Agung]\n[Pop-in Effect] A President vs. A Ghost?!"
+      "narasi": "Your brain is actively sabotaging your success, and you don't even realize it!",
+      "teks_layar": "(Top: by Agung) [Text Animation: Pop-in + Shake] YOUR BRAIN IS LYING TO YOU!"
      },
      {
-      "detik": "3-10",
-      "narasi": "In 1817, the Bell family in Tennessee was tormented by an entity that spoke, threw objects, and whispered sinister threats.",
-      "teks_layar": "[Top Overlay: by Agung]\n[Fade-in Effect] Tennessee, 1817: The Bell Witch Haunting"
+      "detik": "3-9",
+      "narasi": "Every time you get a great idea, you only have a 5-second window before hesitation kicks in.",
+      "teks_layar": "(Top: by Agung) [Text Animation: Slide Up + Glow] 5-SECOND WINDOW"
      },
      {
-      "detik": "10-20",
-      "narasi": "Curious, future President Andrew Jackson led a group to investigate, boasting he wasn't afraid of any ghost.",
-      "teks_layar": "[Top Overlay: by Agung]\n[Slide-up Effect] Andrew Jackson Enters the Woods"
+      "detik": "9-17",
+      "narasi": "Your brain is designed to keep you safe, not successful. So it triggers fear to stop you from taking risks.",
+      "teks_layar": "(Top: by Agung) [Text Animation: Fade In + Pulse] SAFE ≠ SUCCESSFUL"
      },
      {
-      "detik": "20-30",
-      "narasi": "But upon arrival, an unseen force stopped their wagon completely, and his men were violently assaulted by invisible hands.",
-      "teks_layar": "[Top Overlay: by Agung]\n[Glitch Effect] Stopped by an Unseen Force!"
+      "detik": "17-26",
+      "narasi": "To bypass this, use the countdown rule. Count 5, 4, 3, 2, 1, and launch into action immediately.",
+      "teks_layar": "(Top: by Agung) [Text Animation: Zoom-in Countdown] 5... 4... 3... 2... 1... MOVE!"
      },
      {
-      "detik": "30-38",
-      "narasi": "Jackson fled at dawn, famously stating he would rather fight the entire British Army than face the Bell Witch again.",
-      "teks_layar": "[Top Overlay: by Agung]\n[Typewriter Effect] 'I'd rather fight the British Army!'"
+      "detik": "26-34",
+      "narasi": "Counting backwards distracts your control center and forces your brain to focus on taking action.",
+      "teks_layar": "(Top: by Agung) [Text Animation: Typewriter Effect] HIJACK YOUR BRAIN!"
      },
      {
-      "detik": "38-43",
-      "narasi": "Legend says the witch promised to return. Do you think Jackson actually encountered a real demon, or was it an elaborate hoax?",
-      "teks_layar": "[Top Overlay: by Agung]\n[Zoom-in Effect] Real Ghost or Elaborate Hoax?"
+      "detik": "34-40",
+      "narasi": "Will you try this 5-second rule today, or will you let your brain win again?",
+      "teks_layar": "(Top: by Agung) [Text Animation: Glitch + Bounce] WILL YOU TRY IT TODAY?"
      }
     ],
-    "cta": "Do you think Jackson actually encountered a real demon, or was it an elaborate hoax? Comment your thoughts below!",
-    "durasi_detik": 43
+    "cta": "Will you try this 5-second rule today, or will you let your brain win again?",
+    "durasi_detik": 40
    }
   },
   "bonyek": {
@@ -79,60 +61,9 @@
    "divisi": "Shorts & Editor",
    "peran": "Editor video",
    "hasil": {
-    "shot": [
-     {
-      "detik": "0-3",
-      "visual": "Lukisan vintage Andrew Jackson berkedip hitam-putih cepat dengan background kabut tebal dan petir",
-      "teks": "A President vs. A Ghost?!",
-      "animasi_teks": "Pop-in Effect (Durasi: 0.3s)",
-      "transisi": "Whip Zoom Out (0.2s)",
-      "sfx": "Heavy Whoosh + Cinematic Metal Thud"
-     },
-     {
-      "detik": "3-10",
-      "visual": "Ilustrasi rumah tua abad ke-19 di Tennessee dengan bayangan hitam melintas cepat di jendela",
-      "teks": "Tennessee, 1817: The Bell Witch Haunting",
-      "animasi_teks": "Fade-in Effect (Durasi: 0.5s)",
-      "transisi": "Smooth Blur Crossfade (0.4s)",
-      "sfx": "Creepy Whispering + Suara Kayu Berderit"
-     },
-     {
-      "detik": "10-20",
-      "visual": "Rombongan kereta kuda abad ke-19 memasuki hutan lebat dan gelap, shot medium-long berpindah ke wujud Jackson",
-      "teks": "Andrew Jackson Enters the Woods",
-      "animasi_teks": "Slide-up Effect (Durasi: 0.4s)",
-      "transisi": "Dip to Black (0.3s)",
-      "sfx": "Derap Kuda + Wind Chime Horor"
-     },
-     {
-      "detik": "20-30",
-      "visual": "Roda kereta berhenti mendadak secara kasar, efek kamera berguncang (camera shake) dan siluet prajurit terlempar",
-      "teks": "Stopped by an Unseen Force!",
-      "animasi_teks": "Glitch Effect (Durasi: 0.6s)",
-      "transisi": "Glitch Flash Transition (0.3s)",
-      "sfx": "Heavy Impact + Screeching Horror Sound"
-     },
-     {
-      "detik": "30-38",
-      "visual": "Ilustrasi Jackson dan rombongannya kabur saat fajar dengan nuansa warna oranye kehitaman yang mencekam",
-      "teks": "'I'd rather fight the British Army!'",
-      "animasi_teks": "Typewriter Effect (Durasi: 1.2s)",
-      "transisi": "Cross Zoom (0.4s)",
-      "sfx": "Heartbeat Fast + Dramatic Brass Hit"
-     },
-     {
-      "detik": "38-43",
-      "visual": "Tampilan visual simbol mistis berputar perlahan dengan efek vinyet hitam tebal di pinggir frame",
-      "teks": "Real Ghost or Elaborate Hoax?",
-      "animasi_teks": "Zoom-in Effect (Durasi: 0.5s)",
-      "transisi": "Fade to Black (1.0s)",
-      "sfx": "Deep Bass Drop + Reverse Reverb"
-     }
-    ],
-    "musik": "Dark Cinematic Horror Ambient (Volume 30%, Fade in 0-2s, Fade out 41-43s)",
-    "safe_area": "Format Vertikal 9:16 (Margin atas 150px, margin bawah 200px agar aman dari UI TikTok/Reels)",
-    "by_agung": "Top Center Overlay, Font Montserrat Small, Warna Putih, Opacity 70%, Tampil kontinu detik 00:00-00:43"
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   },
   "botak": {
    "nama": "Botak",
@@ -140,9 +71,9 @@
    "peran": "Riset produk",
    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
    "hasil": {
-    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
    },
-   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   },
   "mahim": {
    "nama": "Mahim",
@@ -164,12 +95,12 @@
   }
  },
  "log": [
-  "Gendol trend hunter selesai",
+  "Gendol gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
   "Paero naskah selesai",
-  "Bonyek editor video selesai",
-  "Botak gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Bonyek gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
+  "Botak gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
   "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
   "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
  ],
- "error": "3 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+ "error": "5 agent gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
 }
