@@ -1,8 +1,8 @@
 {
- "tanggal": "2026-12-24",
+ "tanggal": "2026-12-25",
  "jam": "15:00 WIB",
  "status": "selesai",
- "model": "gemini-3.5-flash",
+ "model": "gemini-3.6-flash",
  "agents": {
   "gendol": {
    "nama": "Gendol",
@@ -12,21 +12,21 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "The 60-Second Curse: A 1920s Micro-Horror Tale",
-      "sudut": "Mengadaptasi tren microdrama ke dalam format horor sejarah singkat tanpa wajah. Menggunakan narasi Bahasa Inggris yang cepat, efek rekaman arsip vintage 1920-an, dan sound effect atmosferik mencekam.",
-      "kenapa_nonton": "Memanfaat tren microdrama di YouTube Shorts yang sedang naik daun untuk menggaet audiens global pecinta horor urban legend secara instan.",
+      "judul_kerja": "The 60-Second Mystery of the Ghost Ship Mary Celeste",
+      "sudut": "Format microdrama episodik (mengikuti tren microdrama YouTube) berdurasi pendek dengan sudut pandang POV visual ambience laut malam hari dan narasi bahasa Inggris yang menggantung (cliffhanger).",
+      "kenapa_nonton": "Memanfaatkan tren microdrama 2026 yang memicu rasa penasaran tinggi, cocok untuk penonton global penggemar sejarah misteri tanpa perlu menampilkan wajah.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "3 A.M. Lost Broadcast: 1980s Horror Ambience",
-      "sudut": "Simulasi sinyal siaran televisi analog tahun 1980-an yang terputus di malam hari. Konten murni ambience visual horor tanpa tampilan wajah, memanfaatkan estetika analog nostalgia dan soundscape misterius.",
-      "kenapa_nonton": "Relevan dengan tren meningkatnya konsumsi Shorts di TV dan kembalinya nostalgia monokultur, sangat disukai penonton luar negeri untuk latar suasana malam.",
+      "judul_kerja": "The Night a Radio Show Terrified America (1938 Monoculture Panic)",
+      "sudut": "Kisah sejarah singkat tentang fenomena monokultur masa lalu ketika publik percaya invasi alien nyata, disajikan dengan audio arsip vintage dan ambience radio tua berkresek.",
+      "kenapa_nonton": "Topik monokultur sedang hangat dibahas; cerita ini menggabungkan nostalgia, sejarah nyata, dan ketegangan psikologis yang disukai audiens internasional.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "Whispers of Black Forest: 1840 Explorer Journal",
-      "sudut": "Kisah nyata/folklot sejarah kelam abad ke-19 yang dibacakan lewat narasi suara misterius (voiceover Inggris), dipadukan dengan ilustrasi lanskap gelap dan binaural audio suara hutan malam.",
-      "kenapa_nonton": "Format audio-first yang imersif dan tanpa wajah terbukti memiliki retention tinggi bagi audiens horor/sejarah internasional yang menggunakan headphone.",
+      "judul_kerja": "Dark Ambience: What the Deepest Borehole on Earth Sounded Like",
+      "sudut": "Konten horor atmosferik murni fokus pada audio ASMR menyeramkan dari rekaman lubang bor Kola Superdeep Soviet, dipadu dengan animasi 2D/visual estetika gelap 9:16.",
+      "kenapa_nonton": "Penggemar cerita horor dan ambience menyukai imersi audio berkualitas tinggi sebelum tidur atau saat mencari sensasi merinding tanpa gangguan narator berwajah.",
       "sumber": "lab"
      }
     ]
@@ -37,40 +37,40 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "In 1924, a 60-second gramophone record mysteriously killed everyone who played it.",
+    "hook": "In 1872, a ship was found drifting at sea... with absolutely no one onboard.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "In 1924, a 60-second gramophone record mysteriously killed everyone who played it.",
-      "teks_layar": "[Atas: by Agung]\n[Animation: Typewriter + Film Grain Flicker]\n1924: THE CURSED RECORD"
+      "narasi": "In 1872, a ship was found drifting at sea... with absolutely no one onboard.",
+      "teks_layar": "Top: 'by Agung' (Small static text) | Center: 'A GHOST SHIP FOUND... EMPTY' [Animasi: Fade In + Glitch Effect]"
      },
      {
       "detik": "3-9",
-      "narasi": "Musician Arthur Pendelton recorded a secret violin track inside an abandoned basement.",
-      "teks_layar": "[Atas: by Agung]\n[Animation: Sepia Fade In + Vignette Pulse]\nRECORDED IN TOTAL SECRECY"
+      "narasi": "The Mary Celeste was completely undamaged, fully stocked with six months of food and water.",
+      "teks_layar": "Top: 'by Agung' | Center: 'Undamaged & Fully Stocked' [Animasi: Slide In Left + Typewriter]"
      },
      {
       "detik": "9-16",
-      "narasi": "Listeners reported hearing heavy breathing behind them right at the fifteen-second mark.",
-      "teks_layar": "[Atas: by Agung]\n[Animation: Glitch + Text Shake]\n15 SECONDS: THEY HEARD BREATHING"
+      "narasi": "Fresh meals were left on tables, personal belongings untouched. It was as if the crew simply vanished into thin air.",
+      "teks_layar": "Top: 'by Agung' | Center: 'Meals Left Untouched...' [Animasi: Zoom In + Slow Motion Glow]"
      },
      {
       "detik": "16-24",
-      "narasi": "By thirty seconds, room temperatures plummeted, and tall shadows moved across the walls.",
-      "teks_layar": "[Atas: by Agung]\n[Animation: Slow Zoom + Blur Dissolve]\n30 SECONDS: SHADOWS MOVED"
+      "narasi": "There were no signs of a storm, no struggle, and no pirate attack. The ship was perfectly seaworthy.",
+      "teks_layar": "Top: 'by Agung' | Center: 'No Storm. No Attack.' [Animasi: Shake + Red Pulse Text]"
      },
      {
       "detik": "24-32",
-      "narasi": "Arthur was found dead, leaving a note: 'The curse transfers to anyone who hears the sound.'",
-      "teks_layar": "[Atas: by Agung]\n[Animation: Red Glow + Sudden Flash]\n'IT TRANSFERS THROUGH SOUND'"
+      "narasi": "The only lifeboat was gone, but why would an experienced captain abandon a safe ship in the middle of the Atlantic?",
+      "teks_layar": "Top: 'by Agung' | Center: 'Why Abandon A Safe Ship?' [Animasi: Blur to Sharp Focus]"
      },
      {
       "detik": "32-40",
-      "narasi": "You are currently listening to the restored background audio of that exact 1924 recording.",
-      "teks_layar": "[Atas: by Agung]\n[Animation: Static Distortion + Fade to Black]\nTHIS IS THE ORIGINAL AUDIO"
+      "narasi": "Was it toxic alcohol fumes, a sea monster, or a mass panic? What do you think happened to the crew?",
+      "teks_layar": "Top: 'by Agung' | Center: 'WHAT REALLY HAPPENED?' [Animasi: Pop-up Bounce + Neon Glow Effect]"
      }
     ],
-    "cta": "Did you feel a sudden chill behind your neck just now?",
+    "cta": "Drop your wildest theory in the comments and subscribe for more 60-second mysteries!",
     "durasi_detik": 40
    }
   },
@@ -82,56 +82,56 @@
     "shot": [
      {
       "detik": "0-3",
-      "visual": "Close-up piringan hitam gramofon era 1920-an berputar dengan efek film grain hitam-putih dan flicker kuno.",
-      "teks": "1924: THE CURSED RECORD",
-      "animasi_teks": "Typewriter Effect dengan Film Grain Flicker (durasi 1.5 detik)",
-      "transisi": "Film burn transition ke shot 2",
-      "sfx": "Suara jarum gramofon berderit kasar dan hantaman bass rendah (sub-bass drop)"
+      "visual": "Cinematic wide shot kapal kayu abad ke-19 hanyut sendirian di tengah lautan berabut tebal, pencahayaan gelap dan misterius",
+      "teks": "A GHOST SHIP FOUND... EMPTY",
+      "animasi_teks": "Glitch Effect + Fade In (Durasi: 0.5s)",
+      "transisi": "Fade to Black (0.3s)",
+      "sfx": "Suara kayu kapal berderit + Deep Bass Whoosh"
      },
      {
       "detik": "3-9",
-      "visual": "Siluet seseorang memainkan biola di ruang bawah tanah tua berpenerangan remang dengan tone sepia.",
-      "teks": "RECORDED IN TOTAL SECRECY",
-      "animasi_teks": "Sepia Fade In dengan efek Vignette Pulse (durasi 2 detik)",
-      "transisi": "Dark Blur Dissolve (durasi 0.5 detik)",
-      "sfx": "Suara pintu kayu berderit disusul nada biola minor atmosferik"
+      "visual": "Medium panning shot memperlihatkan geladak Mary Celeste yang utuh, tali-tali tersusun rapi, dan peti perbekalan lengkap",
+      "teks": "Undamaged & Fully Stocked",
+      "animasi_teks": "Slide In Left + Typewriter Effect (Durasi: 1.0s)",
+      "transisi": "Whip Pan Right (0.4s)",
+      "sfx": "Suara angin malam berhembus + SFX ketikan mesin tik"
      },
      {
       "detik": "9-16",
-      "visual": "Foto tua ruang tamu 1920-an dengan efek bayangan bergerak perlahan di sudut ruangan.",
-      "teks": "15 SECONDS: THEY HEARD BREATHING",
-      "animasi_teks": "RGB Glitch Reveal dan Text Shake (durasi 1 detik)",
-      "transisi": "Glitch jump cut ke shot 4",
-      "sfx": "Efek suara nafas berat tersengal dekat telinga (binaural audio)"
+      "visual": "Close-up slow-motion di dalam kabin: piring berisi makanan hangat di meja dan barang pribadi lengkap, lentera bergoyang pelan",
+      "teks": "Meals Left Untouched...",
+      "animasi_teks": "Zoom In + Slow Motion Glow (Durasi: 1.2s)",
+      "transisi": "Blur Zoom In (0.5s)",
+      "sfx": "Detak jam dinding samar + Mystery Chime SFX"
      },
      {
       "detik": "16-24",
-      "visual": "Kamar dingin dengan efek es membeku di pinggir frame, bayangan tinggi merayap di dinding.",
-      "teks": "30 SECONDS: SHADOWS MOVED",
-      "animasi_teks": "Slow Zoom In dengan Blur Dissolve (durasi 2.5 detik)",
-      "transisi": "Fade to dark blue tint",
-      "sfx": "Suara kristal es membeku dan drone bass yang makin menggelegar"
+      "visual": "Montage cepat lautan tenang, layar kapal sempurna tanpa robekan, dan buku log kapten yang bersih tanpa catatan bahaya",
+      "teks": "No Storm. No Attack.",
+      "animasi_teks": "Camera Shake + Red Pulse Glow (Durasi: 0.8s)",
+      "transisi": "Glitch Flash Transition (0.3s)",
+      "sfx": "Gemuruh petir jauh + Sub-Bass Drop Hit"
      },
      {
       "detik": "24-32",
-      "visual": "Close-up surat naskah tua bertuliskan tangan di atas meja kayu dengan pencahayaan merah darah tiba-tiba.",
-      "teks": "'IT TRANSFERS THROUGH SOUND'",
-      "animasi_teks": "Red Neon Glow Flash dan Zoom Pulse (durasi 1.8 detik)",
-      "transisi": "Flash Cut kilatan putih-merah",
-      "sfx": "Suara detak jantung makin cepat (heartbeat SFX) dan scream riser pendek"
+      "visual": "High-angle shot melihat tali sekoci yang kosong bergantung di samping kapal di tengah Samudra Atlantik yang luas",
+      "teks": "Why Abandon A Safe Ship?",
+      "animasi_teks": "Blur to Sharp Focus (Durasi: 1.0s)",
+      "transisi": "Cross Dissolve (0.5s)",
+      "sfx": "Suara kecipak air laut + Eerie Tension Riser"
      },
      {
       "detik": "32-40",
-      "visual": "Visual gelombang audio (waveform) terdistorsi di layar monitor CRT tua yang perlahan meredup ke gelap total.",
-      "teks": "THIS IS THE ORIGINAL AUDIO",
-      "animasi_teks": "Static Distortion Flicker dan Fade to Black (durasi 3 detik)",
-      "transisi": "Fade to Black total (1.5 detik)",
-      "sfx": "Suara desis statis TV frekuensi tinggi yang berhenti mendadak jadi hening total"
+      "visual": "Montage cepat ilusi monster laut di bawah air, uap alkohol beracun, kilasan siluet kru panik, berlanjut ke tampilan layar CTA",
+      "teks": "WHAT REALLY HAPPENED?",
+      "animasi_teks": "Pop-up Bounce + Neon Glow Pulse (Durasi: 0.6s)",
+      "transisi": "Fade to Black (0.5s)",
+      "sfx": "Cinematic Dramatic Boom Hit + Bell Accent SFX"
      }
     ],
-    "musik": "Musik latar berupa gabungan rekaman biola vintage 1920-an terdistorsi, derit gramofon, dan low dark ambient drone. Volume dimainkan ducking (-6dB) saat narasi suara terdengar.",
-    "safe_area": "Format vertikal 9:16 (TikTok/Reels/Shorts). Margin aman 10% atas, bawah, kiri, dan kanan agar teks tidak tertutup UI aplikasi.",
-    "by_agung": "Posisi di bagian atas tengah frame (Top Center Overlay), tulisan 'by Agung' menggunakan font sans-serif kecil warna putih dengan opasitas 70%, statis dari detik 0 hingga 40."
+    "musik": "Dark Suspense Cinematic Ambient Pad dengan nuansa misteri lautan (Volume: -18dB, Ducking otomatis ke -24dB saat narasi berbunyi)",
+    "safe_area": "Format Vertikal 9:16 (CapCut/TikTok/Reels), margin atas & bawah 15%, teks utama di area tengah (Center-Mid)",
+    "by_agung": "Teks statis 'by Agung' diatur permanen di Top Center (Posisi Y: 5%, Font Size: 14pt, Opacity: 80%, Font Sans-Serif Minimalis)"
    }
   },
   "botak": {
@@ -142,38 +142,38 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Rutinitas seduh kopi praktis untuk menjaga fokus saat bekerja dan menata meja setup gadget",
-      "masalah_penonton": "Pengeluaran harian membengkak karena sering memesan kopi dari luar saat sedang sibuk menatap layar HP dan laptop",
-      "produk": "Mesin kopi AZKO Kris",
-      "hook": "Beli aksesoris gadget terus bisa, tapi masa kopi harian masih jajan di luar? Saatnya bikin coffee shop sendiri di meja kerja!",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Proteksi tingkat tinggi anti-pantul cahaya tanpa menurunkan sensitivitas sentuhan layar flagship",
-      "masalah_penonton": "Kekhawatiran penonton bahwa penggunaan pelindung layar tebal dapat mengurangi respon sentuhan dan memperburuk visibilitas di bawah sinar matahari",
-      "produk": "Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17",
-      "hook": "Sering dengar mitos kalau pakai screen protector bikin layar HP kurang sensitif? Cek dulu kombinasi kaca AR dan case bening ini!",
+      "topik": "Persiapan daya cadangan wireless cepat untuk kebutuhan dokumentasi selama perjalanan liburan akhir tahun",
+      "masalah_penonton": "Khawatir baterai smartphone cepat habis saat traveling dan repot membawa banyak kabel pengisi daya",
+      "produk": "Power bank wireless RAPAtech 10.000mAh Qi2.2 35W",
+      "hook": "Mau liburan akhir tahun tapi malas ribet bawa kabel melilit buat isi ulang HP?",
       "sumber": "berita"
      },
      {
-      "topik": "Solusi pengisian daya cepat dan efisien untuk smartphone yang dijual tanpa kepala charger",
-      "masalah_penonton": "Kebingungan pengguna saat membeli HP baru yang kini sudah tidak memberikan adapter pengisi daya di dalam kotak penjualan",
-      "produk": "Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone",
-      "hook": "HP baru zaman sekarang aksesorisnya makin minim di dalam boks? Jangan salah pilih adapter charger biar pengisian tetap optimal!",
-      "sumber": "berita"
-     },
-     {
-      "topik": "Pengalaman ekosistem magnetis presisi dengan tampilan animasi pop-up saat pemasangan case",
-      "masalah_penonton": "Kesulitan menemukan pelindung berbahan lembut yang tetap mendukung fitur animasi nirkabel MagSafe secara responsif",
-      "produk": "Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max",
-      "hook": "Bosan sama case biasa? Lihat gimana bahagianya pas nempel case silikon ini dan animasinya langsung muncul di layar!",
+      "topik": "Pemanfaatan pemrosesan gambar mode malam untuk hasil foto portrait yang jernih dan minim noise",
+      "masalah_penonton": "Sering mendapatkan hasil foto yang buram atau gelap saat mengambil gambar di kondisi minim cahaya",
+      "produk": "VIVO V70 5G 8GB/256GB",
+      "hook": "Jangan buru-buru nyalahin lokasi kalau hasil foto malam kamu masih penuh noise!",
       "sumber": "lab"
      },
      {
-      "topik": "Pemanfaatan performa chip modern dan fitur dynamic island untuk efisiensi komunikasi harian",
-      "masalah_penonton": "Kebutuhan upgrade ke seri smartphone dengan port USB-C dan fitur terkini namun menginginkan opsi pembelanjaan yang lebih terjangkau",
-      "produk": "iPhone 15 / 15 Plus second",
-      "hook": "Mau dapet fitur Dynamic Island dan port Type-C buat daily driver tanpa harus beli keluaran paling mahal? Ini opsi cerdasnya!",
+      "topik": "Integrasi perangkat layar luas untuk efisiensi belajar mandiri dan catatan digital siswa",
+      "masalah_penonton": "Mata cepat lelah dan kurang fokus saat membaca materi pelajaran atau e-book di layar ponsel yang sempit",
+      "produk": "Tablet Android (cek merek dan tipe di halaman produk)",
+      "hook": "Masih maksa baca materi kuliah di layar HP kecil sampai mata cepat capek?",
+      "sumber": "berita"
+     },
+     {
+      "topik": "Kenyamanan penutup telinga penuh untuk mendengarkan audio pembelajaran tanpa membuat daun telinga pegal",
+      "masalah_penonton": "Telinga terasa sakit dan tidak nyaman ketika menggunakan earbud in-ear dalam durasi waktu yang lama",
+      "produk": "Headphone Bluetooth GOOJODOQ",
+      "hook": "Suka pegel telinganya kalau dengerin materi audio berjam-jam pakai earbud biasa?",
+      "sumber": "lab"
+     },
+     {
+      "topik": "Penggunaan pemutar audio portabel khusus untuk mendukung kelancaran muraja'ah dan ketenangan suasana rumah",
+      "masalah_penonton": "Kesulitan fokus memperlancar hafalan Al-Qur'an karena sering terdistraksi notifikasi saat memutar audio di HP",
+      "produk": "Speaker Quran murottal ZIKI 101",
+      "hook": "Mau muraja'ah di rumah lebih fokus tanpa terganggu notifikasi HP yang terus masuk?",
       "sumber": "lab"
      }
     ]
@@ -186,68 +186,68 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Rutinitas seduh kopi praktis untuk menjaga fokus saat bekerja dan menata meja setup gadget",
-      "produk": "Mesin kopi AZKO Kris",
-      "tiktok": "Beli aksesoris gadget terus bisa, tapi masa kopi harian masih jajan di luar? Saatnya bikin coffee shop sendiri di meja kerja! Pakai Mesin kopi AZKO Kris biar momen kerja makin fokus dan pengeluaran lebih terjaga. Cek keranjang kuning sekarang!",
-      "threads": "Sering merasa pengeluaran harian membengkak karena sering pesan kopi dari luar pas lagi sibuk di meja kerja? Bikin kopi sendiri bisa jadi solusi praktis. Kamu bisa lirik Mesin kopi AZKO Kris untuk menunjang aktivitas harianmu. (link afiliasi)",
-      "facebook": "Menjaga fokus saat bekerja di depan layar laptop dan HP memang sering membutuhkan asupan kopi. Namun, jika setiap hari memesan dari luar, pengeluaran harian tentu bisa membengkak. Untuk merapikan rutinitas sekaligus melengkapi meja setup gadget kamu, Mesin kopi AZKO Kris hadir sebagai opsi praktis agar kamu bisa menyeduh kopi sendiri dengan lebih efisien.",
+      "topik": "Persiapan daya cadangan wireless cepat untuk kebutuhan dokumentasi selama perjalanan liburan akhir tahun",
+      "produk": "Power bank wireless RAPAtech 10.000mAh Qi2.2 35W",
+      "tiktok": "Mau liburan akhir tahun tapi malas ribet bawa kabel melilit buat isi ulang HP? Coba cek Power bank wireless RAPAtech 10.000mAh Qi2.2 35W ini. Langsung klik keranjang kuning buat detailnya!",
+      "threads": "Liburan akhir tahun sebentar lagi tiba, tapi masalah baterai HP habis pas lagi asyik dokumentasi sering bikin ribet. Menggunakan Power bank wireless RAPAtech 10.000mAh Qi2.2 35W bisa jadi opsi praktis tanpa perlu repot kabel. (link afiliasi)",
+      "facebook": "Persiapan perjalanan liburan akhir tahun tentu membutuhkan daya cadangan agar aktivitas dokumentasi tetap berjalan lancar. Mengisi daya smartphone saat bepergian sering kali terkendala kabel yang melilit dan tidak praktis. Perangkat Power bank wireless RAPAtech 10.000mAh Qi2.2 35W dapat menjadi pilihan pendukung pengisian daya wireless yang praktis selama di perjalanan. Cek detail produk selengkapnya untuk melengkapi kebutuhan traveling kamu.",
       "hashtag": [
-       "#MesinKopi",
-       "#SetupMejaKerja",
-       "#KopiPraktis",
-       "#AksesorisMeja"
-      ]
-     },
-     {
-      "topik": "Proteksi tingkat tinggi anti-pantul cahaya tanpa menurunkan sensitivitas sentuhan layar flagship",
-      "produk": "Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17",
-      "tiktok": "Sering dengar mitos kalau pakai screen protector bikin layar HP kurang sensitif? Cek dulu kombinasi kaca AR dan case bening ini! Dapatkan Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17 lewat keranjang kuning!",
-      "threads": "Khawatir pelindung layar tebal bikin respon sentuhan berkurang dan layar silau di bawah matahari? Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17 ini bisa jadi opsi proteksi yang seimbang. (link afiliasi)",
-      "facebook": "Penggunaan pelindung layar sering kali menimbulkan kekhawatiran akan turunnya sensitivitas sentuhan serta memburuknya visibilitas saat berada di bawah sinar matahari. Jika kamu membutuhkan proteksi anti-pantul cahaya yang tetap nyaman digunakan, Paket case bening RAPAtech ICE dan kaca pelindung AR untuk seri iPhone 17 memberikan solusi perlindungan yang dapat diandalkan tanpa mengorbankan kenyamanan layar flagship kamu.",
-      "hashtag": [
+       "#PowerBankWireless",
        "#RAPAtech",
-       "#CaseBening",
-       "#KacaPelindungAR",
-       "#iPhone17Series"
+       "#LiburanAkhirTahun",
+       "#GadgetTravel"
       ]
      },
      {
-      "topik": "Solusi pengisian daya cepat dan efisien untuk smartphone yang dijual tanpa kepala charger",
-      "produk": "Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone",
-      "tiktok": "HP baru zaman sekarang aksesorisnya makin minim di dalam boks? Jangan salah pilih adapter charger biar pengisian tetap optimal! Checkout Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone di keranjang kuning ya!",
-      "threads": "Bingung karena beli smartphone baru tapi tidak ada adapter pengisi daya di dalam kotak penjualan? Kamu bisa mempertimbangkan Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone ini untuk melengkapi kebutuhan daya harianmu. (link afiliasi)",
-      "facebook": "Tren penjualan smartphone saat ini banyak yang tidak lagi menyertakan kepala charger di dalam boks penjualan, sehingga membuat pengguna bingung memilih aksesori pengisi daya yang tepat. Solusi efisien untuk masalah ini adalah Charger GaN RAPAtech 20W-45W Type-C ke Lightning untuk iPhone. Adapter ini dapat membantu proses pengisian daya perangkat kamu agar tetap efisien sehari-hari.",
+      "topik": "Pemanfaatan pemrosesan gambar mode malam untuk hasil foto portrait yang jernih dan minim noise",
+      "produk": "VIVO V70 5G 8GB/256GB",
+      "tiktok": "Jangan buru-buru nyalahin lokasi kalau hasil foto malam kamu masih penuh noise! Saatnya lirik VIVO V70 5G 8GB/256GB. Yuk cek keranjang kuning sekarang!",
+      "threads": "Mengambil foto portrait saat malam hari memang sering terkendala pencahayaan yang kurang dan hasil buram. Perangkat seperti VIVO V70 5G 8GB/256GB hadir untuk mendukung kebutuhan fotografi pencahayaan minim. (link afiliasi)",
+      "facebook": "Pengambilan foto portrait pada kondisi minim cahaya atau malam hari sering kali menghasilkan gambar yang kurang jelas dan penuh noise. Penggunaan ponsel dengan pemrosesan gambar mode malam yang baik membantu menghasilkan foto yang lebih jernih. VIVO V70 5G 8GB/256GB bisa dijadikan pertimbangan untuk mendukung aktivitas fotografi harian kamu. Informasi lengkap mengenai produk dapat dilihat melalui tautan.",
       "hashtag": [
-       "#ChargerGaN",
-       "#RAPAtech",
-       "#TypeCKeLightning",
-       "#ChargeriPhone"
+       "#VIVOV705G",
+       "#FotoMalam",
+       "#SmartphonePhotography",
+       "#VIVO"
       ]
      },
      {
-      "topik": "Pengalaman ekosistem magnetis presisi dengan tampilan animasi pop-up saat pemasangan case",
-      "produk": "Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max",
-      "tiktok": "Bosan sama case biasa? Lihat gimana bahagianya pas nempel case silikon ini dan animasinya langsung muncul di layar! Yuk miliki Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max lewat keranjang kuning!",
-      "threads": "Buat yang cari pelindung berbahan lembut tapi tetap responsif mendukung fitur nirkabel MagSafe, ada Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max. Tampilan animasinya langsung muncul pas dipasang. (link afiliasi)",
-      "facebook": "Mencari pelindung smartphone berbahan lembut yang tetap presisi dan mendukung ekosistem magnetis MagSafe secara responsif bisa menjadi tantangan tersendiri. Silicone Case MagSafe Animation untuk iPhone 18 Pro / Pro Max hadir memberikan proteksi yang nyaman di genggaman lengkap dengan tampilan animasi pop-up saat case dipasangkan ke perangkat kamu.",
+      "topik": "Integrasi perangkat layar luas untuk efisiensi belajar mandiri dan catatan digital siswa",
+      "produk": "Tablet Android (cek merek dan tipe di halaman produk)",
+      "tiktok": "Masih maksa baca materi kuliah di layar HP kecil sampai mata cepat capek? Beralih ke layar luas dengan Tablet Android (cek merek dan tipe di halaman produk). Klik keranjang kuning ya!",
+      "threads": "Membaca e-book atau materi pelajaran di layar ponsel yang sempit memang bikin mata cepat lelah. Memakai Tablet Android (cek merek dan tipe di halaman produk) bisa bikin kegiatan belajar mandiri dan membuat catatan digital jadi lebih nyaman. (link afiliasi)",
+      "facebook": "Efisiensi belajar mandiri sering kali terganggu karena ukuran layar smartphone yang terbatas, membuat mata mudah lelah saat membaca materi atau modul digital. Penggunaan perangkat berlayar lebih luas seperti Tablet Android (cek merek dan tipe di halaman produk) dapat membantu meningkatkan kenyamanan saat membaca dan mencatat. Silakan cek halaman produk untuk melihat spesifikasi detailnya.",
       "hashtag": [
-       "#SiliconeCase",
-       "#MagSafeAnimation",
-       "#iPhone18Pro",
-       "#iPhone18ProMax"
+       "#TabletAndroid",
+       "#BelajarMandiri",
+       "#CatatanDigital",
+       "#Edukasi"
       ]
      },
      {
-      "topik": "Pemanfaatan performa chip modern dan fitur dynamic island untuk efisiensi komunikasi harian",
-      "produk": "iPhone 15 / 15 Plus second",
-      "tiktok": "Mau dapet fitur Dynamic Island dan port Type-C buat daily driver tanpa harus beli keluaran paling mahal? Ini opsi cerdasnya! Langsung cek iPhone 15 / 15 Plus second di keranjang kuning sekarang!",
-      "threads": "Pengen upgrade smartphone ke opsi yang punya fitur Dynamic Island dan port USB-C tapi tetap hemat pengeluaran? Opsi iPhone 15 / 15 Plus second ini layak dipertimbangkan. Harap dicatat produk ini merupakan barang second/bekas. (link afiliasi)",
-      "facebook": "Kebutuhan upgrade smartphone untuk menikmati fitur terkini seperti Dynamic Island dan port USB-C tidak selalu harus menguras anggaran. Bagi kamu yang menginginkan efisiensi komunikasi harian dengan penawaran yang lebih terjangkau, memilih unit iPhone 15 / 15 Plus second dapat menjadi langkah pembelanjaan yang bijak. Informasi penting: produk ini dijual dalam kondisi second/bekas.",
+      "topik": "Kenyamanan penutup telinga penuh untuk mendengarkan audio pembelajaran tanpa membuat daun telinga pegal",
+      "produk": "Headphone Bluetooth GOOJODOQ",
+      "tiktok": "Suka pegel telinganya kalau dengerin materi audio berjam-jam pakai earbud biasa? Pilih Headphone Bluetooth GOOJODOQ yang menutup telinga dengan nyaman. Cek keranjang kuning sekarang!",
+      "threads": "Dengerin audio pembelajaran berjam-jam pakai in-ear earbud kadang bikin daun telinga sakit. Menggunakan Headphone Bluetooth GOOJODOQ bisa jadi solusi yang lebih nyaman untuk penggunaan durasi lama. (link afiliasi)",
+      "facebook": "Mendengarkan materi audio pembelajaran dalam jangka waktu lama sering kali menimbulkan rasa tidak nyaman atau nyeri pada daun telinga jika menggunakan earbud biasa. Model penutup telinga penuh pada Headphone Bluetooth GOOJODOQ dirancang untuk memberikan kenyamanan ekstra saat mendengarkan audio. Simak informasi lengkap produk ini pada link yang tersedia.",
       "hashtag": [
-       "#iPhone15Second",
-       "#iPhone15PlusSecond",
-       "#HPBekas",
-       "#DynamicIsland"
+       "#HeadphoneBluetooth",
+       "#GOOJODOQ",
+       "#AudioPembelajaran",
+       "#Headphone"
+      ]
+     },
+     {
+      "topik": "Penggunaan pemutar audio portabel khusus untuk mendukung kelancaran muraja'ah dan ketenangan suasana rumah",
+      "produk": "Speaker Quran murottal ZIKI 101",
+      "tiktok": "Fokus memperlancar hafalan kadang terganggu notifikasi HP yang terus muncul? Saatnya pakai Speaker Quran murottal ZIKI 101. Langsung checkout di keranjang kuning!",
+      "threads": "Memutar audio murottal di HP sering terdistraksi sama notifikasi pesan yang masuk terus-menerus. Memakai pemutar audio khusus seperti Speaker Quran murottal ZIKI 101 membantu menjaga fokus saat muraja'ah di rumah. (link afiliasi)",
+      "facebook": "Kelancaran dalam melatih dan memperlancar hafalan Al-Qur'an membutuhkan suasana yang tenang dan minim gangguan. Memutar audio hafalan lewat smartphone sering kali terganggu oleh masuknya notifikasi aplikasi lain. Perangkat khusus Speaker Quran murottal ZIKI 101 dapat menjadi sarana tepat untuk mendukung kegiatan muraja'ah serta menciptakan suasana tenang di rumah. Cek halaman produk untuk informasi detail.",
+      "hashtag": [
+       "#SpeakerQuran",
+       "#MurottalZIKI101",
+       "#Murajaah",
+       "#AudioPortabel"
       ]
      }
     ]
@@ -258,53 +258,53 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Selamat malam Pak Gembi, laporan sekretaris Rahma: Seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menyelesaikan tugasnya masing-masing malam ini 100% tanpa ada kendala atau kegagalan. Draf naskah, riset, edit video, serta 5 caption affiliate dan 1 hook Shorts internasional sudah siap.",
+    "laporan_ceo": "Selamat malam Pak Gembi. Seluruh tugas tim malam ini selesai 100% tanpa ada yang gagal (Gendol, Paero, Bonyek, Botak, dan Mahim telah menyelesaikan bagian masing-masing). Konten naskah Shorts Inggris dan 5 caption affiliate lokal sudah siap untuk dicek.",
     "perlu_dicek": [
-     "Hook dan narasi Shorts Inggris: 'In 1924, a 60-second gramophone record mysteriously killed everyone who played it.'",
-     "Kesesuaian 5 draf caption affiliate gadget dengan produk/stok etalase.",
-     "Persetujuan jadwal antrean posting 3 hari ke depan sebelum Bapak unggah secara manual."
+     "Hook dan naskah Shorts Inggris (Misteri Kapal 1872)",
+     "Kesesuaian 5 draft caption affiliate dengan produk terkait",
+     "Persetujuan jadwal dan waktu posting manual"
     ],
     "antrean": [
      {
       "hari": "Hari 1",
       "jam_wib": "12:00 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate ID)",
-      "isi": "Rutinitas seduh kopi praktis untuk menjaga fokus saat bekerja dan menata meja setup gadget",
+      "platform": "TikTok / Shopee Video (Affiliate ID)",
+      "isi": "Persiapan daya cadangan wireless cepat untuk kebutuhan dokumentasi selama perjalanan liburan akhir tahun",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 1",
+      "jam_wib": "21:00 WIB",
+      "platform": "YouTube Shorts (US/EU Peak Hour)",
+      "isi": "In 1872, a ship was found drifting at sea... with absolutely no one onboard.",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
+      "jam_wib": "12:00 WIB",
+      "platform": "Instagram Reels / TikTok (Affiliate ID)",
+      "isi": "Pemanfaatan pemrosesan gambar mode malam untuk hasil foto portrait yang jernih dan minim noise",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
       "jam_wib": "19:00 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate ID)",
-      "isi": "Proteksi tingkat tinggi anti-pantul cahaya tanpa menurunkan sensitivitas sentuhan layar flagship",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 1",
-      "jam_wib": "22:00 WIB",
-      "platform": "YouTube Shorts / TikTok Global (Target US/EU)",
-      "isi": "In 1924, a 60-second gramophone record mysteriously killed everyone who played it.",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate ID)",
-      "isi": "Solusi pengisian daya cepat dan efisien untuk smartphone yang dijual tanpa kepala charger",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "19:30 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate ID)",
-      "isi": "Pengalaman ekosistem magnetis presisi dengan tampilan animasi pop-up saat pemasangan case",
+      "platform": "TikTok / Shopee Video (Affiliate ID)",
+      "isi": "Integrasi perangkat layar luas untuk efisiensi belajar mandiri dan catatan digital siswa",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 3",
-      "jam_wib": "19:00 WIB",
-      "platform": "TikTok / Instagram Reels (Affiliate ID)",
-      "isi": "Pemanfaatan performa chip modern dan fitur dynamic island untuk efisiensi komunikasi harian",
+      "jam_wib": "12:30 WIB",
+      "platform": "Instagram Reels / TikTok (Affiliate ID)",
+      "isi": "Kenyamanan penutup telinga penuh untuk mendengarkan audio pembelajaran tanpa membuat daun telinga pegal",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "19:30 WIB",
+      "platform": "TikTok / Shopee Video (Affiliate ID)",
+      "isi": "Penggunaan pemutar audio portabel khusus untuk mendukung kelancaran muraja'ah dan ketenangan suasana rumah",
       "status": "nunggu persetujuan CEO"
      }
     ]
