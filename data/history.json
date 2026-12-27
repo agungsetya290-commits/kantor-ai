@@ -1,5 +1,162 @@
 [
  {
+  "tanggal": "2026-12-27",
+  "jam": "15:00 WIB",
+  "status": "sebagian",
+  "model": "gemini-3.8-flash",
+  "agents": {
+   "gendol": {
+    "nama": "Gendol",
+    "divisi": "Shorts & Editor",
+    "peran": "Trend hunter",
+    "catatan": "12 judul terbaca dari RSS",
+    "hasil": {
+     "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    },
+    "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "paero": {
+    "nama": "Paero",
+    "divisi": "Shorts & Editor",
+    "peran": "Naskah",
+    "hasil": {
+     "hook": "Your brain literally thinks you are DYING right before you sleep!",
+     "naskah": [
+      {
+       "detik": "0-3",
+       "narasi": "Ever felt that violent falling sensation right as you drift off to sleep?",
+       "teks_layar": "[Top: by Agung (subtle fade)]\n[Kinetic Pop-Up] FALLING ASLEEP?"
+      },
+      {
+       "detik": "3-10",
+       "narasi": "That sudden, aggressive twitch that snaps you wide awake is called a hypnic jerk.",
+       "teks_layar": "[Top: by Agung]\n[Glitch Shake] HYPNIC JERK\n[Slide-in from Left] Aggressive Twitch!"
+      },
+      {
+       "detik": "10-18",
+       "narasi": "As you enter deep rest, your heart rate drops rapidly and your muscles relax completely.",
+       "teks_layar": "[Top: by Agung]\n[Pulse Down] Heart Rate Drops\n[Smooth Blur-to-Focus] Muscles Paralyzed"
+      },
+      {
+       "detik": "18-28",
+       "narasi": "Sometimes, your brain misinterprets this sudden shutdown as you literally dying!",
+       "teks_layar": "[Top: by Agung]\n[Red Warning Flash] SYSTEM CRITICAL\n[Violent Zoom-in] Brain Thinks You're DYING!"
+      },
+      {
+       "detik": "28-35",
+       "narasi": "In pure panic, it fires a massive jolt of electricity to shock your muscles back to life.",
+       "teks_layar": "[Top: by Agung]\n[Electric Spark Animation] EMERGENCY JOLT!\n[Bouncing Bounce-in] Brain Saves Your Life"
+      },
+      {
+       "detik": "35-40",
+       "narasi": "So every time you twitch, your brain is fighting to keep you alive. Did this happen to you last night?",
+       "teks_layar": "[Top: by Agung]\n[Neon Glow Wipe] Did this happen to you last night?"
+      }
+     ],
+     "cta": "Did this happen to you last night? Tell me in the comments!",
+     "durasi_detik": 40
+    }
+   },
+   "bonyek": {
+    "nama": "Bonyek",
+    "divisi": "Shorts & Editor",
+    "peran": "Editor video",
+    "hasil": {
+     "shot": [
+      {
+       "detik": "0-3",
+       "visual": "Cinematic POV jatuh bebas menembus kegelapan dan lanskap mimpi abstrak",
+       "teks": "FALLING ASLEEP?",
+       "animasi_teks": "Kinetic Pop-Up (Durasi: 0.3d)",
+       "transisi": "Zoom Out Flash (Durasi: 0.2d)",
+       "sfx": "Heavy Whoosh Drop + Sudden Heartbeat"
+      },
+      {
+       "detik": "3-10",
+       "visual": "Close-up ekstrem mata orang tertidur yang mendadak kejang/terperanjat kaget",
+       "teks": "HYPNIC JERK\nAggressive Twitch!",
+       "animasi_teks": "Glitch Shake + Slide-in from Left (Durasi: 0.5d)",
+       "transisi": "Glitch Cut (Durasi: 0.15d)",
+       "sfx": "Glitch Static Distortion + Body Thud"
+      },
+      {
+       "detik": "10-18",
+       "visual": "Animasi 3D sinar-X anatomi tubuh: grafik detak jantung melambat & otot melemas",
+       "teks": "Heart Rate Drops\nMuscles Paralyzed",
+       "animasi_teks": "Pulse Down + Smooth Blur-to-Focus (Durasi: 0.6d)",
+       "transisi": "Fade to Black (Durasi: 0.3d)",
+       "sfx": "Slow ECG Beep + Low Freq Bass Drone"
+      },
+      {
+       "detik": "18-28",
+       "visual": "Visual CGI otak manusia memancarkan sinyal merah bahaya dan lampu sirine darurat",
+       "teks": "SYSTEM CRITICAL\nBrain Thinks You're DYING!",
+       "animasi_teks": "Red Warning Flash + Violent Zoom-in (Durasi: 0.4d)",
+       "transisi": "Whip Pan Right (Durasi: 0.2d)",
+       "sfx": "Alarm Siren + Shockwave Bass Drop"
+      },
+      {
+       "detik": "28-35",
+       "visual": "Efek visual petir/listrik kilat menjalar dari otak menuju sistem saraf tulang belakang",
+       "teks": "EMERGENCY JOLT!\nBrain Saves Your Life",
+       "animasi_teks": "Electric Spark Animation + Bouncing Bounce-in (Durasi: 0.5d)",
+       "transisi": "Light Leak Flash (Durasi: 0.3d)",
+       "sfx": "High Voltage Zap + Riser Sound Effect"
+      },
+      {
+       "detik": "35-40",
+       "visual": "Orang terbangun di tempat tidur menatap kamera dengan ekspresi heran, berlanjut ke tampilan CTA",
+       "teks": "Did this happen to you last night?",
+       "animasi_teks": "Neon Glow Wipe (Durasi: 0.5d)",
+       "transisi": "Smooth Blur Fade Out (Durasi: 0.5d)",
+       "sfx": "Pop Notification + End Chime Tone"
+      }
+     ],
+     "musik": "Dark Tension Ambient Synth berdurasi 40 detik, tempo cepat saat klimaks, volume -15dB dengan auto-ducking saat narasi",
+     "safe_area": "Format vertikal 9:16 (1080x1920), seluruh teks utama dan animasi berada di area tengah 80% (margin atas 15%, margin bawah 20%)",
+     "by_agung": "Posisi konstan di paling atas tengah (X: 50%, Y: 5%), font Sans-Serif ukuran 14pt, warna putih opacity 70% dengan efek subtle fade-in saat awal video"
+    }
+   },
+   "botak": {
+    "nama": "Botak",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Riset produk",
+    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
+    "hasil": {
+     "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    },
+    "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "mahim": {
+    "nama": "Mahim",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Caption",
+    "hasil": {
+     "gagal": "bahan dari agent sebelumnya kosong, agent ini dilewati"
+    },
+    "error": "bahan dari agent sebelumnya kosong, agent ini dilewati"
+   },
+   "rahma": {
+    "nama": "Rahma",
+    "divisi": "Sekretariat",
+    "peran": "Sekretaris CEO",
+    "hasil": {
+     "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+    },
+    "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   }
+  },
+  "log": [
+   "Gendol gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+   "Paero naskah selesai",
+   "Bonyek editor video selesai",
+   "Botak gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+   "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
+   "Rahma gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+  ],
+  "error": "4 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+ },
+ {
   "tanggal": "2026-12-26",
   "jam": "15:00 WIB",
   "status": "selesai",
@@ -1367,328 +1524,5 @@
    "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   ],
   "error": "5 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
- },
- {
-  "tanggal": "2026-12-20",
-  "jam": "15:00 WIB",
-  "status": "selesai",
-  "model": "gemini-3.6-flash",
-  "agents": {
-   "gendol": {
-    "nama": "Gendol",
-    "divisi": "Shorts & Editor",
-    "peran": "Trend hunter",
-    "catatan": "12 judul terbaca dari RSS",
-    "hasil": {
-     "ide": [
-      {
-       "judul_kerja": "The 1518 Dancing Plague: Shared Madness in History",
-       "sudut": "Mengangkat tren 'Monoculture' dan 'Community Entertainment' dari berita dengan kisah nyata histeria massal paling mengerikan dalam sejarah Eropa.",
-       "kenapa_nonton": "Narasi bahasa Inggris yang mencekam dipadukan dengan visual atmosferik 9:16 tanpa wajah dan soundscape ambient yang bikin penasaran penonton internasional.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "The Dark History of Korea's Most Haunted Location",
-       "sudut": "Memanfaatkan sorotan tren media Korea (Korea's biggest trends) untuk mengulas sejarah kelam dan legenda urban atmosferik di Rumah Sakit Jiwa Gonjiam.",
-       "kenapa_nonton": "Mengincar penonton global penyuka urban legend Asia dengan format dokumenter mikro sinematik berdurasi singkat tanpa perlu menunjukkan wajah di kamera.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "3 A.M. Whispers in an Abandoned Victorian Lighthouse",
-       "sudut": "Konsep asli gabungan ambience suara hujan/laut malam hari dengan narasi mikro-horor 60 detik tentang penjaga mercusuar yang hilang secara misterius.",
-       "kenapa_nonton": "Pengalaman audio binaural yang memicu efek merinding (ASMR horor), sangat disukai penonton luar negeri yang mencari konten relaksasi misterius sebelum tidur.",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "paero": {
-    "nama": "Paero",
-    "divisi": "Shorts & Editor",
-    "peran": "Naskah",
-    "hasil": {
-     "hook": "In 1518, hundreds danced until their hearts literally burst.",
-     "naskah": [
-      {
-       "detik": "0-3",
-       "narasi": "In 1518, hundreds of people danced until their hearts literally burst.",
-       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'DANCED TO DEATH' | Rapid Glitch + Zoom-In Animation]"
-      },
-      {
-       "detik": "3-9",
-       "narasi": "It started in Strasbourg when one woman stepped into the street and began dancing uncontrollably for six straight days.",
-       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'ONE WOMAN... 6 DAYS' | Kinetic Typewriter + Fade-Slide Animation]"
-      },
-      {
-       "detik": "9-16",
-       "narasi": "Within a month, over four hundred people joined. No music was playing, yet they writhed under the scorching summer heat.",
-       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: '400+ INFECTED' | Heartbeat Pulse + Blood-Red Flash Animation]"
-      },
-      {
-       "detik": "16-24",
-       "narasi": "Bones splintered inside their shoes, feet bled raw, and up to fifteen victims collapsed dead every single day.",
-       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: '15 DEATHS PER DAY' | Violent Screen Shake + Shatter Text Effect]"
-      },
-      {
-       "detik": "24-33",
-       "narasi": "Authorities actually hired musicians thinking more dancing would cure it, only fueling the horrifying communal trance.",
-       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'THE FATAL MISTAKE' | Smoky Dissolve-In Animation]"
-      },
-      {
-       "detik": "33-40",
-       "narasi": "Was it toxic rye mold, or the most terrifying mass psychogenic hysteria in recorded human history?",
-       "teks_layar": "[Top: 'by Agung' | Subtle Glow]\n[Center: 'CONTAGIOUS MADNESS?' | Floating Distortion Wave Animation]"
-      }
-     ],
-     "cta": "Could a shared psychological hysteria spread through our connected world today?",
-     "durasi_detik": 40
-    }
-   },
-   "bonyek": {
-    "nama": "Bonyek",
-    "divisi": "Shorts & Editor",
-    "peran": "Editor video",
-    "hasil": {
-     "shot": [
-      {
-       "detik": "0-3",
-       "visual": "Extreme close-up dramatis pada kaki berdebu yang menari liar tanpa henti di jalanan berbatu abad pertengahan, depth of field sempit dengan color grading dark gritty desaturated.",
-       "teks": "DANCED TO DEATH",
-       "animasi_teks": "Rapid Glitch In (0.4s) + Zoom-In Scale 100% to 115% loop (2.6s)",
-       "transisi": "Hard Flash Cut to Black (0.1s)",
-       "sfx": "Heavy sub-bass impact boom dipadu glitch risers dan detak jantung panik"
-      },
-      {
-       "detik": "3-9",
-       "visual": "Wide shot Strasbourg tahun 1518, memperlihatkan satu wanita menari histeris sendirian di tengah lorong kota tua yang suram, debu beterbangan di bawah terik matahari pucat.",
-       "teks": "ONE WOMAN... 6 DAYS",
-       "animasi_teks": "Kinetic Typewriter In (1.2s) + Fade-Slide Down Out (0.5s)",
-       "transisi": "Whip Pan Left cepat (0.3s)",
-       "sfx": "Gesekan kasar sol sepatu di atas batu jalanan, desah nafas berat kelelahan, dan ambient drone berfrekuensi rendah"
-      },
-      {
-       "detik": "9-16",
-       "visual": "Shot massa memperlihatkan ratusan orang menari tanpa irama, pakaian robek, ekspresi penuh siksaan dan penderitaan di bawah panas menyengat, handheld camera shake.",
-       "teks": "400+ INFECTED",
-       "animasi_teks": "Heartbeat Pulse Scale 100%-120% (0.6s/beat) + Blood-Red Flash strobe overlay",
-       "transisi": "Zoom Blur In (0.4s)",
-       "sfx": "Kompilasi rintihan tersengal massal, suara gemuruh rendah, serta ketukan drum monoton bertempo cepat"
-      },
-      {
-       "detik": "16-24",
-       "visual": "Macro shot sepatu kulit robek berlumuran darah, close-up retakan tulang kaki di tanah, diikuti jatuhnya korban secara mendadak membentur batu keras.",
-       "teks": "15 DEATHS PER DAY",
-       "animasi_teks": "Violent Screen Shake Text (0.3s) + Shatter Fracture Effect In (0.5s)",
-       "transisi": "Glitch Static Distortion (0.3s)",
-       "sfx": "Snap renyah patahan tulang (bone crack), dentuman tubuh jatuh terhempas, dan high-pitched tinnitus ring"
-      },
-      {
-       "detik": "24-33",
-       "visual": "Panggung kayu darurat di alun-alun kota tempat para musisi tiup dan perkusi abad pertengahan dipaksa memainkan musik tempo cepat dengan wajah cemas dan asap tipis mengelilingi.",
-       "teks": "THE FATAL MISTAKE",
-       "animasi_teks": "Smoky Vapor Dissolve-In (0.8s) + Slow Drift Glow Expansion (1.5s)",
-       "transisi": "Film Burn Flash Transition (0.4s)",
-       "sfx": "Alunan seruling abad pertengahan terdistorsi/out of tune bercampur genderang menggebu dan riuh histeria"
-      },
-      {
-       "detik": "33-40",
-       "visual": "Visual makro spora jamur gandum ergot gelap yang berubah perlahan menjadi distorsi psikologis abstrak, ditutup siluet kerumunan di era modern yang menatap layar ponsel.",
-       "teks": "CONTAGIOUS MADNESS?",
-       "animasi_teks": "Floating Distortion Wave (1.0s) + Chromatic Aberration Pulse Out (0.7s)",
-       "transisi": "Dip to Pitch Black (0.8s)",
-       "sfx": "Shepard tone riser berputar di latar lalu cut mendadak diiringi desah hening total"
-      }
-     ],
-     "musik": "Cinematic dark historical horror: intro drone berbalut detak jantung lambat, naik bertahap menjadi orkestra gesek disonan bertempo cepat tanpa ketukan ritmis stabil, diakhiri klimaks tensi tinggi yang terputus mendadak.",
-     "safe_area": "Format vertikal 9:16; safe zone teks utama pada center frame (Y: 48%-58%) dengan batas horizontal 10% kiri-kanan agar terhindar dari UI engagement TikTok, Reels, dan Shorts.",
-     "by_agung": "Top Center (posisi Y: 8%), ukuran font 14pt tipis/clean sans-serif warna putih pucat (#EEEEEE), opacity 70% dengan animasi Subtle Glow kontinu dari detik 0 hingga 40."
-    }
-   },
-   "botak": {
-    "nama": "Botak",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Riset produk",
-    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
-    "hasil": {
-     "ide": [
-      {
-       "topik": "Pengawasan keamanan pengisian daya semalaman dengan sistem pendingin aktif dan pemantau watt digital",
-       "masalah_penonton": "Kekhawatiran adaptor charger mengalami panas ekstrem dan memicu korsleting listrik saat ditinggal tidur semalaman.",
-       "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
-       "hook": "Masih berani ngecas HP ditinggal tidur semalaman pakai kepala charger yang gampang panas tanpa proteksi suhu?",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Kepastian aktivasi mode fast charging sekilas pandang lewat animasi mata interaktif",
-       "masalah_penonton": "Sering terkecoh mengira baterai sudah terisi cepat, padahal colokan longgar dan daya masuk lambat.",
-       "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
-       "hook": "Capek bolak-balik nyalain layar HP cuma buat mastiin daya cepatnya beneran jalan atau malah kendor?",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Proteksi tonjolan kamera ekstra tebal dari gesekan permukaan meja kasar dan trotoar",
-       "masalah_penonton": "Rasa waswas modul kamera boba iPhone baret ketika diletakkan terbalik di atas meja semen atau permukaan outdoor.",
-       "produk": "Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max",
-       "hook": "Bagian paling bikin deg-degan waktu naruh HP di meja kafe outdoor itu bukan bodi belakangnya, tapi tonjolan kameranya.",
-       "sumber": "berita"
-      },
-      {
-       "topik": "Pemanfaatan stabilisasi Action Mode dan efisiensi render video untuk alur kerja kreator mobile",
-       "masalah_penonton": "Kebutuhan merekam video jalan kaki yang mulus tanpa gimbal serta proses ekspor video konten yang bebas patah-patah.",
-       "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
-       "hook": "Merekam video stabil ala kamera sinema saat jalan cepat ternyata nggak wajib bawa gimbal berat kalau fitur ini dimaksimalkan.",
-       "sumber": "lab"
-      },
-      {
-       "topik": "Kepraktisan manajemen kabel tarik bebas kusut saat mobilitas padat di transportasi umum",
-       "masalah_penonton": "Kabel charger power bank sering tersangkut tali ransel atau terjepit pintu saat berdesakan di kereta dan busway.",
-       "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
-       "hook": "Pernah nggak kabel power bank kamu nyangkut di tas orang lain pas lagi buru-buru keluar dari gerbong KRL?",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "mahim": {
-    "nama": "Mahim",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Caption",
-    "hasil": {
-     "paket": [
-      {
-       "topik": "Pengawasan keamanan pengisian daya semalaman dengan sistem pendingin aktif dan pemantau watt digital",
-       "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
-       "tiktok": "Masih berani ngecas HP semalaman tanpa pantau suhunya? Charger GaN 45W RAPAtech ION ini dilengkapi layar daya dan pendingin untuk bantu cek pengisian daya. Cek keranjang kuning sekarang!",
-       "threads": "Ngecas HP sambil ditinggal tidur sering bikin kepikiran adaptor kepanasan. Buat yang butuh pantauan daya dan pendingin, ada Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin. Info lengkap di bio (link afiliasi)",
-       "facebook": "Kebiasaan mengisi daya ponsel semalaman terkadang memicu rasa khawatir terkait panas berlebih pada adaptor. Kehadiran Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin dapat menjadi opsi bagi pengguna yang ingin memantau output daya secara langsung melalui layar digital sekaligus memanfaatkan sistem pendingin pada adaptor GaN 45W ini saat pengisian daya berlangsung.",
-       "hashtag": [
-        "#ChargerGaN",
-        "#RAPAtech",
-        "#AksesorisHP",
-        "#GadgetLife"
-       ]
-      },
-      {
-       "topik": "Kepastian aktivasi mode fast charging sekilas pandang lewat animasi mata interaktif",
-       "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
-       "tiktok": "Sering nggak sadar HP ngecas lambat gara-gara colokan kendor? Charger TORRAS FlashEyes GaN 45W punya layar digital interaktif biar status daya langsung kelihatan. Yuk cek keranjang kuning!",
-       "threads": "Kadang malas bolak-balik menyalakan layar HP cuma untuk memastikan daya masuk normal. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif ini bisa jadi solusi penanda visual langsung pada colokan. (link afiliasi)",
-       "facebook": "Memastikan daya fast charging benar-benar masuk tanpa harus menyalakan layar ponsel berulang kali kini lebih mudah dilihat. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif menampilkan indikator langsung pada adaptor berteknologi GaN 45W ini, sehingga pengguna dapat mengetahui status pengisian daya secara sekilas.",
-       "hashtag": [
-        "#Torras",
-        "#ChargerTORRAS",
-        "#FastCharging",
-        "#TechGadget"
-       ]
-      },
-      {
-       "topik": "Proteksi tonjolan kamera ekstra tebal dari gesekan permukaan meja kasar dan trotoar",
-       "produk": "Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max",
-       "tiktok": "Meletakkan ponsel di permukaan kasar sering bikin waswas tonjolan kamera tergores. Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max hadir memberi proteksi ekstra. Klik keranjang kuning ya!",
-       "threads": "Bagi yang sering menaruh HP di meja kafe outdoor, perlindungan bodi dan area kamera sangat penting. Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max ini menggunakan bahan silikon cair dan mendukung fitur MagSafe. (link afiliasi)",
-       "facebook": "Bagi pengguna ponsel dengan tonjolan modul kamera, gesekan dengan permukaan meja semen atau area luar ruangan tentu menjadi kekhawatiran tersendiri. Case Getgard Liquid Silicone MagSafe untuk iPhone 18/17 Pro dan Pro Max dirancang dari bahan liquid silicone serta mendukung koneksi MagSafe guna melindungi bodi perangkat saat diletakkan di berbagai bidang permukaan.",
-       "hashtag": [
-        "#CaseiPhone",
-        "#Getgard",
-        "#iPhoneAccessories",
-        "#PelindungHP"
-       ]
-      },
-      {
-       "topik": "Pemanfaatan stabilisasi Action Mode dan efisiensi render video untuk alur kerja kreator mobile",
-       "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
-       "tiktok": "Bikin video stabil saat jalan cepat tanpa gimbal bisa memanfaatkan fitur ponsel. Unit iPhone 16 / 16 Plus second 128GB-512GB ini bisa jadi pilihan untuk kebutuhan rekam dan render video konten kreator. Cek keranjang kuning sekarang!",
-       "threads": "Kebutuhan rekam video yang minim guncangan dan render video cepat bisa dipenuhi lewat perangkat iPhone 16 / 16 Plus second 128GB-512GB. Ini adalah unit second atau bekas dengan varian kapasitas 128GB hingga 512GB. (link afiliasi)",
-       "facebook": "Kebutuhan alur kerja kreator konten mobile seperti perekaman video yang stabil serta proses render yang lancar dapat diakomodasi oleh perangkat ponsel mumpuni. Bagi yang mencari opsi perangkat bekas, iPhone 16 / 16 Plus second 128GB-512GB hadir sebagai pilihan unit second dengan kapasitas penyimpanan mulai dari 128GB hingga 512GB untuk mendukung aktivitas produksi video harian.",
-       "hashtag": [
-        "#iPhoneSecond",
-        "#iPhone16Second",
-        "#KontenKreator",
-        "#GadgetBekas"
-       ]
-      },
-      {
-       "topik": "Kepraktisan manajemen kabel tarik bebas kusut saat mobilitas padat di transportasi umum",
-       "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
-       "tiktok": "Situasi berdesakan di KRL atau busway rawan bikin kabel power bank nyangkut. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik bikin ngecas jadi lebih ringkas. Dapatkan di keranjang kuning!",
-       "threads": "Ngecas di transportasi umum sering ribet kalau kabel menjuntai ke mana-mana. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik memudahkan penyimpanan tanpa repot kabel kusut. (link afiliasi)",
-       "facebook": "Mobilitas tinggi saat menggunakan transportasi umum menuntut perangkat daya cadangan yang praktis dan tidak merepotkan. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik hadir dengan kapasitas daya 10.000mAh dan output PD40W, dilengkapi mekanisme kabel Type-C tarik terintegrasi sehingga meminimalkan risiko kabel tersangkut barang bawaan lain saat bepergian.",
-       "hashtag": [
-        "#PowerBank",
-        "#RAPAtech",
-        "#PowerBankKabelTarik",
-        "#KomuterLife"
-       ]
-      }
-     ]
-    }
-   },
-   "rahma": {
-    "nama": "Rahma",
-    "divisi": "Sekretariat",
-    "peran": "Sekretaris CEO",
-    "hasil": {
-     "laporan_ceo": "Selamat malam Pak Gembi. Laporan kerja tim malam ini: semua tugas selesai 100% (Gendol, Paero, Bonyek, Botak, dan Mahim). Tidak ada kendala maupun materi yang gagal diproduksi. Semua draf naskah, video Shorts global, dan 5 copy affiliate lokal telah rampung dan siap bapak tinjau.",
-     "perlu_dicek": [
-      "Final render video YouTube Shorts (Dancing Plague 1518) hasil edit Bonyek dan naskah Paero",
-      "Kesesuaian tautan produk dan 5 caption affiliate gadget dari Mahim & riset Botak",
-      "Persetujuan jadwal antrean sebelum Bapak posting secara manual"
-     ],
-     "antrean": [
-      {
-       "hari": "Hari 1",
-       "jam_wib": "12:15 WIB",
-       "platform": "TikTok / Shopee Video (Affiliate)",
-       "isi": "Pengawasan keamanan pengisian daya semalaman dengan sistem pendingin aktif dan pemantau watt digital",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 1",
-       "jam_wib": "21:00 WIB",
-       "platform": "YouTube Shorts (Global US/EU)",
-       "isi": "Hook: 'In 1518, hundreds danced until their hearts literally burst.'",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "12:30 WIB",
-       "platform": "Instagram Reels / TikTok (Affiliate)",
-       "isi": "Kepastian aktivasi mode fast charging sekilas pandang lewat animasi mata interaktif",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 2",
-       "jam_wib": "19:30 WIB",
-       "platform": "TikTok / Shopee Video (Affiliate)",
-       "isi": "Proteksi tonjolan kamera ekstra tebal dari gesekan permukaan meja kasar dan trotoar",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 3",
-       "jam_wib": "12:15 WIB",
-       "platform": "Instagram Reels / TikTok (Affiliate)",
-       "isi": "Pemanfaatan stabilisasi Action Mode dan efisiensi render video untuk alur kerja kreator mobile",
-       "status": "nunggu persetujuan CEO"
-      },
-      {
-       "hari": "Hari 3",
-       "jam_wib": "20:00 WIB",
-       "platform": "TikTok / Shopee Video (Affiliate)",
-       "isi": "Kepraktisan manajemen kabel tarik bebas kusut saat mobilitas padat di transportasi umum",
-       "status": "nunggu persetujuan CEO"
-      }
-     ]
-    }
-   }
-  },
-  "log": [
-   "Gendol trend hunter selesai",
-   "Paero naskah selesai",
-   "Bonyek editor video selesai",
-   "Botak riset produk selesai",
-   "Mahim caption selesai",
-   "Rahma sekretaris ceo selesai"
-  ],
-  "error": null
  }
 ]
