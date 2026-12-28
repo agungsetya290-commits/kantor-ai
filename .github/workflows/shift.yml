@@ -48,6 +48,13 @@ jobs:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
         run: python agents/post.py || true
 
+      - name: Salin ke Halaman Facebook
+        if: always()
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python agents/post_fb.py || true
+
       - name: Simpan hasil ke repo
         if: always()
         run: |
