@@ -1,5 +1,280 @@
 [
  {
+  "tanggal": "2026-12-28",
+  "jam": "15:00 WIB",
+  "status": "sebagian",
+  "model": "gemini-3.6-flash",
+  "agents": {
+   "gendol": {
+    "nama": "Gendol",
+    "divisi": "Shorts & Editor",
+    "peran": "Trend hunter",
+    "catatan": "12 judul terbaca dari RSS",
+    "hasil": {
+     "ide": [
+      {
+       "judul_kerja": "60-Second Microdrama: The Clockwork Curse of 1888",
+       "sudut": "Format microdrama horor 9:16 berdurasi 1 menit tanpa wajah (sudut pandang POV dengan narasi bahasa Inggris & efek suara mencekam) yang menceritakan misteri jam tua terkutuk dari abad ke-19.",
+       "kenapa_nonton": "Mengembangkan tren 'microdrama craze' di YouTube dengan menyajikan cerita horor sejarah secara episodik dan menggantung (cliffhanger) yang membuat penonton global ketagihan.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "Historical Ambience: Night Shift at a 19th-Century Asylum",
+       "sudut": "Audio ambience horor atmosferik yang dipadu fakta sejarah singkat (teks & narasi Inggris) tentang rumah sakit jiwa era Victoria, menggunakan visualisasi arsip tua tanpa memperlihatkan wajah pembuat konten.",
+       "kenapa_nonton": "Memanfaatkan tren dominasi audio dan Shorts di YouTube yang sangat disukai penonton luar negeri untuk relaksasi malam hari atau konten horor latar belakang.",
+       "sumber": "berita"
+      },
+      {
+       "judul_kerja": "The Uncanny Valley: Why 18th-Century Dolls Feel Alive",
+       "sudut": "Kisah sejarah psikologis singkat tentang fenomena Uncanny Valley pada boneka otomatis abad ke-18. Dikemas dengan narasi bahasa Inggris bernuansa horor imersif dan detail visual makro boneka tua.",
+       "kenapa_nonton": "Ide eksperimental yang mengkombinasikan fakta sejarah unik dan rasa takut alami manusia (eerie feel) tanpa perlu kamera depan, efektif memicu interaksi di kolom komentar.",
+       "sumber": "lab"
+      }
+     ]
+    }
+   },
+   "paero": {
+    "nama": "Paero",
+    "divisi": "Shorts & Editor",
+    "peran": "Naskah",
+    "hasil": {
+     "hook": "This 1888 clock doesn't tell time. It steals it.",
+     "naskah": [
+      {
+       "detik": "0-3",
+       "narasi": "This 1888 clock doesn't tell time. It steals it.",
+       "teks_layar": "[Top Frame: by Agung]\n[Glitch Effect] IT STEALS YOUR TIME"
+      },
+      {
+       "detik": "3-9",
+       "narasi": "I bought it at a shadowy antique shop. The owner warned me: 'Never let it strike midnight.'",
+       "teks_layar": "[Top Frame: by Agung]\n[Fade & Zoom Effect] 'NEVER LET IT STRIKE MIDNIGHT'"
+      },
+      {
+       "detik": "9-16",
+       "narasi": "At 11:59 PM, the brass gears suddenly ground backward, turning the air ice-cold.",
+       "teks_layar": "[Top Frame: by Agung]\n[Typewriter Effect + Screen Shake] 11:59 PM - GEARS REVERSING"
+      },
+      {
+       "detik": "16-24",
+       "narasi": "I tried to unplug it, but my hands aged right before my eyes. Wrinkles and black veins appeared.",
+       "teks_layar": "[Top Frame: by Agung]\n[Pulse Red Animation] RAPID AGING DETECTED"
+      },
+      {
+       "detik": "24-32",
+       "narasi": "The pendulum swung wildly as shadowy hands reached out from inside the wooden clock frame.",
+       "teks_layar": "[Top Frame: by Agung]\n[Flicker & Slide-Up Effect] THEY ARE COMING OUT"
+      },
+      {
+       "detik": "32-40",
+       "narasi": "It's 11:59 and 55 seconds. My heart is slowing down with every tick...",
+       "teks_layar": "[Top Frame: by Agung]\n[Warning Flash Effect] 5 SECONDS LEFT"
+      }
+     ],
+     "cta": "Would you try to smash the cursed clock, or just run for your life?",
+     "durasi_detik": 40
+    }
+   },
+   "bonyek": {
+    "nama": "Bonyek",
+    "divisi": "Shorts & Editor",
+    "peran": "Editor video",
+    "hasil": {
+     "shot": [
+      {
+       "detik": "0-3",
+       "visual": "Close-up jam dinding kuno berdebu buatan tahun 1888 dengan pencahayaan remang-remang dan efek vignetting gelap.",
+       "teks": "IT STEALS YOUR TIME",
+       "animasi_teks": "Glitch Effect (Durasi: 0.5 detik di awal)",
+       "transisi": "Cut",
+       "sfx": "Loud Clock Ticking + Glitch Sound Effect"
+      },
+      {
+       "detik": "3-9",
+       "visual": "Shot suasana toko barang antik yang gelap dan misterius, perlahan mendekati bayangan pemilik toko.",
+       "teks": "'NEVER LET IT STRIKE MIDNIGHT'",
+       "animasi_teks": "Fade & Zoom In Effect (Durasi: 1.0 detik)",
+       "transisi": "Fade to Black (Durasi: 0.5 detik)",
+       "sfx": "Creepy Ambient Riser + Whisper Sound"
+      },
+      {
+       "detik": "9-16",
+       "visual": "Extreme close-up pada roda gigi kuningan jam yang tiba-tiba berputar terbalik dengan efek embun es membeku di sekitar bingkai.",
+       "teks": "11:59 PM - GEARS REVERSING",
+       "animasi_teks": "Typewriter Effect + Screen Shake (Durasi: 2.0 detik)",
+       "transisi": "Camera Shake Flash",
+       "sfx": "Heavy Metallic Grinding Noise + Cold Wind Blow"
+      },
+      {
+       "detik": "16-24",
+       "visual": "Sudut pandang orang pertama (POV) melihat tangan sendiri yang keriput mendadak dan urat-urat hitam menyebar cepat saat mencoba mencabut kabel jam.",
+       "teks": "RAPID AGING DETECTED",
+       "animasi_teks": "Pulse Red Animation (Durasi: 1.5 detik berulang)",
+       "transisi": "Zoom Out Rapid",
+       "sfx": "Fast Heartbeat + Flesh Wrinkling Distortion Sound"
+      },
+      {
+       "detik": "24-32",
+       "visual": "Bandul jam bergoyang sangat kencang (unstable), tangan-tangan bayangan hitam keluar memanjang dari dalam bingkai jam kayu.",
+       "teks": "THEY ARE COMING OUT",
+       "animasi_teks": "Flicker & Slide-Up Effect (Durasi: 0.8 detik)",
+       "transisi": "Glitch Transition",
+       "sfx": "Ghostly Monster Growl + Pendulum Whoosh"
+      },
+      {
+       "detik": "32-40",
+       "visual": "POV narator dengan napas berat dan wajah pucat, jarum jam menunjukkan 11:59:55 dan layar perlahan memerah menyempit.",
+       "teks": "5 SECONDS LEFT",
+       "animasi_teks": "Warning Flash Effect (Durasi: 0.5 detik per kedipan)",
+       "transisi": "Fade Out to Black",
+       "sfx": "Slow Heavy Heartbeat + Flatline Sub-bass Drop"
+      }
+     ],
+     "musik": "Dark Suspense Cinematic Drone dengan detak jam (BPM melambat di 10 detik terakhir hingga flatline).",
+     "safe_area": "Format Vertikal 9:16 (TikTok/Reels/Shorts). Teks utama diletakkan di area tengah (center-middle) dengan margin aman 15% dari batas atas dan bawah.",
+     "by_agung": "Teks kecil 'by Agung' ditempatkan di posisi Top Center (bagian atas tengah frame), font Sans-Serif 12pt, opacity 70%, tanpa logo/watermark lain."
+    }
+   },
+   "botak": {
+    "nama": "Botak",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Riset produk",
+    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
+    "hasil": {
+     "ide": [
+      {
+       "topik": "Isolasi kebisingan area kerja untuk meningkatkan fokus saat mendengarkan audio harian",
+       "masalah_penonton": "Gagal fokus saat bekerja atau belajar di tempat umum karena suara sekitar yang bising dan kabel earphone melilit",
+       "produk": "Headphone Bluetooth JBL Tune 510BT",
+       "hook": "Sering hilang fokus gara-gara suara sekitar bising pas lagi kejar deadline?",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Pengisian daya aman dan optimal khusus seri iPhone Lightning untuk mencegah panas berlebih",
+       "masalah_penonton": "Khawatir memakai adaptor pengisi daya yang tidak presisi sehingga membuat bodi HP cepat panas",
+       "produk": "Charger RAPAtech 20W/30W Type-C ke Lightning untuk iPhone 11-14",
+       "hook": "Masih nekat pakai charger tanpa standar daya jelas buat iPhone kesayanganmu?",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Perlindungan benturan bodi dan modul kamera Seri Pro dengan dukungan daya magnetik MagSafe",
+       "masalah_penonton": "Khawatir bodi dan kamera HP flagship yang mahal retak akibat benturan keras saat beraktivitas",
+       "produk": "Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max",
+       "hook": "Pernah HP mahalmu terlempar dari meja dan bikin panik setengah mati?",
+       "sumber": "berita"
+      },
+      {
+       "topik": "Solusi daya darurat praktis tanpa repot membawa kabel terpisah saat bepergian",
+       "masalah_penonton": "Sering membawa powerbank tetapi lupa membawa kabel pengisi daya yang cocok saat di luar rumah",
+       "produk": "Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan",
+       "hook": "Bawa powerbank tapi kabelnya ketinggalan di rumah? Kebiasaan buruk yang bikin ribet!",
+       "sumber": "lab"
+      },
+      {
+       "topik": "Peredaman kebisingan aktif untuk akurasi pendengaran arah langkah musuh saat bermain game kompetitif",
+       "masalah_penonton": "Sering kalah bermain game mobile karena suara langkah musuh tertutup oleh suara bising sekitar",
+       "produk": "Headset gaming wireless ANC Noir Resonance",
+       "hook": "Sering kalah push rank gara-gara suara langkah musuh kedistorsi kebisingan luar?",
+       "sumber": "berita"
+      }
+     ]
+    }
+   },
+   "mahim": {
+    "nama": "Mahim",
+    "divisi": "Affiliate & Sosmed",
+    "peran": "Caption",
+    "hasil": {
+     "paket": [
+      {
+       "topik": "Isolasi kebisingan area kerja untuk meningkatkan fokus saat mendengarkan audio harian",
+       "produk": "Headphone Bluetooth JBL Tune 510BT",
+       "tiktok": "Sering hilang fokus pas lagi kejar deadline gara-gara suara bising sekitar? Kabel earphone yang melilit juga bikin makin risih saat kerja. Saatnya beralih ke Headphone Bluetooth JBL Tune 510BT untuk bantu jaga konsentrasi kamu. Cek produknya sekarang di keranjang kuning!",
+       "threads": "Bekerja atau belajar di tempat umum memang rawan bikin hilang fokus karena suara bising sekitar. Menggunakan Headphone Bluetooth JBL Tune 510BT bisa bantu kamu tetap fokus mendengarkan audio harian tanpa repot urusan kabel. (link afiliasi)",
+       "facebook": "Suara bising di tempat umum sering kali jadi penghambat utama saat harus fokus mengejar deadline. Ditambah lagi masalah kabel earphone melilit yang kurang nyaman. Untuk menjaga fokus saat mendengarkan audio harian, Headphone Bluetooth JBL Tune 510BT hadir memberikan kenyamanan koneksi nirkabel tanpa ribet. Solusi praktis untuk meningkatkan efisiensi kerja kamu.",
+       "hashtag": [
+        "#JBLTune510BT",
+        "#HeadphoneBluetooth",
+        "#FokusKerja",
+        "#AudioHarian"
+       ]
+      },
+      {
+       "topik": "Pengisian daya aman dan optimal khusus seri iPhone Lightning untuk mencegah panas berlebih",
+       "produk": "Charger RAPAtech 20W/30W Type-C ke Lightning untuk iPhone 11-14",
+       "tiktok": "Kesehatan perangkat iPhone itu penting, jadi pastikan memilih pengisi daya yang tepat. Pakai Charger RAPAtech 20W/30W Type-C ke Lightning untuk iPhone 11-14 agar proses pengisian daya optimal tanpa bikin bodi HP cepat panas. Klik keranjang kuning buat dapatkan produknya!",
+       "threads": "Khawatir bodi iPhone cepat panas saat diisi daya? Memakai adaptor pengisi daya yang presisi adalah kuncinya. Charger RAPAtech 20W/30W Type-C ke Lightning untuk iPhone 11-14 dirancang khusus agar pengisian daya tetap aman dan optimal. (link afiliasi)",
+       "facebook": "Memilih adaptor pengisi daya untuk iPhone seri 11 hingga 14 memang tidak boleh sembarangan. Pengisi daya yang kurang presisi sering kali membuat bodi ponsel terasa cepat panas dan memicu rasa khawatir. Charger RAPAtech 20W/30W Type-C ke Lightning untuk iPhone 11-14 memberikan solusi pengisian daya yang optimal dan aman untuk kebutuhan harian kamu.",
+       "hashtag": [
+        "#RAPAtech",
+        "#ChargeriPhone",
+        "#TypeCkeLightning",
+        "#PengisianDaya"
+       ]
+      },
+      {
+       "topik": "Perlindungan benturan bodi dan modul kamera Seri Pro dengan dukungan daya magnetik MagSafe",
+       "produk": "Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max",
+       "tiktok": "Momen paling bikin deg-degan itu waktu HP kesayangan tersenggol lalu jatuh dari meja. Lindungi bodi dan modul kamera Seri Pro kamu dengan Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max. Langsung amankan di keranjang kuning ya!",
+       "threads": "Bodi dan modul kamera HP flagship riskan retak kalau terkena benturan keras saat beraktivitas. Kamu bisa pakai Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max yang sudah mendukung fitur magnetik MagSafe sekaligus memberi perlindungan ekstra. (link afiliasi)",
+       "facebook": "Bagi pemilik iPhone Seri Pro dan Pro Max, perlindungan bodi serta modul kamera tentu jadi prioritas utama saat beraktivitas harian. Benturan keras yang tak disengaja bisa berakibat fatal pada bodi ponsel ini. Case RAPAtech Aero Hybrid MagSafe untuk iPhone 17/18 Pro dan Pro Max hadir memberikan perlindungan dari benturan sekaligus kemudahan pengisian daya magnetik MagSafe secara praktis.",
+       "hashtag": [
+        "#RAPAtechAeroHybrid",
+        "#CaseMagSafe",
+        "#iPhonePro",
+        "#PelindungHP"
+       ]
+      },
+      {
+       "topik": "Solusi daya darurat praktis tanpa repot membawa kabel terpisah saat bepergian",
+       "produk": "Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan",
+       "tiktok": "Percuma bawa powerbank kalau kabel pengisi dayanya malah ketinggalan di rumah! Makanya pilih Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan biar nggak ribet lagi saat bepergian. Tap keranjang kuning sekarang juga!",
+       "threads": "Suka kesal tidak sih sudah siap membawa powerbank tapi pas mau dipakai kabelnya malah ketinggalan? Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan bisa jadi solusi daya darurat praktis tanpa harus membawa kabel terpisah. (link afiliasi)",
+       "facebook": "Bepergian ke luar rumah sering kali membutuhkan penyuplai daya darurat untuk smartphone. Sayangnya, kebiasaan membawa powerbank tanpa kabel pengisi daya yang cocok kerap terjadi dan merepotkan. Power bank RAPAtech Origin Link 10.000mAh PD22.5W kabel bawaan memberikan kemudahan karena kabel pengisi daya sudah terintegrasi langsung, siap dipakai kapan saja.",
+       "hashtag": [
+        "#PowerBankRAPAtech",
+        "#RAPAtechOriginLink",
+        "#PowerBankKabelBawaan",
+        "#SolusiDaya"
+       ]
+      },
+      {
+       "topik": "Peredaman kebisingan aktif untuk akurasi pendengaran arah langkah musuh saat bermain game kompetitif",
+       "produk": "Headset gaming wireless ANC Noir Resonance",
+       "tiktok": "Main game kompetitif butuh pendengaran presisi tanpa terganggu kebisingan sekitar. Biar suara langkah musuh tidak tertutup dan tetap terdengar jelas, pakai Headset gaming wireless ANC Noir Resonance. Dapatkan sekarang lewat keranjang kuning!",
+       "threads": "Sering kalah push rank gara-gara suara langkah musuh tertutup bisingnya lingkungan sekitar? Kamu butuh Headset gaming wireless ANC Noir Resonance dengan peredaman kebisingan aktif untuk akurasi pendengaran yang lebih baik saat main game. (link afiliasi)",
+       "facebook": "Dalam permainan game mobile kompetitif, kejelasan audio sangat menentukan hasil pertandingan. Suara bising lingkungan sekitar kerap menyamarkan langkah kaki musuh yang mendekat. Headset gaming wireless ANC Noir Resonance hadir dengan fitur peredaman kebisingan aktif (ANC) untuk membantu pemain mendengar detail audio dan arah pergerakan musuh dengan lebih akurat.",
+       "hashtag": [
+        "#NoirResonance",
+        "#HeadsetGaming",
+        "#WirelessANC",
+        "#GamingAudio"
+       ]
+      }
+     ]
+    }
+   },
+   "rahma": {
+    "nama": "Rahma",
+    "divisi": "Sekretariat",
+    "peran": "Sekretaris CEO",
+    "hasil": {
+     "gagal": "batas waktu shift tercapai, agent ini dilewati"
+    },
+    "error": "batas waktu shift tercapai, agent ini dilewati"
+   }
+  },
+  "log": [
+   "Gendol trend hunter selesai",
+   "Paero naskah selesai",
+   "Bonyek editor video selesai",
+   "Botak riset produk selesai",
+   "Mahim caption selesai",
+   "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
+  ],
+  "error": "1 agent gagal: batas waktu shift tercapai, agent ini dilewati"
+ },
+ {
   "tanggal": "2026-12-27",
   "jam": "19:00 WIB",
   "status": "selesai",
@@ -1612,96 +1887,5 @@
    "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
   ],
   "error": "4 agent gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
- },
- {
-  "tanggal": "2026-12-21",
-  "jam": "23:00 WIB",
-  "status": "sebagian",
-  "model": "gemini-3.5-flash",
-  "agents": {
-   "gendol": {
-    "nama": "Gendol",
-    "divisi": "Shorts & Editor",
-    "peran": "Trend hunter",
-    "catatan": "12 judul terbaca dari RSS",
-    "hasil": {
-     "ide": [
-      {
-       "judul_kerja": "60-Second Micro-Horror: The Phantom Radio of 1942",
-       "sudut": "Memanfaatkan tren 'microdrama craze' (Fast Company) dengan format horor atmosferik POV tanpa wajah, menggunakan efek suara audio tua dan visual b-roll sejarah yang mencekam.",
-       "kenapa_nonton": "Format microdrama terbukti memicu rasa penasaran tinggi dalam waktu singkat, memadukan sejarah nyata radio era Pede II dengan ketakutan horor supranatural yang disukai penonton global.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "Forgotten History: The Dancing Plague (Rainy Ambience Edition)",
-       "sudut": "Naskah narasi bahasa Inggris yang membawakan kisah sejarah aneh 1518, dilapisi visual estetis 9:16 abad pertengahan dan latar suara hujan (ambience) untuk memaksimalkan penonton layar kaca/TV (RouteNote 2026 TV trends).",
-       "kenapa_nonton": "Kombinasi edukasi sejarah kelam dan audio ambience rileks-tapi-mencengangkan cocok untuk penonton luar negeri yang suka mendengarkan cerita misteri di malam hari.",
-       "sumber": "berita"
-      },
-      {
-       "judul_kerja": "Creepypasta Ambience: Letters From an Empty Lighthouse",
-       "sudut": "Murni audio-visual tanpa wajah (faceless) yang berfokus pada suasana mercusuar terisolasi saat badai, diiringi narasi fiksi horor gothic berbahasa Inggris dari catatan harian penjaga yang hilang.",
-       "kenapa_nonton": "Menjual atmosfer kesepian dan ketakutan kosmik yang sangat dicari oleh komunitas pencinta horor/ambience luar negeri untuk didengarkan pakai earphone.",
-       "sumber": "lab"
-      }
-     ]
-    }
-   },
-   "paero": {
-    "nama": "Paero",
-    "divisi": "Shorts & Editor",
-    "peran": "Naskah",
-    "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
-   },
-   "bonyek": {
-    "nama": "Bonyek",
-    "divisi": "Shorts & Editor",
-    "peran": "Editor video",
-    "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
-   },
-   "botak": {
-    "nama": "Botak",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Riset produk",
-    "catatan": "12 judul berita, giliran 5 dari 58 produk afiliasi",
-    "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-   },
-   "mahim": {
-    "nama": "Mahim",
-    "divisi": "Affiliate & Sosmed",
-    "peran": "Caption",
-    "hasil": {
-     "gagal": "bahan dari agent sebelumnya kosong, agent ini dilewati"
-    },
-    "error": "bahan dari agent sebelumnya kosong, agent ini dilewati"
-   },
-   "rahma": {
-    "nama": "Rahma",
-    "divisi": "Sekretariat",
-    "peran": "Sekretaris CEO",
-    "hasil": {
-     "gagal": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-    },
-    "error": "semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-   }
-  },
-  "log": [
-   "Gendol trend hunter selesai",
-   "Paero gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
-   "Bonyek gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
-   "Botak gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)",
-   "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
-   "Rahma gagal: semua model gagal; terakhir: HTTP 429 (gemini-3.5-flash)"
-  ],
-  "error": "5 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
  }
 ]
