@@ -5,12 +5,14 @@ Diam saja kalau FB_PAGE_TOKEN belum diisi.
 Sekali jalan maksimal 1 post, hanya yang tayang di Threads dalam JENDELA_JAM
 terakhir, jadi antrean lama tidak ikut membanjiri Halaman.
 """
-import json, os, sys, urllib.error, urllib.parse, urllib.request
+import json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANTREAN = os.path.join(ROOT, "data", "antrean.json")
-TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip(' \t\r\n",')
+_isi = os.environ.get("FB_PAGE_TOKEN", "")
+_cocok = re.search(r"EA[A-Za-z0-9_-]{40,}", _isi)  # toleran kalau satu baris JSON ikut tersalin
+TOKEN = _cocok.group(0) if _cocok else _isi.strip()
 BASE = os.environ.get("FB_API", "https://graph.facebook.com/v27.0")
 HALAMAN = os.environ.get("FB_HALAMAN", "1636227042899907")  # Acuan Belanja; ID publik, bukan rahasia
 WIB = timezone(timedelta(hours=7))
