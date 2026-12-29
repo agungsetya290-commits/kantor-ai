@@ -12,6 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANTREAN = os.path.join(ROOT, "data", "antrean.json")
 TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip()
 BASE = os.environ.get("FB_API", "https://graph.facebook.com/v27.0")
+HALAMAN = os.environ.get("FB_HALAMAN", "1636227042899907")  # Acuan Belanja; ID publik, bukan rahasia
 WIB = timezone(timedelta(hours=7))
 FORMAT = "%Y-%m-%d %H:%M WIB"
 JENDELA_JAM = 12
@@ -57,8 +58,8 @@ def main():
     try:
         # "category" hanya ada di Halaman; token pribadi ditolak di sini.
         hal = http("/me?fields=id,name,category")
-        if not hal.get("category"):
-            print("[fb] token bukan token Halaman, batal", file=sys.stderr)
+        if not hal.get("category") or str(hal.get("id")) != HALAMAN:
+            print(f"[fb] token bukan milik Halaman Acuan Belanja ({hal.get('name')}), batal", file=sys.stderr)
             return 1
         print(f"[fb] Halaman: {hal.get('name')}")
     except Exception as e:
