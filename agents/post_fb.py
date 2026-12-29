@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Salin post yang sudah tayang di Threads ke Halaman Facebook.
 
-Diam saja kalau FB_PAGE_ID / FB_PAGE_TOKEN belum diisi.
+Diam saja kalau FB_PAGE_TOKEN belum diisi.
 Sekali jalan maksimal 1 post, hanya yang tayang di Threads dalam JENDELA_JAM
 terakhir, jadi antrean lama tidak ikut membanjiri Halaman.
 """
@@ -10,7 +10,6 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANTREAN = os.path.join(ROOT, "data", "antrean.json")
-PAGE = os.environ.get("FB_PAGE_ID", "").strip()
 TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip()
 BASE = os.environ.get("FB_API", "https://graph.facebook.com/v23.0")
 WIB = timezone(timedelta(hours=7))
@@ -44,8 +43,8 @@ def pilih(antrean, now):
 
 
 def main():
-    if not PAGE or not TOKEN:
-        print("[fb] FB_PAGE_ID / FB_PAGE_TOKEN belum diisi, dilewati")
+    if not TOKEN:
+        print("[fb] FB_PAGE_TOKEN belum diisi, dilewati")
         return 0
     now = datetime.now(WIB)
     with open(ANTREAN, encoding="utf-8") as f:
@@ -56,9 +55,12 @@ def main():
         return 0
 
     try:
-        if str(http("/me?fields=id").get("id")) != PAGE:
-            print("[fb] token bukan milik Halaman ini (token pribadi?), batal", file=sys.stderr)
+        # "category" hanya ada di Halaman; token pribadi ditolak di sini.
+        hal = http("/me?fields=id,name,category")
+        if not hal.get("category"):
+            print("[fb] token bukan token Halaman, batal", file=sys.stderr)
             return 1
+        print(f"[fb] Halaman: {hal.get('name')}")
     except Exception as e:
         rinci = e.read().decode()[:300] if isinstance(e, urllib.error.HTTPError) else str(e)
         print(f"[fb] token gagal dicek: {rinci}", file=sys.stderr)
@@ -66,7 +68,7 @@ def main():
 
     kode = 1
     try:
-        hasil = http(f"/{PAGE}/feed", {"message": a["teks"].strip(), "link": a["link"].strip()})
+        hasil = http(f"/{hal['id']}/feed", {"message": a["teks"].strip(), "link": a["link"].strip()})
         a["fb_terkirim"] = now.strftime(FORMAT)
         a["fb_post_id"] = hasil.get("id")
         a.pop("fb_error", None)
