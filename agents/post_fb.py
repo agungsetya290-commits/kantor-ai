@@ -11,7 +11,7 @@ from datetime import datetime, timedelta, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANTREAN = os.path.join(ROOT, "data", "antrean.json")
 TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip()
-BASE = os.environ.get("FB_API", "https://graph.facebook.com/v23.0")
+BASE = os.environ.get("FB_API", "https://graph.facebook.com/v27.0")
 WIB = timezone(timedelta(hours=7))
 FORMAT = "%Y-%m-%d %H:%M WIB"
 JENDELA_JAM = 12
