@@ -242,7 +242,7 @@ Skema: {{"shot":[{{"detik":"","visual":"","teks":"","animasi_teks":"","transisi"
     sari = kerja("botak", "Botak", "Affiliate & Sosmed", "Riset produk", f"""Kamu Botak, karyawan riset produk affiliate gadget. Judul berita gadget hari ini:
 {json.dumps(gadget, ensure_ascii=False)}
 
-NICHE KANTOR INI: HP, tablet, aksesorisnya, dan barang lain yang ada di daftar produk giliran ini.
+NICHE KANTOR INI: HP, tablet, aksesorisnya, kebutuhan rumah tangga dan harian, dan barang lain yang ada di daftar produk giliran ini.
 Tiap ide harus sesuai jenis produknya. Jangan membahas produk di luar daftar, dan jangan memaksakan topik charger ke produk lain.
 Untuk produk "second" (HP bekas): jangan menyebut atau menyiratkan kondisi fisik, kesehatan baterai, kelengkapan, garansi, atau keaslian.
 
