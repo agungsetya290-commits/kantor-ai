@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANTREAN = os.path.join(ROOT, "data", "antrean.json")
-TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip()
+TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip(' \t\r\n",')
 BASE = os.environ.get("FB_API", "https://graph.facebook.com/v27.0")
 HALAMAN = os.environ.get("FB_HALAMAN", "1636227042899907")  # Acuan Belanja; ID publik, bukan rahasia
 WIB = timezone(timedelta(hours=7))
