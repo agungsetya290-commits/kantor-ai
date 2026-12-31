@@ -1,7 +1,7 @@
 {
- "tanggal": "2026-12-30",
+ "tanggal": "2026-12-31",
  "jam": "15:00 WIB",
- "status": "sebagian",
+ "status": "selesai",
  "model": "gemini-3.6-flash",
  "agents": {
   "gendol": {
@@ -12,21 +12,21 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "60-Second Microdrama: The Flannan Isles Disappearance",
-      "sudut": "Format microdrama sejarah episodik tanpa wajah yang menceritakan misteri hilangnya 3 penjaga mercusuar tahun 1900 menggunakan narasi bahasa Inggris yang intens, efek suara atmosferik, dan visual arsip vintage.",
-      "kenapa_nonton": "Mengapresiasi tren 'microdrama' dan sejarah singkat yang sedang naik daun di YouTube, memberikan sensasi cliffhanger cepat yang bikin audiens global penasaran lanjut ke episode berikutnya.",
+      "judul_kerja": "Microdrama Horror: The 3 A.M. Midnight Bus",
+      "sudut": "Memanfaatkan tren microdrama di YouTube dengan format cerita horor pendek 60 detik berdurasi cepat, sinematik tanpa wajah (POV orang pertama), dan visual suasana malam terisolasi dengan suara narasi Bahasa Inggris yang berat.",
+      "kenapa_nonton": "Penonton luar negeri menyukai format microdrama suspenseful yang langsung masuk ke konflik dalam 3 detik pertama dengan ambience suara hujan dan distorsi audio mencekam.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "Community Lore: The Sound That Wasn't Supposed to Be Recorded",
-      "sudut": "Eksperimen audio horor atmosferik yang memutar ulang rekaman audio sejarah misterius (seperti UVB-76 atau Eerie Space Sounds) dengan visual animasi cinemagraph, lalu meminta komunitas audiens menebak/menceritakan teori mereka di kolom komentar.",
-      "kenapa_nonton": "Memanfaatkan tren 2026 di mana hiburan dimulai dari keterlibatan komunitas (community-driven), memicu diskusi aktif penonton internasional di kolom komentar.",
+      "judul_kerja": "Forgotten History: The Eerie Curse of the Winchester House",
+      "sudut": "Rangkuman sejarah singkat bergenre horor atmosferik yang menceritakan arsitektur aneh rumah berpintu buntu tanpa menampilkan wajah kreator, memanfaatkan visual foto/video arsip tua dan musik latar dark ambient.",
+      "kenapa_nonton": "Komunitas penggemar misteri sejarah di pasar global tertarik pada fakta unik tempat-tempat berhantu yang dikemas secara estetis dan cepat.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "3D Ambience Horror: Lost in the 1800s London Fog",
-      "sudut": "Pengalaman audio 8D/spatial binaural tanpa wajah yang membawa penonton merasakan suasana mencekam lorong tua London abad ke-19 hanya melalui visual pergerakan kamera first-person (POV) dan soundscape langkah kaki misterius.",
-      "kenapa_nonton": "Menyasar pencinta ambience horor immersif di luar negeri yang mencari konten relaksasi murni bernuansa seram menggunakan headphone.",
+      "judul_kerja": "Cursed Rain Ambience: 60 Seconds in an Abandoned Monastery",
+      "sudut": "Menggabungkan tren audio relaksasi/ambience dengan elemen horor psikologis halus; visual 9:16 loop visual lorong tua diguyur hujan deras dengan narasi fakta kelam masa lalu tempat tersebut.",
+      "kenapa_nonton": "Memberikan pengalaman audio imersif (ASMR/binaural) yang memanjakan penonton pencari suasana (ambience lover) sekaligus memberi sensasi merinding ringan.",
       "sumber": "lab"
      }
     ]
@@ -37,41 +37,46 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "Three lighthouse keepers vanished without a trace, leaving a chilling mystery behind.",
+    "hook": "Never get on a midnight bus if the driver has no reflection.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "Three lighthouse keepers vanished without a trace into thin air.",
-      "teks_layar": "[Top Frame: by Agung] - [Text Effect: Typewriter Fade] 1900: The Flannan Isles Disappearance"
+      "narasi": "Never get on a midnight bus if the driver has no reflection.",
+      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Glitch & Shake] DON'T LOOK AT THE DRIVER"
      },
      {
-      "detik": "3-9",
-      "narasi": "December 1900. A relief ship arrived at the remote tower, finding the gate locked from inside.",
-      "teks_layar": "[Top Frame: by Agung] - [Text Effect: Glitch & Slide Up] Locked From The Inside"
+      "detik": "3-8",
+      "narasi": "It was 3 AM, rain pouring down. I boarded the last bus home, completely exhausted.",
+      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Typewriter] 3:00 AM - Rainy Night"
      },
      {
-      "detik": "9-16",
-      "narasi": "Inside: an untouched meal on the table, stopped clocks, and two missing raincoats.",
-      "teks_layar": "[Top Frame: by Agung] - [Text Effect: Zoom-In Flicker] Clocks Stopped. Meal Untouched."
+      "detik": "8-15",
+      "narasi": "As we passed the streetlights, I checked the driver's rearview mirror. The seat was empty.",
+      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Red Glow & Zoom] THE MIRROR WAS EMPTY"
      },
      {
-      "detik": "16-24",
-      "narasi": "The logbook detailed severe, terrifying storms... yet nearby ships reported completely calm seas.",
-      "teks_layar": "[Top Frame: by Agung] - [Text Effect: Kinetic Text Shake] Logbook: Phantom Storms Recorded"
+      "detik": "15-23",
+      "narasi": "Yet, the steering wheel kept turning by itself, speeding faster into the pitch black fog.",
+      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Text Distortion] DRIVING INTO THE DARK"
      },
      {
-      "detik": "24-31",
-      "narasi": "The final entry simply read: 'God is over all.' Then... absolute silence.",
-      "teks_layar": "[Top Frame: by Agung] - [Text Effect: Blur to Clear Glow] 'God is over all...'"
+      "detik": "23-31",
+      "narasi": "I ran to the exit doors, pounding frantically, but they were sealed shut. Then a cold whisper echoed behind my ear...",
+      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Fast Slide Up] DOORS ARE LOCKED"
      },
      {
-      "detik": "31-38",
-      "narasi": "No bodies were ever found. Did a giant rogue wave take them, or did something darker happen?",
-      "teks_layar": "[Top Frame: by Agung] - [Text Effect: Pulse & Bounce] A Rogue Wave... Or Something Darker?"
+      "detik": "31-37",
+      "narasi": "'This bus doesn't make stops for the living.'",
+      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Horror Pulse & Flicker] 'NO STOPS FOR THE LIVING'"
+     },
+     {
+      "detik": "37-42",
+      "narasi": "If this bus pulled up in front of you tonight... would you step inside?",
+      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Slow Fade-In Zoom] WOULD YOU STEP INSIDE?"
      }
     ],
-    "cta": "Did the sea claim them, or was it something unknown? Comment your theory below!",
-    "durasi_detik": 38
+    "cta": "If this bus pulled up in front of you tonight... would you step inside?",
+    "durasi_detik": 42
    }
   },
   "bonyek": {
@@ -82,56 +87,64 @@
     "shot": [
      {
       "detik": "0-3",
-      "visual": "Cinematic dark shot of an old isolated lighthouse during stormy fog, slow zoom in",
-      "teks": "1900: The Flannan Isles Disappearance",
-      "animasi_teks": "Typewriter Fade (0.5s)",
-      "transisi": "Fade to Black (0.3s)",
-      "sfx": "Wind howling & typewriter sound"
+      "visual": "Close-up jalanan malam hari yang sepi dengan bus kota tua melintas di tengah hujan deras, suasana gelap mencekam.",
+      "teks": "DON'T LOOK AT THE DRIVER",
+      "animasi_teks": "Glitch & Shake (durasi 0.5 detik di awal)",
+      "transisi": "Cut To",
+      "sfx": "Suara petir menyambar keras dan deru mesin bus malam"
      },
      {
-      "detik": "3-9",
-      "visual": "Archival footage style of relief ship approaching rocky island cliff with locked iron gate",
-      "teks": "Locked From The Inside",
-      "animasi_teks": "Glitch & Slide Up (0.8s)",
-      "transisi": "Wipe Left (0.4s)",
-      "sfx": "Low ship horn rumble & metallic lock clink"
+      "detik": "3-8",
+      "visual": "POV penumpang di dalam bus sepi yang basah oleh rintik hujan pada kaca jendela.",
+      "teks": "3:00 AM - Rainy Night",
+      "animasi_teks": "Typewriter Effect (durasi 1.5 detik)",
+      "transisi": "Dissolve",
+      "sfx": "Suara ritmis wiper kaca dan rintik hujan deras"
      },
      {
-      "detik": "9-16",
-      "visual": "Montage macro shots: untouched vintage dinner table, antique stopped clock, empty coat rack",
-      "teks": "Clocks Stopped. Meal Untouched.",
-      "animasi_teks": "Zoom-In Flicker (0.6s)",
-      "transisi": "Dissolve (0.5s)",
-      "sfx": "Clock ticking stopping abruptly & subtle horror riser"
+      "detik": "8-15",
+      "visual": "Kamera melakukan slow zoom-in ke spion tengah sopir, memperlihatkan kursi kemudi yang kosong tanpa bayangan.",
+      "teks": "THE MIRROR WAS EMPTY",
+      "animasi_teks": "Red Glow & Zoom In (durasi 1.0 detik)",
+      "transisi": "Flash Black",
+      "sfx": "Suara detak jantung (heartbeat) dan riset frekuensi rendah (horror drone)"
      },
      {
-      "detik": "16-24",
-      "visual": "Split screen effect: chaotic stormy weather vs calm serene ocean waves",
-      "teks": "Logbook: Phantom Storms Recorded",
-      "animasi_teks": "Kinetic Text Shake (0.7s)",
-      "transisi": "Glitch Transition (0.3s)",
-      "sfx": "Thunderclap explosion & paper rustle"
+      "detik": "15-23",
+      "visual": "Setir mobil berputar sendiri secara tajam, bus melaju makin kencang menembus kabut hitam pekat.",
+      "teks": "DRIVING INTO THE DARK",
+      "animasi_teks": "Text Distortion (durasi 0.8 detik)",
+      "transisi": "Whip Pan Left",
+      "sfx": "Suara ban berdecit tajam dan hembusan angin kencang"
      },
      {
-      "detik": "24-31",
-      "visual": "Close up on weathered old logbook text fading into pitch black water shadow",
-      "teks": "'God is over all...'",
-      "animasi_teks": "Blur to Clear Glow (1.0s)",
-      "transisi": "Fade to Dark (0.5s)",
-      "sfx": "Deep bass sub-drop & eerie ethereal chime"
+      "detik": "23-31",
+      "visual": "Karakter berlari ke arah pintu keluar, menggedor pintu kaca secara histeris yang ter kunci rapat.",
+      "teks": "DOORS ARE LOCKED",
+      "animasi_teks": "Fast Slide Up (durasi 0.4 detik)",
+      "transisi": "Glitch Transition",
+      "sfx": "Suara gedoran kaca pintu keras dan napas panik terengah-engah"
      },
      {
-      "detik": "31-38",
-      "visual": "Massive dark rogue wave crashing into sea abyss, dynamic CTA text prompt on screen",
-      "teks": "A Rogue Wave... Or Something Darker?",
-      "animasi_teks": "Pulse & Bounce (0.8s)",
-      "transisi": "Fade Out to Black (1.0s)",
-      "sfx": "Water impact wave crash & dark suspense hit"
+      "detik": "31-37",
+      "visual": "Layar menjadi sangat redup dengan siluet hitam mendekat dan berbisik tepat di telinga.",
+      "teks": "'NO STOPS FOR THE LIVING'",
+      "animasi_teks": "Horror Pulse & Flicker (durasi 1.2 detik)",
+      "transisi": "Fade to Black",
+      "sfx": "Bisikan gaib bergaung (creepy whisper) dan efek bass drop berat"
+     },
+     {
+      "detik": "37-42",
+      "visual": "Bus berhenti perlahan di halte sepi malam hari, pintu bus terbuka sendiri memperlihatkan kegelapan total di dalamnya.",
+      "teks": "WOULD YOU STEP INSIDE?",
+      "animasi_teks": "Slow Fade-In Zoom (durasi 2.0 detik)",
+      "transisi": "Slow Fade Out",
+      "sfx": "Suara pintu bus berderit terbuka dan wind chime horor"
      }
     ],
-    "musik": "Dark mysterious ambient synth horror music, volume ducking to -18dB during voiceover, swelling on transitions",
-    "safe_area": "9:16 Vertical format (TikTok/Reels/Shorts), main text positioned within middle 70% frame to avoid UI overlap",
-    "by_agung": "Posisi tulisan 'by Agung' berada di top center frame, font sans-serif kecil, opacity 75%, statis dari detik 0-38"
+    "musik": "Dark Ambient Horror Synth dengan tempo lambat dan riser ketegangan tinggi konsisten dari detik 0-42",
+    "safe_area": "Format 9:16 vertikal, area aman teks di bagian 20% - 80% layar agar tidak tertutup tombol UI TikTok/Reels/Shorts",
+    "by_agung": "Teks kecil 'by Agung' ditempatkan secara permanen di posisi Atas Tengah (Top-Center), font Sans-Serif ukuran 14pt, warna putih opacity 70% dari detik 0-42"
    }
   },
   "botak": {
@@ -142,38 +155,38 @@
    "hasil": {
     "ide": [
      {
-      "topik": "Perlindungan perangkat gadget dari rembesan air di saku pakaian saat berkendara di musim hujan",
-      "masalah_penonton": "Khawatir HP atau barang elektronik di dalam saku celana basah kuyup terkena hujan deras saat naik motor",
-      "produk": "Jas hujan Kangaroo Raincoat dewasa pria wanita dengan saku depan",
-      "hook": "Jangan biarkan HP belasan juta lu mati konyol cuma gara-gara rembesan air hujan saat naik motor!",
+      "topik": "Kepraktisan pengisian daya simultan lintas ekosistem (iOS dan Android) untuk mobilitas tinggi",
+      "masalah_penonton": "Repot membawa banyak adaptor berbeda saat harus mengisi daya iPhone dan HP Samsung secara bersamaan saat bepergian",
+      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
+      "hook": "Ngapain bikin tas penuh adaptor beda-beda kalau satu kepala charger 60W ini bisa ngebut isi daya iPhone dan Samsung sekaligus?",
       "sumber": "lab"
      },
      {
-      "topik": "Peningkatan estetika area meja belajar dengan pencahayaan visual dan audio interaktif",
-      "masalah_penonton": "Suasana meja kerja atau belajar terasa sepi dan membosankan tanpa hiasan yang fungsional",
-      "produk": "Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB",
-      "hook": "Setup meja lu masih polosan? Tambahin robot mini ini biar estetik sekaligus bisa nyetel musik!",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Dukungan daya tahan audio luar ruangan untuk kelancaran acara kumpul komunitas",
-      "masalah_penonton": "Speaker portable sering mati di tengah acara outdoor karena daya baterai yang tidak tahan lama",
-      "produk": "Speaker Bluetooth portable JBL Charge 6",
-      "hook": "Acara nongkrong outdoor mendadak garing gara-gara speaker kehabisan daya? Ini solusinya!",
+      "topik": "Keamanan standar sertifikasi MFi untuk menjaga stabilitas daya pada iPhone seri Lightning",
+      "masalah_penonton": "Khawatir daya tidak stabil dari adaptor tidak resmi dapat menurunkan kesehatan baterai pada iPhone port Lightning",
+      "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
+      "hook": "Masih pakai iPhone port Lightning? Jangan asal colok adaptor kalau tak mau kesehatan baterai kamu terjun bebas!",
       "sumber": "berita"
      },
      {
-      "topik": "Kenyamanan profil suara audio ringkas untuk menemani aktivitas komuting harian",
-      "masalah_penonton": "Telinga terasa lelah dan tidak nyaman menggunakan earphone berkarakter suara cempreng selama perjalanan",
-      "produk": "TWS earbuds JBL Wave 200",
-      "hook": "Bosen dengar audio cempreng pas perjalanan commute sehari-hari? Earbuds ringkas ini jawabannya.",
+      "topik": "Peningkatan elemen visual interaktif pada setup meja kerja melalui indikator daya berekspresi",
+      "masalah_penonton": "Meja kerja terasa monoton dan membosankan tanpa dekorasi gadget unik yang tetap fungsional",
+      "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
+      "hook": "Charger mana lagi yang punya ekspresi mata lucu sesuai status pengisian daya HP kamu? Bikin setup meja kerja makin hidup!",
       "sumber": "lab"
      },
      {
-      "topik": "Solusi hiburan karaoke duett interaktif di rumah tanpa kerumitan instalasi kabel",
-      "masalah_penonton": "Ingin keseruan bernyanyi berdua bersama keluarga di rumah tanpa perlu menyewa tempat karaoke",
-      "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
-      "hook": "Mau karaokean bareng teman tanpa perlu keluar rumah dan bayar sewa ruangan mahal?",
+      "topik": "Pengendalian suhu perangkat saat pengisian daya tinggi berdurasi panjang",
+      "masalah_penonton": "Suhu HP meningkat drastis hingga terasa panas saat diisi daya dengan watt tinggi",
+      "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
+      "hook": "HP terasa panas membara pas ngecas daya tinggi? Charger 45W ini punya sistem pendingin internal dan monitor daya real-time!",
+      "sumber": "lab"
+     },
+     {
+      "topik": "Transparansi informasi kelancaran arus daya secara visual dan interaktif",
+      "masalah_penonton": "Ragu apakah fitur pengisian cepat benar-benar aktif secara optimal atau hanya indikator di layar HP",
+      "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
+      "hook": "Penasaran pengisian cepat HP kamu beneran optimal atau cuma pajangan? Layar interaktif charger ini bakal langsung nampilin datanya!",
       "sumber": "berita"
      }
     ]
@@ -186,68 +199,68 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Perlindungan perangkat gadget dari rembesan air di saku pakaian saat berkendara di musim hujan",
-      "produk": "Jas hujan Kangaroo Raincoat dewasa pria wanita dengan saku depan",
-      "tiktok": "Musim hujan sering bikin waswas pas naik motor, apalagi kalau simpan barang di saku. Jas hujan Kangaroo Raincoat dewasa pria wanita dengan saku depan ini hadir untuk membantu menjaga barang bawaan tetap terlindungi dari guyuran air. Cek keranjang kuning sekarang!",
-      "threads": "Suka panik kalau hujan deras mendadak pas lagi di jalan? Jas hujan Kangaroo Raincoat dewasa pria wanita dengan saku depan bisa jadi pilihan pas buat nemenin perjalanan kamu. (link afiliasi)",
-      "facebook": "Saat musim hujan tiba, kenyamanan dan keamanan barang bawaan saat berkendara di atas motor jadi prioritas utama. Jas hujan Kangaroo Raincoat dewasa pria wanita dengan saku depan dirancang untuk membantu melindungi pakaian dan perlengkapan dari rembesan air hujan. Pilihan tepat untuk pria maupun wanita yang aktif bermobilitas harian.",
+      "topik": "Kepraktisan pengisian daya simultan lintas ekosistem (iOS dan Android) untuk mobilitas tinggi",
+      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
+      "tiktok": "Solusi ringkas buat yang sering bepergian membawa iPhone dan HP Samsung sekaligus. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung ini hadir untuk bantu mobilitas kamu tanpa repot. Cek produknya sekarang di keranjang kuning ya!",
+      "threads": "Bawa dua HP beda ekosistem pas jalan-jalan memang kadang bikin repot. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung hadir jadi opsi praktis pengisian daya kamu. (link afiliasi)",
+      "facebook": "Untuk kamu yang memiliki mobilitas tinggi dan perlu mengisi daya iPhone serta Samsung secara bersamaan, efisiensi adalah kunci. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung menawarkan pengisian daya fast charging untuk mendukung aktivitas harianmu tanpa harus ribet bawa banyak kepala charger. Pilihan tepat untuk mempermudah manajemen perangkat saat bepergian.",
       "hashtag": [
-       "#jashujan",
-       "#kangarooraincoat",
-       "#perlengkapanberkendara",
-       "#musimhujan"
+       "#RAPAtech",
+       "#ChargerGaN",
+       "#FastCharging",
+       "#GadgetMobilitas"
       ]
      },
      {
-      "topik": "Peningkatan estetika area meja belajar dengan pencahayaan visual dan audio interaktif",
-      "produk": "Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB",
-      "tiktok": "Mau tampilan meja kerja atau meja belajar makin menarik? Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB ini siap nemenin waktu bersantai sambil dengerin lagu. Klik keranjang kuning buat order!",
-      "threads": "Biar meja belajar nggak kelihatan sepi, coba tambahin Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB. Desain uniknya pas banget buat pemanis meja. (link afiliasi)",
-      "facebook": "Suasana meja kerja yang rapi dan estetis tentu bisa menambah keseruan saat beraktivitas. Speaker Bluetooth mini DAP-VY7 8W model robot dengan lampu RGB hadir mempercantik area meja kamu dengan tampilan robot unik serta efek lampu RGB visual yang menarik untuk menemani waktu mendengarkan musik.",
+      "topik": "Keamanan standar sertifikasi MFi untuk menjaga stabilitas daya pada iPhone seri Lightning",
+      "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
+      "tiktok": "Pemilik iPhone seri Lightning perlu memperhatikan adaptor pengisi daya yang sesuai. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama membantu pengisian daya perangkat kamu tetap aman. Buruan klik keranjang kuning!",
+      "threads": "Buat pengguna iPhone seri lama dengan port Lightning, standar MFi itu penting buat menjaga keamanan perangkat. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama hadir sebagai solusinya. (link afiliasi)",
+      "facebook": "Menjaga kesehatan baterai iPhone lama dengan port Lightning membutuhkan pengisian daya yang terstandar. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama menyajikan dukungan sertifikasi MFi dan teknologi GaN 20W untuk pengisian daya Type-C ke Lightning secara stabil. Pilihan adaptor pengisi daya aman untuk perangkat kesayangan.",
       "hashtag": [
-       "#speakerbluetooth",
-       "#speakerrobot",
-       "#setupmeja",
-       "#lampurgb"
+       "#UGREEN",
+       "#ChargerMFi",
+       "#iPhoneLightning",
+       "#GaNCharger"
       ]
      },
      {
-      "topik": "Dukungan daya tahan audio luar ruangan untuk kelancaran acara kumpul komunitas",
-      "produk": "Speaker Bluetooth portable JBL Charge 6",
-      "tiktok": "Biar acara kumpul-kumpul outdoor makin rame tanpa gangguan audio, siapin Speaker Bluetooth portable JBL Charge 6! Praktis dibawa kemana aja. Dapatkan segera di keranjang kuning!",
-      "threads": "Kumpul outdoor bareng teman bakal makin seru kalau ada musik yang nemenin. Speaker Bluetooth portable JBL Charge 6 cocok banget dibawa pas acara nongkrong. (link afiliasi)",
-      "facebook": "Mengadakan kegiatan atau kumpul komunitas di luar ruangan membutuhkan perangkat audio portable yang andal. Speaker Bluetooth portable JBL Charge 6 hadir memberikan kemudahan dalam memutar musik favorit secara praktis saat berkumpul bersama teman-teman di area outdoor.",
+      "topik": "Peningkatan elemen visual interaktif pada setup meja kerja melalui indikator daya berekspresi",
+      "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
+      "tiktok": "Ingin setup meja kerja terlihat lebih hidup? Charger TORRAS Big Eye 60W dengan layar ekspresi wajah tidak hanya berfungsi mengisi daya, tapi juga menampilkan indikator visual yang unik. Yuk check out di keranjang kuning!",
+      "threads": "Setup meja kerja yang unik bisa bikin suasana kerja lebih menyenangkan. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah ini memberikan tampilan visual interaktif saat mengisi daya. (link afiliasi)",
+      "facebook": "Menambah estetika meja kerja kini bisa dilakukan melalui aksesori yang tetap fungsional. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah menyajikan kombinasi daya 60W dan layar indikator berekspresi visual yang lucu untuk mewarnai ruang kerja kamu agar tidak membosankan.",
       "hashtag": [
-       "#jblcharge6",
-       "#speakerportable",
-       "#speakerbluetooth",
-       "#outdooraudio"
+       "#TORRAS",
+       "#BigEye60W",
+       "#SetupMejaKerja",
+       "#DeskSetup"
       ]
      },
      {
-      "topik": "Kenyamanan profil suara audio ringkas untuk menemani aktivitas komuting harian",
-      "produk": "TWS earbuds JBL Wave 200",
-      "tiktok": "Perjalanan harian terasa makin santai kalau didampingi TWS earbuds JBL Wave 200. Bentuknya ringkas dan praktis dipakai saat mobilitas harian. Yuk, cek keranjang kuning!",
-      "threads": "Nemuin teman perjalanan commute yang praktis nggak perlu ribet. TWS earbuds JBL Wave 200 siap menemani rutinitas harian kamu di jalan. (link afiliasi)",
-      "facebook": "Perjalanan komuting sehari-hari sering kali terasa lebih menyenangkan saat mendengarkan musik atau podcast favorit. TWS earbuds JBL Wave 200 menawarkan kemudahan penggunaan dengan desain earbuds yang ringkas untuk mendukung aktivitas mobilitas harian Anda.",
+      "topik": "Pengendalian suhu perangkat saat pengisian daya tinggi berdurasi panjang",
+      "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
+      "tiktok": "Pengisian daya tinggi terkadang membuat khawatir akan peningkatan suhu. Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin hadir dengan sistem pendingin dan layar daya. Langsung cek keranjang kuning!",
+      "threads": "Khawatir perangkat terasa hangat saat pengisian daya watt tinggi? Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin dibekali fitur monitor layar daya dan pendingin terintegrasi. (link afiliasi)",
+      "facebook": "Pengisian daya berkapasitas 45W kini makin terkontrol dengan Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin. Perangkat ini dilengkapi layar pemantau daya serta sistem pendingin internal untuk membantu mengendalikan suhu perangkat selama proses pengisian daya berlangsung.",
       "hashtag": [
-       "#jblwave200",
-       "#twsearbuds",
-       "#audioharian",
-       "#earphones"
+       "#RAPAtechION",
+       "#Charger45W",
+       "#GaNCharger",
+       "#InfoGadget"
       ]
      },
      {
-      "topik": "Solusi hiburan karaoke duett interaktif di rumah tanpa kerumitan instalasi kabel",
-      "produk": "Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon",
-      "tiktok": "Pengen karaokean seru bareng keluarga atau teman di rumah? Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon ini bikin aktivitas nyanyi duet makin praktis. Buruan keranjang kuning!",
-      "threads": "Hiburan di rumah makin seru kalau bisa nyanyi bareng. Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon cocok banget buat acara santai bareng teman. (link afiliasi)",
-      "facebook": "Menghabiskan waktu luang bersama keluarga di rumah kini bisa diisi dengan aktivitas seru seperti bernyanyi bersama. Speaker karaoke Bluetooth Lenyes S861 dengan dua mikrofon memberikan solusi praktis untuk bernyanyi duet tanpa perlu repot dengan kabel yang rumit.",
+      "topik": "Transparansi informasi kelancaran arus daya secara visual dan interaktif",
+      "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
+      "tiktok": "Memantau kelancaran arus pengisian daya HP kini makin jelas. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif langsung menampilkan datanya secara langsung. Klik keranjang kuning sekarang!",
+      "threads": "Biar tidak penasaran sama daya yang masuk ke ponsel, Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif hadir menyediakan informasi visual secara nyata. (link afiliasi)",
+      "facebook": "Transparansi arus daya menjadi hal menarik bagi pengemar teknologi pengisian cepat. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif menyajikan informasi status pengisian daya secara visual melalui layar digital yang interaktif dan informatif.",
       "hashtag": [
-       "#speakerkaraoke",
-       "#lenyess861",
-       "#karaokedirumah",
-       "#duetkaraoke"
+       "#TORRASFlashEyes",
+       "#ChargerGaN45W",
+       "#LayarDigital",
+       "#GadgetKekinian"
       ]
      }
     ]
@@ -258,9 +271,57 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "gagal": "batas waktu shift tercapai, agent ini dilewati"
-   },
-   "error": "batas waktu shift tercapai, agent ini dilewati"
+    "laporan_ceo": "Halo Bos Gembi, laporan pekerjaan tim malam ini: Semua tugas selesai 100% tanpa ada kegagalan. Gendol (trend hunter), Paero (naskah), Bonyek (editor video), Botak (riset produk), dan Mahim (caption) telah menyelesaikan bagian mereka masing-masing dengan baik. Bahan konten affiliate lokal dan Shorts pasar global siap ditinjau.",
+    "perlu_dicek": [
+     "Hook dan editan video YouTube Shorts bahasa Inggris ('Never get on a midnight bus if the driver has no reflection.')",
+     "Pilihan 5 opsi caption affiliate produk pengisian daya dari Mahim",
+     "Kesesuaian hasil riset produk Botak dengan naskahPaero dan video Bonyek"
+    ],
+    "antrean": [
+     {
+      "hari": "Hari 1",
+      "jam_wib": "12:30 WIB",
+      "platform": "TikTok / Instagram (Affiliate)",
+      "isi": "Konten Affiliate: Kepraktisan pengisian daya simultan lintas ekosistem (iOS dan Android) untuk mobilitas tinggi",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 1",
+      "jam_wib": "21:00 WIB",
+      "platform": "YouTube Shorts (Target US/EU)",
+      "isi": "Shorts English Hook: 'Never get on a midnight bus if the driver has no reflection.'",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
+      "jam_wib": "19:15 WIB",
+      "platform": "TikTok / Shopee Video (Affiliate)",
+      "isi": "Konten Affiliate: Keamanan standar sertifikasi MFi untuk menjaga stabilitas daya pada iPhone seri Lightning",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 2",
+      "jam_wib": "02:00 WIB",
+      "platform": "YouTube Shorts (Target US Prime Time)",
+      "isi": "Shorts Storytelling Horor/Misteri Bus Malam (Naskah Paero & Edit Bonyek)",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "19:00 WIB",
+      "platform": "Instagram Reels / TikTok (Affiliate)",
+      "isi": "Konten Affiliate: Peningkatan elemen visual interaktif pada setup meja kerja melalui indikator daya berekspresi",
+      "status": "nunggu persetujuan CEO"
+     },
+     {
+      "hari": "Hari 3",
+      "jam_wib": "22:30 WIB",
+      "platform": "YouTube Shorts (Target EU/US)",
+      "isi": "Shorts English lanjutan seputar tren misteri perkotaan",
+      "status": "nunggu persetujuan CEO"
+     }
+    ]
+   }
   }
  },
  "log": [
@@ -269,7 +330,7 @@
   "Bonyek editor video selesai",
   "Botak riset produk selesai",
   "Mahim caption selesai",
-  "Rahma gagal: batas waktu shift tercapai, agent ini dilewati"
+  "Rahma sekretaris ceo selesai"
  ],
- "error": "1 agent gagal: batas waktu shift tercapai, agent ini dilewati"
+ "error": null
 }
