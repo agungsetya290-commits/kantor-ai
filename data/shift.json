@@ -1,7 +1,7 @@
 {
- "tanggal": "2026-12-31",
+ "tanggal": "2027-01-01",
  "jam": "15:00 WIB",
- "status": "selesai",
+ "status": "sebagian",
  "model": "gemini-3.6-flash",
  "agents": {
   "gendol": {
@@ -12,22 +12,22 @@
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "Microdrama Horror: The 3 A.M. Midnight Bus",
-      "sudut": "Memanfaatkan tren microdrama di YouTube dengan format cerita horor pendek 60 detik berdurasi cepat, sinematik tanpa wajah (POV orang pertama), dan visual suasana malam terisolasi dengan suara narasi Bahasa Inggris yang berat.",
-      "kenapa_nonton": "Penonton luar negeri menyukai format microdrama suspenseful yang langsung masuk ke konflik dalam 3 detik pertama dengan ambience suara hujan dan distorsi audio mencekam.",
+      "judul_kerja": "Microdrama Horror: The Last CCTV Log of Room 404",
+      "sudut": "Format serial microdrama horor atmosferik berbasis sudut pandang kamera pengawas (POV CCTV) tanpa menampilkan wajah, menggunakan narasi bahasa Inggris yang mencekam dan efek suara imersif.",
+      "kenapa_nonton": "Memanfaatkan tren utama microdrama di YouTube 2026 untuk membangun rasa penasaran (cliffhanger) yang memicu penonton global menonton episode berikutnya.",
       "sumber": "berita"
      },
      {
-      "judul_kerja": "Forgotten History: The Eerie Curse of the Winchester House",
-      "sudut": "Rangkuman sejarah singkat bergenre horor atmosferik yang menceritakan arsitektur aneh rumah berpintu buntu tanpa menampilkan wajah kreator, memanfaatkan visual foto/video arsip tua dan musik latar dark ambient.",
-      "kenapa_nonton": "Komunitas penggemar misteri sejarah di pasar global tertarik pada fakta unik tempat-tempat berhantu yang dikemas secara estetis dan cepat.",
-      "sumber": "berita"
-     },
-     {
-      "judul_kerja": "Cursed Rain Ambience: 60 Seconds in an Abandoned Monastery",
-      "sudut": "Menggabungkan tren audio relaksasi/ambience dengan elemen horor psikologis halus; visual 9:16 loop visual lorong tua diguyur hujan deras dengan narasi fakta kelam masa lalu tempat tersebut.",
-      "kenapa_nonton": "Memberikan pengalaman audio imersif (ASMR/binaural) yang memanjakan penonton pencari suasana (ambience lover) sekaligus memberi sensasi merinding ringan.",
+      "judul_kerja": "60-Second Dark History: The Dancing Plague of 1518",
+      "sudut": "Narasi sejarah kelam berdurasi singkat dalam bahasa Inggris yang memadukan ilustrasi vintage gothic, efek suara ambience hujan menderu, dan detail peristiwa nyata yang ganjil.",
+      "kenapa_nonton": "Kombinasi cerita sejarah aneh dan audio atmosferik terbukti memiliki retention rate tinggi untuk penonton internasional yang menyukai fakta misterius.",
       "sumber": "lab"
+     },
+     {
+      "judul_kerja": "Ambient Horror Microdrama: Midnight Guard Notes",
+      "sudut": "Cerita microdrama episodic tentang catatan penjaga malam di bangunan tua, menampilkan visual ambience benda-benda tak bergerak yang mencekam serta suara latar 8D tanpa penampakan muka.",
+      "kenapa_nonton": "Menggabungkan tren microdrama dengan popularitas konten ambience imersif yang membuat penonton merasa seolah berada di lokasi kejadian.",
+      "sumber": "berita"
      }
     ]
    }
@@ -37,46 +37,41 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "Never get on a midnight bus if the driver has no reflection.",
+    "hook": "CCTV Log 404. 03:14 AM. Do NOT look under the bed.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "Never get on a midnight bus if the driver has no reflection.",
-      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Glitch & Shake] DON'T LOOK AT THE DRIVER"
+      "narasi": "CCTV Log 404. 03:14 AM. Do NOT look under the bed.",
+      "teks_layar": "[Atas: by Agung] (Efek Animasi: Glitch Digital) REC 03:14:02 AM - ROOM 404"
      },
      {
-      "detik": "3-8",
-      "narasi": "It was 3 AM, rain pouring down. I boarded the last bus home, completely exhausted.",
-      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Typewriter] 3:00 AM - Rainy Night"
+      "detik": "3-9",
+      "narasi": "The guest in Room 404 checked out three hours ago... so why is the blanket moving?",
+      "teks_layar": "[Atas: by Agung] (Efek Animasi: Teks Kedap-Kedip/Flicker) Room Status: VACANT"
      },
      {
-      "detik": "8-15",
-      "narasi": "As we passed the streetlights, I checked the driver's rearview mirror. The seat was empty.",
-      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Red Glow & Zoom] THE MIRROR WAS EMPTY"
+      "detik": "9-17",
+      "narasi": "Static distorts the camera feed. Look closely... the shadow on the wall doesn't match any furniture.",
+      "teks_layar": "[Atas: by Agung] (Efek Animasi: Typewriter Cepat) Unidentified Shadow Detected..."
      },
      {
-      "detik": "15-23",
-      "narasi": "Yet, the steering wheel kept turning by itself, speeding faster into the pitch black fog.",
-      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Text Distortion] DRIVING INTO THE DARK"
+      "detik": "17-25",
+      "narasi": "Audio sensors pick up wet, heavy breathing. Something is slowly crawling out from beneath the frame.",
+      "teks_layar": "[Atas: by Agung] (Efek Animasi: Shake & Distortion Text) IT IS CRAWLING OUT"
      },
      {
-      "detik": "23-31",
-      "narasi": "I ran to the exit doors, pounding frantically, but they were sealed shut. Then a cold whisper echoed behind my ear...",
-      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Fast Slide Up] DOORS ARE LOCKED"
+      "detik": "25-33",
+      "narasi": "The feed cuts to black. When it returns... it's standing right in front of the camera lens.",
+      "teks_layar": "[Atas: by Agung] (Efek Animasi: Zoom In Pulse & Red Flash) SIGNAL LOST... IT IS HERE"
      },
      {
-      "detik": "31-37",
-      "narasi": "'This bus doesn't make stops for the living.'",
-      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Horror Pulse & Flicker] 'NO STOPS FOR THE LIVING'"
-     },
-     {
-      "detik": "37-42",
-      "narasi": "If this bus pulled up in front of you tonight... would you step inside?",
-      "teks_layar": "[Teks Atas: 'by Agung'] [Animasi Slow Fade-In Zoom] WOULD YOU STEP INSIDE?"
+      "detik": "33-40",
+      "narasi": "This was the final log recorded before the night guard vanished. Would you stay in Room 404 for one night?",
+      "teks_layar": "[Atas: by Agung] (Efek Animasi: Fade-In Teks Merah Menyala) Would YOU stay in Room 404?"
      }
     ],
-    "cta": "If this bus pulled up in front of you tonight... would you step inside?",
-    "durasi_detik": 42
+    "cta": "Would you stay in Room 404 for one night?",
+    "durasi_detik": 40
    }
   },
   "bonyek": {
@@ -87,64 +82,56 @@
     "shot": [
      {
       "detik": "0-3",
-      "visual": "Close-up jalanan malam hari yang sepi dengan bus kota tua melintas di tengah hujan deras, suasana gelap mencekam.",
-      "teks": "DON'T LOOK AT THE DRIVER",
-      "animasi_teks": "Glitch & Shake (durasi 0.5 detik di awal)",
-      "transisi": "Cut To",
-      "sfx": "Suara petir menyambar keras dan deru mesin bus malam"
+      "visual": "Tampilan CCTV kamar hotel (Room 404) malam hari berkabut hijau/monokrom, teks timestamp di sudut.",
+      "teks": "REC 03:14:02 AM - ROOM 404",
+      "animasi_teks": "Glitch Digital (Durasi: 0.5s di awal)",
+      "transisi": "Cut halus",
+      "sfx": "CCTV tape hum & beep digital"
      },
      {
-      "detik": "3-8",
-      "visual": "POV penumpang di dalam bus sepi yang basah oleh rintik hujan pada kaca jendela.",
-      "teks": "3:00 AM - Rainy Night",
-      "animasi_teks": "Typewriter Effect (durasi 1.5 detik)",
-      "transisi": "Dissolve",
-      "sfx": "Suara ritmis wiper kaca dan rintik hujan deras"
+      "detik": "3-9",
+      "visual": "Medium shot kasur hotel yang berantakan, tampak selimut bergerak perlahan secara gaib.",
+      "teks": "Room Status: VACANT",
+      "animasi_teks": "Teks Kedap-Kedip/Flicker (Durasi: Loop 6s)",
+      "transisi": "Glitch Distort (Durasi: 0.3s)",
+      "sfx": "Bass drop frekuensi rendah & suara gesekan kain"
      },
      {
-      "detik": "8-15",
-      "visual": "Kamera melakukan slow zoom-in ke spion tengah sopir, memperlihatkan kursi kemudi yang kosong tanpa bayangan.",
-      "teks": "THE MIRROR WAS EMPTY",
-      "animasi_teks": "Red Glow & Zoom In (durasi 1.0 detik)",
-      "transisi": "Flash Black",
-      "sfx": "Suara detak jantung (heartbeat) dan riset frekuensi rendah (horror drone)"
+      "detik": "9-17",
+      "visual": "Visual terdistorsi kresek-kresek static, memunculkan bayangan hitam aneh yang memanjang di dinding.",
+      "teks": "Unidentified Shadow Detected...",
+      "animasi_teks": "Typewriter Cepat (Durasi: 2.0s)",
+      "transisi": "Noise Roll (Durasi: 0.4s)",
+      "sfx": "Loud radio static burst & bisikan gaib samar"
      },
      {
-      "detik": "15-23",
-      "visual": "Setir mobil berputar sendiri secara tajam, bus melaju makin kencang menembus kabut hitam pekat.",
-      "teks": "DRIVING INTO THE DARK",
-      "animasi_teks": "Text Distortion (durasi 0.8 detik)",
-      "transisi": "Whip Pan Left",
-      "sfx": "Suara ban berdecit tajam dan hembusan angin kencang"
+      "detik": "17-25",
+      "visual": "Close-up sudut bawah ranjang gelap, sesosok figur samar dan basah mulai merayap keluar dari bawah kasur.",
+      "teks": "IT IS CRAWLING OUT",
+      "animasi_teks": "Shake & Distortion Text (Durasi: Loop 8s)",
+      "transisi": "Blackout Flash (Durasi: 0.2s)",
+      "sfx": "Suara napas berat basah & riser ketegangan"
      },
      {
-      "detik": "23-31",
-      "visual": "Karakter berlari ke arah pintu keluar, menggedor pintu kaca secara histeris yang ter kunci rapat.",
-      "teks": "DOORS ARE LOCKED",
-      "animasi_teks": "Fast Slide Up (durasi 0.4 detik)",
-      "transisi": "Glitch Transition",
-      "sfx": "Suara gedoran kaca pintu keras dan napas panik terengah-engah"
+      "detik": "25-33",
+      "visual": "Layar gelap total selama 1 detik, lalu menyala merah menampilkan wajah mahluk tepat menempel di lensa kamera.",
+      "teks": "SIGNAL LOST... IT IS HERE",
+      "animasi_teks": "Zoom In Pulse & Red Flash (Durasi: 1.5s)",
+      "transisi": "Flicker Fade (Durasi: 0.5s)",
+      "sfx": "Jumpscare screech nyaring & dentuman bass keras"
      },
      {
-      "detik": "31-37",
-      "visual": "Layar menjadi sangat redup dengan siluet hitam mendekat dan berbisik tepat di telinga.",
-      "teks": "'NO STOPS FOR THE LIVING'",
-      "animasi_teks": "Horror Pulse & Flicker (durasi 1.2 detik)",
-      "transisi": "Fade to Black",
-      "sfx": "Bisikan gaib bergaung (creepy whisper) dan efek bass drop berat"
-     },
-     {
-      "detik": "37-42",
-      "visual": "Bus berhenti perlahan di halte sepi malam hari, pintu bus terbuka sendiri memperlihatkan kegelapan total di dalamnya.",
-      "teks": "WOULD YOU STEP INSIDE?",
-      "animasi_teks": "Slow Fade-In Zoom (durasi 2.0 detik)",
-      "transisi": "Slow Fade Out",
-      "sfx": "Suara pintu bus berderit terbuka dan wind chime horor"
+      "detik": "33-40",
+      "visual": "Tampilan UI sinyal CCTV terputus dengan latar belakang merah gelap menyala.",
+      "teks": "Would YOU stay in Room 404?",
+      "animasi_teks": "Fade-In Teks Merah Menyala (Durasi: 1.0s)",
+      "transisi": "Fade to Black (Durasi: 1.0s)",
+      "sfx": "Suara angin malam bergaung & lonceng kematian memudar"
      }
     ],
-    "musik": "Dark Ambient Horror Synth dengan tempo lambat dan riser ketegangan tinggi konsisten dari detik 0-42",
-    "safe_area": "Format 9:16 vertikal, area aman teks di bagian 20% - 80% layar agar tidak tertutup tombol UI TikTok/Reels/Shorts",
-    "by_agung": "Teks kecil 'by Agung' ditempatkan secara permanen di posisi Atas Tengah (Top-Center), font Sans-Serif ukuran 14pt, warna putih opacity 70% dari detik 0-42"
+    "musik": "Dark Ambient Horror Drone dengan detak jantung samar, volume -14dB, fade out di akhir video.",
+    "safe_area": "Format Vertikal 9:16 (1080x1920). Seluruh teks utama berada di area tengah (safe zone TikTok/Reels/Shorts).",
+    "by_agung": "Posisi atas tengah frame, font sans-serif kecil (size 14pt), warna putih opasitas 60%, bertahan sepanjang video tanpa animasi."
    }
   },
   "botak": {
@@ -153,171 +140,72 @@
    "peran": "Riset produk",
    "catatan": "12 judul berita, giliran 5 dari 59 produk afiliasi",
    "hasil": {
-    "ide": [
-     {
-      "topik": "Kepraktisan pengisian daya simultan lintas ekosistem (iOS dan Android) untuk mobilitas tinggi",
-      "masalah_penonton": "Repot membawa banyak adaptor berbeda saat harus mengisi daya iPhone dan HP Samsung secara bersamaan saat bepergian",
-      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
-      "hook": "Ngapain bikin tas penuh adaptor beda-beda kalau satu kepala charger 60W ini bisa ngebut isi daya iPhone dan Samsung sekaligus?",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Keamanan standar sertifikasi MFi untuk menjaga stabilitas daya pada iPhone seri Lightning",
-      "masalah_penonton": "Khawatir daya tidak stabil dari adaptor tidak resmi dapat menurunkan kesehatan baterai pada iPhone port Lightning",
-      "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
-      "hook": "Masih pakai iPhone port Lightning? Jangan asal colok adaptor kalau tak mau kesehatan baterai kamu terjun bebas!",
-      "sumber": "berita"
-     },
-     {
-      "topik": "Peningkatan elemen visual interaktif pada setup meja kerja melalui indikator daya berekspresi",
-      "masalah_penonton": "Meja kerja terasa monoton dan membosankan tanpa dekorasi gadget unik yang tetap fungsional",
-      "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
-      "hook": "Charger mana lagi yang punya ekspresi mata lucu sesuai status pengisian daya HP kamu? Bikin setup meja kerja makin hidup!",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Pengendalian suhu perangkat saat pengisian daya tinggi berdurasi panjang",
-      "masalah_penonton": "Suhu HP meningkat drastis hingga terasa panas saat diisi daya dengan watt tinggi",
-      "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
-      "hook": "HP terasa panas membara pas ngecas daya tinggi? Charger 45W ini punya sistem pendingin internal dan monitor daya real-time!",
-      "sumber": "lab"
-     },
-     {
-      "topik": "Transparansi informasi kelancaran arus daya secara visual dan interaktif",
-      "masalah_penonton": "Ragu apakah fitur pengisian cepat benar-benar aktif secara optimal atau hanya indikator di layar HP",
-      "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
-      "hook": "Penasaran pengisian cepat HP kamu beneran optimal atau cuma pajangan? Layar interaktif charger ini bakal langsung nampilin datanya!",
-      "sumber": "berita"
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   },
   "mahim": {
    "nama": "Mahim",
    "divisi": "Affiliate & Sosmed",
    "peran": "Caption",
    "hasil": {
-    "paket": [
-     {
-      "topik": "Kepraktisan pengisian daya simultan lintas ekosistem (iOS dan Android) untuk mobilitas tinggi",
-      "produk": "Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung",
-      "tiktok": "Solusi ringkas buat yang sering bepergian membawa iPhone dan HP Samsung sekaligus. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung ini hadir untuk bantu mobilitas kamu tanpa repot. Cek produknya sekarang di keranjang kuning ya!",
-      "threads": "Bawa dua HP beda ekosistem pas jalan-jalan memang kadang bikin repot. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung hadir jadi opsi praktis pengisian daya kamu. (link afiliasi)",
-      "facebook": "Untuk kamu yang memiliki mobilitas tinggi dan perlu mengisi daya iPhone serta Samsung secara bersamaan, efisiensi adalah kunci. Charger GaN 60W RAPAtech ION PRO - fast charging iPhone dan Samsung menawarkan pengisian daya fast charging untuk mendukung aktivitas harianmu tanpa harus ribet bawa banyak kepala charger. Pilihan tepat untuk mempermudah manajemen perangkat saat bepergian.",
-      "hashtag": [
-       "#RAPAtech",
-       "#ChargerGaN",
-       "#FastCharging",
-       "#GadgetMobilitas"
-      ]
-     },
-     {
-      "topik": "Keamanan standar sertifikasi MFi untuk menjaga stabilitas daya pada iPhone seri Lightning",
-      "produk": "Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama",
-      "tiktok": "Pemilik iPhone seri Lightning perlu memperhatikan adaptor pengisi daya yang sesuai. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama membantu pengisian daya perangkat kamu tetap aman. Buruan klik keranjang kuning!",
-      "threads": "Buat pengguna iPhone seri lama dengan port Lightning, standar MFi itu penting buat menjaga keamanan perangkat. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama hadir sebagai solusinya. (link afiliasi)",
-      "facebook": "Menjaga kesehatan baterai iPhone lama dengan port Lightning membutuhkan pengisian daya yang terstandar. Charger UGREEN 20W GaN MFi Type-C ke Lightning untuk iPhone lama menyajikan dukungan sertifikasi MFi dan teknologi GaN 20W untuk pengisian daya Type-C ke Lightning secara stabil. Pilihan adaptor pengisi daya aman untuk perangkat kesayangan.",
-      "hashtag": [
-       "#UGREEN",
-       "#ChargerMFi",
-       "#iPhoneLightning",
-       "#GaNCharger"
-      ]
-     },
-     {
-      "topik": "Peningkatan elemen visual interaktif pada setup meja kerja melalui indikator daya berekspresi",
-      "produk": "Charger TORRAS Big Eye 60W dengan layar ekspresi wajah",
-      "tiktok": "Ingin setup meja kerja terlihat lebih hidup? Charger TORRAS Big Eye 60W dengan layar ekspresi wajah tidak hanya berfungsi mengisi daya, tapi juga menampilkan indikator visual yang unik. Yuk check out di keranjang kuning!",
-      "threads": "Setup meja kerja yang unik bisa bikin suasana kerja lebih menyenangkan. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah ini memberikan tampilan visual interaktif saat mengisi daya. (link afiliasi)",
-      "facebook": "Menambah estetika meja kerja kini bisa dilakukan melalui aksesori yang tetap fungsional. Charger TORRAS Big Eye 60W dengan layar ekspresi wajah menyajikan kombinasi daya 60W dan layar indikator berekspresi visual yang lucu untuk mewarnai ruang kerja kamu agar tidak membosankan.",
-      "hashtag": [
-       "#TORRAS",
-       "#BigEye60W",
-       "#SetupMejaKerja",
-       "#DeskSetup"
-      ]
-     },
-     {
-      "topik": "Pengendalian suhu perangkat saat pengisian daya tinggi berdurasi panjang",
-      "produk": "Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin",
-      "tiktok": "Pengisian daya tinggi terkadang membuat khawatir akan peningkatan suhu. Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin hadir dengan sistem pendingin dan layar daya. Langsung cek keranjang kuning!",
-      "threads": "Khawatir perangkat terasa hangat saat pengisian daya watt tinggi? Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin dibekali fitur monitor layar daya dan pendingin terintegrasi. (link afiliasi)",
-      "facebook": "Pengisian daya berkapasitas 45W kini makin terkontrol dengan Charger GaN 45W RAPAtech ION dengan layar daya dan pendingin. Perangkat ini dilengkapi layar pemantau daya serta sistem pendingin internal untuk membantu mengendalikan suhu perangkat selama proses pengisian daya berlangsung.",
-      "hashtag": [
-       "#RAPAtechION",
-       "#Charger45W",
-       "#GaNCharger",
-       "#InfoGadget"
-      ]
-     },
-     {
-      "topik": "Transparansi informasi kelancaran arus daya secara visual dan interaktif",
-      "produk": "Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif",
-      "tiktok": "Memantau kelancaran arus pengisian daya HP kini makin jelas. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif langsung menampilkan datanya secara langsung. Klik keranjang kuning sekarang!",
-      "threads": "Biar tidak penasaran sama daya yang masuk ke ponsel, Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif hadir menyediakan informasi visual secara nyata. (link afiliasi)",
-      "facebook": "Transparansi arus daya menjadi hal menarik bagi pengemar teknologi pengisian cepat. Charger TORRAS FlashEyes GaN 45W dengan layar digital interaktif menyajikan informasi status pengisian daya secara visual melalui layar digital yang interaktif dan informatif.",
-      "hashtag": [
-       "#TORRASFlashEyes",
-       "#ChargerGaN45W",
-       "#LayarDigital",
-       "#GadgetKekinian"
-      ]
-     }
-    ]
-   }
+    "gagal": "bahan dari agent sebelumnya kosong, agent ini dilewati"
+   },
+   "error": "bahan dari agent sebelumnya kosong, agent ini dilewati"
   },
   "rahma": {
    "nama": "Rahma",
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Halo Bos Gembi, laporan pekerjaan tim malam ini: Semua tugas selesai 100% tanpa ada kegagalan. Gendol (trend hunter), Paero (naskah), Bonyek (editor video), Botak (riset produk), dan Mahim (caption) telah menyelesaikan bagian mereka masing-masing dengan baik. Bahan konten affiliate lokal dan Shorts pasar global siap ditinjau.",
+    "laporan_ceo": "Malam Pak Gembi, ini rekap status tim malam ini. Gendol, Paero, dan Bonyek berhasil menyelesaikan riset tren, naskah, dan video (Shorts hook: 'CCTV Log 404. 03:14 AM. Do NOT look under the bed.'). Namun, Botak gagal generate akibat error API HTTP 503 pada gemini-3.5-flash, yang mengakibatkan Mahim terlewat karena tidak ada data masuk, sehingga caption saat ini masih kosong. Seluruh materi belum dipublikasikan dan menunggu keputusan Bapak.",
     "perlu_dicek": [
-     "Hook dan editan video YouTube Shorts bahasa Inggris ('Never get on a midnight bus if the driver has no reflection.')",
-     "Pilihan 5 opsi caption affiliate produk pengisian daya dari Mahim",
-     "Kesesuaian hasil riset produk Botak dengan naskahPaero dan video Bonyek"
+     "Hasil edit video Bonyek untuk hook 'CCTV Log 404. 03:14 AM. Do NOT look under the bed.'",
+     "Pembuatan caption manual untuk Shorts horor tersebut karena Botak dan Mahim gagal jalan",
+     "Pilihan rerun model alternatif untuk Botak setelah kendala HTTP 503",
+     "Persetujuan draf jadwal posting affiliate lokal dan Shorts pasar global untuk 3 hari ke depan"
     ],
     "antrean": [
      {
       "hari": "Hari 1",
-      "jam_wib": "12:30 WIB",
-      "platform": "TikTok / Instagram (Affiliate)",
-      "isi": "Konten Affiliate: Kepraktisan pengisian daya simultan lintas ekosistem (iOS dan Android) untuk mobilitas tinggi",
+      "jam_wib": "12:15 WIB",
+      "platform": "TikTok / Shopee Video",
+      "isi": "Konten Affiliate Lokal (Jam istirahat siang Indonesia)",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 1",
-      "jam_wib": "21:00 WIB",
-      "platform": "YouTube Shorts (Target US/EU)",
-      "isi": "Shorts English Hook: 'Never get on a midnight bus if the driver has no reflection.'",
+      "jam_wib": "20:45 WIB",
+      "platform": "YouTube Shorts",
+      "isi": "Shorts Horor: 'CCTV Log 404. 03:14 AM. Do NOT look under the bed.' (Peak time EU malam / US pagi)",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
-      "jam_wib": "19:15 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate)",
-      "isi": "Konten Affiliate: Keamanan standar sertifikasi MFi untuk menjaga stabilitas daya pada iPhone seri Lightning",
+      "jam_wib": "19:30 WIB",
+      "platform": "TikTok / Shopee Video",
+      "isi": "Konten Affiliate Lokal (Prime time malam Indonesia)",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 2",
-      "jam_wib": "02:00 WIB",
-      "platform": "YouTube Shorts (Target US Prime Time)",
-      "isi": "Shorts Storytelling Horor/Misteri Bus Malam (Naskah Paero & Edit Bonyek)",
+      "jam_wib": "21:30 WIB",
+      "platform": "YouTube Shorts",
+      "isi": "Shorts Global Lanjutan / Log Misteri CCTV Bagian 2 (Peak time US siang/sore & EU malam)",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 3",
-      "jam_wib": "19:00 WIB",
-      "platform": "Instagram Reels / TikTok (Affiliate)",
-      "isi": "Konten Affiliate: Peningkatan elemen visual interaktif pada setup meja kerja melalui indikator daya berekspresi",
+      "jam_wib": "12:30 WIB",
+      "platform": "TikTok / Instagram Reels",
+      "isi": "Konten Affiliate Lokal (Fokus flash sale / promo harian)",
       "status": "nunggu persetujuan CEO"
      },
      {
       "hari": "Hari 3",
-      "jam_wib": "22:30 WIB",
-      "platform": "YouTube Shorts (Target EU/US)",
-      "isi": "Shorts English lanjutan seputar tren misteri perkotaan",
+      "jam_wib": "22:00 WIB",
+      "platform": "YouTube Shorts",
+      "isi": "Shorts Horor / Creepypasta Hook Baru (Peak time US prime time)",
       "status": "nunggu persetujuan CEO"
      }
     ]
@@ -328,9 +216,9 @@
   "Gendol trend hunter selesai",
   "Paero naskah selesai",
   "Bonyek editor video selesai",
-  "Botak riset produk selesai",
-  "Mahim caption selesai",
+  "Botak gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)",
+  "Mahim gagal: bahan dari agent sebelumnya kosong, agent ini dilewati",
   "Rahma sekretaris ceo selesai"
  ],
- "error": null
+ "error": "2 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
 }
