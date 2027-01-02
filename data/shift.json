@@ -1,32 +1,32 @@
 {
- "tanggal": "2027-01-01",
- "jam": "23:00 WIB",
- "status": "selesai",
+ "tanggal": "2027-01-02",
+ "jam": "15:00 WIB",
+ "status": "sebagian",
  "model": "gemini-3.6-flash",
  "agents": {
   "gendol": {
    "nama": "Gendol",
    "divisi": "Shorts & Editor",
    "peran": "Trend hunter",
-   "catatan": "12 judul terbaca dari RSS",
+   "catatan": "0 judul terbaca dari RSS",
    "hasil": {
     "ide": [
      {
-      "judul_kerja": "Victorian Séance Gone Wrong: The 1888 Microdrama",
-      "sudut": "Format microdrama horor sejarah tanpa wajah (faceless POV dan B-roll sinematik) dengan narasi bahasa Inggris yang menceritakan kejadian mistis nyata era Victoria.",
-      "kenapa_nonton": "Memanfaat tren besar 'microdrama' yang sedang populer di YouTube untuk mengait penonton global pencinta horor sejarah berdurasi singkat.",
-      "sumber": "berita"
+      "judul_kerja": "The Ghost Ships Stranded in a Desert",
+      "sudut": "Eksplorasi visual atmosferik bangkai kapal di Laut Aral yang mengering, diiringi soundscape angin gurun yang mencekam dan narasi sejarah singkat.",
+      "kenapa_nonton": "Pemandangan surealis yang tak biasa (kapal di gurun pasir) memicu rasa penasaran visual dan cocok untuk estetika horor lingkungan tanpa butuh wajah.",
+      "sumber": "lab"
      },
      {
-      "judul_kerja": "The 3 AM Haunted Library: Pick Your Path",
-      "sudut": "Konten ambience horor atmosferik 9:16 dengan audio 3D binaural dan narasi Inggris interaktif yang meminta penonton menentukan ruangan selanjutnya di kolom komentar.",
-      "kenapa_nonton": "Menggabungkan tren hiburan berbasis komunitas (community-driven) dan tingginya minat audiens pada konten audio/ambience tanpa perlu memunculkan wajah.",
-      "sumber": "berita"
+      "judul_kerja": "The Blinded Clockmaker of Prague",
+      "sudut": "Legenda sejarah kelam abad pertengahan tentang pembuat jam astronomi Prague yang dibutakan, menggunakan efek suara detak jam yang makin bertekanan.",
+      "kenapa_nonton": "Kisah sejarah populer berskala internasional dengan unsur horor psikologis yang kuat dan desain audio yang sangat imersif.",
+      "sumber": "lab"
      },
      {
-      "judul_kerja": "The Silent Plague of 1518: The Dancing Death",
-      "sudut": "Kisah sejarah singkat nan mencekam tentang wabah menari massal di Strasbourg, dipadu visual lukisan klasik bergerak, musik ambient gelap, dan narasi Inggris yang dingin.",
-      "kenapa_nonton": "Misteri sejarah berbalut horor psikologis memiliki daya pikat tinggi dan tingkat retensi yang kuat bagi penonton internasional pencinta cerita aneh.",
+      "judul_kerja": "The Forest Where Animals Refuse to Speak",
+      "sudut": "Gaya ASMR/ambience hutan berkabut tebal dengan narasi berbisik (English POV) tentang fenomena zona hening di mana tidak ada suara burung sama sekali.",
+      "kenapa_nonton": "Menggabungkan tren konten ambience relaksasi dengan sentuhan merinding (unsettling), cocok untuk audiens luar negeri yang suka misteri alam.",
       "sumber": "lab"
      }
     ]
@@ -37,40 +37,40 @@
    "divisi": "Shorts & Editor",
    "peran": "Naskah",
    "hasil": {
-    "hook": "In 1888, five people sat in the dark. Only four walked out.",
+    "hook": "Imagine finding giant, rusting ships stranded in the middle of an endless desert.",
     "naskah": [
      {
       "detik": "0-3",
-      "narasi": "In October 1888, five people locked themselves in a Victorian parlor to speak with the dead.",
-      "teks_layar": "[Top: by Agung]\n[FADE-IN GLITCH EFFECT] October 1888: 5 Entered. Only 4 Walked Out."
+      "narasi": "Imagine finding giant, rusting ships stranded in the middle of an endless desert.",
+      "teks_layar": "[Top frame: 'by Agung' (Fade In)] GHOST SHIPS IN THE DESERT (Zoom In & Shake Animation)"
      },
      {
       "detik": "3-10",
-      "narasi": "Hands clasped over black velvet, a grieving mother begged to hear her lost daughter's voice.",
-      "teks_layar": "[Top: by Agung]\n[SMOOTH TYPEWRITER EFFECT] A desperate mother's final séance..."
+      "narasi": "This isn't a sci-fi movie. This is the Aral Sea, once the fourth-largest lake on Earth.",
+      "teks_layar": "[Top frame: 'by Agung' (Static)] Once the 4th Largest Lake on Earth (Slide Up Animation)"
      },
      {
       "detik": "10-18",
-      "narasi": "Suddenly, the candles went icy cold. The heavy mahogany table slowly rose six inches off the floor.",
-      "teks_layar": "[Top: by Agung]\n[RUMBLE SHAKE EFFECT] The flames died. The table levitated."
+      "narasi": "In the 1960s, massive Soviet irrigation projects diverted its feeder rivers. Decades later, the water completely evaporated.",
+      "teks_layar": "[Top frame: 'by Agung' (Static)] 1960s Soviet Diversion Project (Typewriter Animation)"
      },
      {
       "detik": "18-27",
-      "narasi": "A guttural, unnatural voice rasped from the ceiling: 'You didn’t invite me... but I answered.'",
-      "teks_layar": "[Top: by Agung]\n[BLOOD-RED PULSE ZOOM] 'You didn’t invite me... but I answered.'"
+      "narasi": "Now, millions of tons of salt and rusting steel remain—a haunting toxic graveyard where ocean giants came to die.",
+      "teks_layar": "[Top frame: 'by Agung' (Static)] A Haunting Steel Graveyard (Glitch Animation)"
      },
      {
       "detik": "27-35",
-      "narasi": "The ornate mirror shattered instantly. When terrified servants forced open the deadbolted door, the medium was gone.",
-      "teks_layar": "[Top: by Agung]\n[GLASS-SHATTER REVEAL] Locked from the inside. The medium vanished."
+      "narasi": "The desert winds now blow toxic dust storms across hundreds of miles, a grim reminder of human impact.",
+      "teks_layar": "[Top frame: 'by Agung' (Static)] Toxic Dust & Human Impact (Wipe Left Animation)"
      },
      {
       "detik": "35-40",
-      "narasi": "Was this an elaborate Victorian illusion, or did they open a door they couldn't close?",
-      "teks_layar": "[Top: by Agung]\n[KINETIC POP EFFECT] Clever trick, or real demonic entity?"
+      "narasi": "Do you think humanity will ever be able to restore lost ecosystems like the Aral Sea?",
+      "teks_layar": "[Top frame: 'by Agung' (Static)] Can this desert ever become a sea again? (Bounce & Pop Animation)"
      }
     ],
-    "cta": "Drop your theory below and follow for more dark Victorian mysteries.",
+    "cta": "Do you think humanity will ever be able to restore lost ecosystems like the Aral Sea?",
     "durasi_detik": 40
    }
   },
@@ -82,99 +82,99 @@
     "shot": [
      {
       "detik": "0-3",
-      "visual": "Establishing shot sudut rendah ruangan parlor era Victoria yang remang-remang, lilin bergoyang di meja bundar, kamera slow push-in saat pintu kayu berat tertutup rapat.",
-      "teks": "October 1888: 5 Entered. Only 4 Walked Out.",
-      "animasi_teks": "Fade-in Glitch (Durasi 0.5s)",
-      "transisi": "Quick Zoom Cut",
-      "sfx": "Suara engsel pintu berderit lambat diikuti dentuman keras pintu tertutup (heavy door slam) dan klik kunci gembok kuno."
+      "visual": "Drone shot cinematic cepat mendekati kapal besi tua berkarat yang terdampar di tengah gurun pasir kering.",
+      "teks": "GHOST SHIPS IN THE DESERT",
+      "animasi_teks": "Zoom In & Shake Animation (Durasi 0.5s masuk, 0.3s shake)",
+      "transisi": "Glitch Cut",
+      "sfx": "Wind Whoosh keras + Suara besi berderit berat"
      },
      {
       "detik": "3-10",
-      "visual": "Extreme close-up tangan-tangan saling menggenggam di atas kain beludru hitam, panning pelan ke wajah seorang ibu era Victoria yang menangis ketakutan di bawah cahaya lilin temaram.",
-      "teks": "A desperate mother's final séance...",
-      "animasi_teks": "Typewriter Smooth (Durasi 1.2s)",
-      "transisi": "Dip to Black / Film Burn (0.4s)",
-      "sfx": "Bisikan angin samar, desah nafas gemetar tertahan, dan desis api lilin yang bergoyang."
+      "visual": "Animasi peta satelit interaktif Laut Aral menyusut dari danau biru luas menjadi area daratan kering.",
+      "teks": "Once the 4th Largest Lake on Earth",
+      "animasi_teks": "Slide Up Animation (Durasi 0.8s smooth)",
+      "transisi": "Smooth Push Left",
+      "sfx": "Subtle Water Flowing memudar ke Low Bass Drop"
      },
      {
       "detik": "10-18",
-      "visual": "Medium shot meja kayu mahoni besar yang perlahan terangkat 15 cm melayang dari karpet; api lilin mendadak berubah biru dingin lalu padam menyisakan kepulan asap putih pekat.",
-      "teks": "The flames died. The table levitated.",
-      "animasi_teks": "Rumble Shake & Scale In (Durasi 0.6s)",
-      "transisi": "Glitch Jitter Cut",
-      "sfx": "Whoosh hembusan angin dingin mendadak, suara kayu mahoni berderak berat tertekan gravitasi, dan sub-bass riser mendalam."
+      "visual": "B-roll gaya dokumen arsip vintage 1960-an menampilkan alat berat Soviet sedang menggali saluran irigasi.",
+      "teks": "1960s Soviet Diversion Project",
+      "animasi_teks": "Typewriter Animation (Durasi 2.0s)",
+      "transisi": "Film Roll Dissolve",
+      "sfx": "Ketikan mesin tik + Suara mesin berat vintage"
      },
      {
       "detik": "18-27",
-      "visual": "Low-angle shot menghadap ke langit-langit berukir kuno yang tertutup bayangan hitam pekat bergerak; visual distorsi chromatic aberration intensitas 30%.",
-      "teks": "\"You didn’t invite me... but I answered.\"",
-      "animasi_teks": "Blood-Red Pulse Zoom (Durasi 0.8s, berdenyut pelan)",
-      "transisi": "Strobe Flash Red-White (0.2s)",
-      "sfx": "Suara vokal monster serak guttural bergaung dari atas, reverse reverb whisper, dan dentuman detak jantung lambat (heartbeat sub-drop)."
+      "visual": "Slow panning shot memperlihatkan bangkai kapal raksasa yang hancur, dikelilingi kerak garam putih beracun.",
+      "teks": "A Haunting Steel Graveyard",
+      "animasi_teks": "Glitch Animation (Durasi 1.2s intens)",
+      "transisi": "Wipe Right dengan efek badai debu",
+      "sfx": "Eerie Ambient Drone + Suara angin berhembus dingin"
      },
      {
       "detik": "27-35",
-      "visual": "Kaca cermin antik berbingkai emas pecah berantakan dalam slow motion (120fps), lalu cut cepat ke pintu yang didobrak pelayan dari luar; kursi sang medium sudah kosong melompong.",
-      "teks": "Locked from the inside. The medium vanished.",
-      "animasi_teks": "Glass Shatter Reveal (Durasi 0.7s)",
-      "transisi": "Fast Whip Pan Kanan",
-      "sfx": "Dentuman ledakan kaca pecah tajam (glass crash impact), suara gedoran pintu kayu jebol, dan keheningan mendadak (sudden audio drop)."
+      "visual": "Shot lanskap luas badai debu garam putih menerjang gurun gersang dengan pencahayaan dramatis.",
+      "teks": "Toxic Dust & Human Impact",
+      "animasi_teks": "Wipe Left Animation (Durasi 0.7s)",
+      "transisi": "Fade to Black",
+      "sfx": "Howling Sandstorm Wind + Tension Riser"
      },
      {
       "detik": "35-40",
-      "visual": "Montase cepat potongan koran kuno 1888 dengan ilustrasi séance, ditutup dengan frame hitam pekat bergradasi kabut tipis dan panah visual mengarah ke kolom komentar.",
-      "teks": "Clever trick, or real demonic entity?",
-      "animasi_teks": "Kinetic Pop & Glow (Durasi 0.5s)",
-      "transisi": "Fade to Black (Durasi 0.8s)",
-      "sfx": "Detik jam dinding kuno bertempo cepat (ticking clock) diakhiri bass braam brass bernada horor dramatis."
+      "visual": "Visual transisi antara daratan kering berkarat dengan efek air CGI fiksi, overlay teks pertanyaan di tengah.",
+      "teks": "Can this desert ever become a sea again?",
+      "animasi_teks": "Bounce & Pop Animation (Durasi 0.6s elastic)",
+      "transisi": "Fade Out ke Hitam",
+      "sfx": "Pop Sound + Cinematic Cymbal Hit Outro"
      }
     ],
-    "musik": "Dark Victorian Cinematic Drone, instrumen cello disonan bertempo 65 BPM, diiringi arpeggio music box seram yang perlahan memuncak ke ketegangan supernatural.",
-    "safe_area": "Format vertikal 9:16 (1080x1920), batas aman teks vertikal 350px dari atas dan 450px dari bawah agar tidak tertutup antarmuka UI TikTok/Reels/Shorts.",
-    "by_agung": "Posisi Top-Center, koordinat Y: 140px dari tepi atas, tipografi Montserrat Light 22pt, warna putih (#F5F5F5) dengan opacity 65%, statis tanpa animasi."
+    "musik": "Dark Cinematic Documentary / Suspense Tension BGM (BPM 85, Volume -14dB, Fade Out detik 39-40)",
+    "safe_area": "Format Vertikal 9:16 (Margin Atas 15% untuk nama creator, Margin Bawah 20% untuk UI TikTok/Reels)",
+    "by_agung": "Posisi Top-Center, Font Montserrat/Inter Bold ukuran kecil, Opacity 80%, Fade In 0-1s lalu Static hingga selesai"
    }
   },
   "botak": {
    "nama": "Botak",
    "divisi": "Affiliate & Sosmed",
    "peran": "Riset produk",
-   "catatan": "12 judul berita, giliran 5 dari 59 produk afiliasi",
+   "catatan": "0 judul berita, giliran 5 dari 59 produk afiliasi",
    "hasil": {
     "ide": [
      {
-      "topik": "Optimalisasi alur kerja ekspor video resolusi tinggi langsung di smartphone tanpa hambatan lagging",
-      "masalah_penonton": "Deadline posting konten mendesak namun proses render video patah-patah dan lama saat mengedit di smartphone biasa",
-      "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
-      "hook": "Lagi buru-buru kirim draft video ke klien, malah HP yang dipakai nge-freeze pas proses ekspor?",
+      "topik": "Pengantar tidur malam bebas radiasi layar HP dengan Radio FM & lampu LED remang",
+      "masalah_penonton": "Sering insomnia dan mata perih akibat kebiasaan main HP sebelum tidur, membutuhkan hiburan suara lembut tanpa gangguan silau layar",
+      "produk": "Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED",
+      "hook": "Hentikan kebiasaan main HP jam 1 malam kalau mata kamu sering perih pas bangun tidur!",
       "sumber": "lab"
      },
      {
-      "topik": "Penyederhanaan manajemen kabel charger di dalam tas kerja agar terbebas dari kabel kusut melilit",
-      "masalah_penonton": "Kabel data konvensional sering terlilit barang bawaan lain di dalam ransel dan rawan terkelupas saat ditarik paksa",
-      "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
-      "hook": "Berhenti buang waktu beberapa menit cuma buat ngurai kabel kusut tiap kali butuh daya darurat di jalan.",
+      "topik": "Solusi mandiri atasi aki drop dan ban kempes saat kendaraan parkir di basement",
+      "masalah_penonton": "Panik dan bingung saat mobil mogok di parkiran sepi tanpa ada kendaraan lain untuk membantu jumper aki",
+      "produk": "USEMO CI30 jump starter dan pompa ban 12000mAh",
+      "hook": "Momen paling bikin panik pas pulang kantor malam-malam: starter mobil mati total di basement parkiran!",
       "sumber": "lab"
      },
      {
-      "topik": "Efisiensi multitasking split-screen untuk pengolahan dokumen dan pencatatan data secara simultan",
-      "masalah_penonton": "Aplikasi spreadsheet sering reload otomatis saat berpindah ke browser untuk menyalin data penting di HP",
-      "produk": "Samsung Galaxy S25 Series",
-      "hook": "Pernah gak sih kesal waktu bolak-balik buka dua aplikasi buat rekap data, layarnya malah terus memuat ulang dari awal?",
+      "topik": "Proteksi fisik menyeluruh dan pengisian daya tinggi efisien pasca unboxing perangkat baru",
+      "masalah_penonton": "Kerumitan dan tingginya biaya jika harus membeli kepala charger, tempered glass, dan case secara terpisah",
+      "produk": "Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro",
+      "hook": "Jangan sampai HP baru kamu lecet atau pengisian daya lambat gara-gara salah pilih paket aksesoris pasca unboxing!",
       "sumber": "berita"
      },
      {
-      "topik": "Manajemen durasi fokus kerja dan pengingat jeda fisik saat maraton di depan monitor",
-      "masalah_penonton": "Sering lupa waktu istirahat dan mengalami ketegangan otot akibat duduk berjam-jam tanpa jeda gerak",
-      "produk": "Smartwatch Infinix GT Watch 5 Pro",
-      "hook": "Fokus ngejar target memang penting, tapi kalau badan kaku karena kelamaan duduk tanpa jeda, performa kerja harian justru drop.",
-      "sumber": "berita"
+      "topik": "Pangkas waktu tunggu pengisian daya iPhone di waktu kritis sebelum berangkat kerja",
+      "masalah_penonton": "Sering lupa mengisi daya baterai semalaman dan terbangun pagi hari dengan kondisi baterai hampir habis",
+      "produk": "Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14",
+      "hook": "Trik ngecas iPhone dari 10% ke 60% cuma dalam waktu kamu mandi dan siap-siap kerja pagi!",
+      "sumber": "lab"
      },
      {
-      "topik": "Kenyamanan pengarsipan ratusan dokumen materi pelatihan dan e-book berat tanpa ketergantungan cloud",
-      "masalah_penonton": "Memori perangkat cepat sesak akibat timbunan file PDF dan modul presentasi berukuran besar yang harus diakses offline",
-      "produk": "Tablet Pro11 16GB/512GB",
-      "hook": "Panik gak kalau notifikasi memori penuh mendadak muncul pas mau simpan berkas modul presentasi ukuran raksasa?",
-      "sumber": "lab"
+      "topik": "Pengambilan foto full-body dan rekaman video solo traveling dari sudut tinggi tanpa bantuan orang",
+      "masalah_penonton": "Rasa canggung atau malu saat harus meminta tolong orang asing untuk mengambil foto saat bepergian sendirian",
+      "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
+      "hook": "Cara rahasia bikin foto OOTD estetik pas solo traveling tanpa perlu ganggu atau minta tolong orang lewat!",
+      "sumber": "berita"
      }
     ]
    }
@@ -186,73 +186,73 @@
    "hasil": {
     "paket": [
      {
-      "topik": "Optimalisasi alur kerja ekspor video resolusi tinggi langsung di smartphone tanpa hambatan lagging",
-      "produk": "iPhone 16 / 16 Plus second 128GB-512GB",
-      "tiktok": "Lagi buru-buru kirim draft video ke klien, malah HP yang dipakai nge-freeze pas proses ekspor? Untuk kelancaran render proyek konten kamu, cek unit iPhone 16 / 16 Plus second dengan pilihan kapasitas 128GB sampai 512GB ini di keranjang kuning sekarang!",
-      "threads": "Proses ekspor video resolusi tinggi sering terhambat kalau perangkat kewalahan mengolah file visual berat. Buat yang cari opsi perangkat untuk alur kerja editing, unit iPhone 16 / 16 Plus second 128GB-512GB ini bisa jadi pertimbangan. Cek detail ketersediaannya di sini ya. (link afiliasi)",
-      "facebook": "Tenggat waktu pengiriman video makin dekat, tapi proses rendering di smartphone malah berjalan lambat dan tersendat-sendat? Alur kerja pembuatan konten memang membutuhkan perangkat yang stabil agar ekspor video resolusi tinggi tidak terganggu kendala teknis. Jika kamu sedang mempertimbangkan peningkatan perangkat kerja kreatif, unit iPhone 16 / 16 Plus second dengan opsi penyimpanan 128GB hingga 512GB bisa dijadikan alternatif pilihan untuk kebutuhan editing harian.",
+      "topik": "Pengantar tidur malam bebas radiasi layar HP dengan Radio FM & lampu LED remang",
+      "produk": "Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED",
+      "tiktok": "Hentikan kebiasaan main HP jam 1 malam kalau mata kamu sering perih pas bangun tidur! Kurangi paparan layar sebelum tidur dengan mendengarkan radio atau musik memakai Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED. Cek produknya sekarang di keranjang kuning!",
+      "threads": "Buat yang sering insomnia gara-gara keasyikan scrolling HP sampai larut malam, cobain matiin layar terus setel siaran santai. Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED ini bisa nemenin waktu istirahat kamu tanpa bikin mata tegang. (link afiliasi)",
+      "facebook": "Kebiasaan menatap layar HP sebelum tidur sering kali membuat mata terasa perih dan memperburuk kualitas istirahat. Salah satu langkah untuk mengurangi paparan cahaya layar adalah beralih ke hiburan berbasis suara. Speaker Bluetooth GOOJODOQ 5W dengan radio FM dan lampu LED hadir untuk menemani waktu istirahat malam Anda. Fitur lampu LED dan pemutar radio FM memberikan suasana kamar yang tenang tanpa perlu terus-menerus menatap layar ponsel.",
       "hashtag": [
-       "#editingvideo",
-       "#kreatorkonten",
-       "#iphone16second",
-       "#iphone16plussecond",
-       "#smartphonevideography"
+       "#speakerbluetooth",
+       "#goojodoq",
+       "#radiofm",
+       "#lampuled",
+       "#peralatankamar"
       ]
      },
      {
-      "topik": "Penyederhanaan manajemen kabel charger di dalam tas kerja agar terbebas dari kabel kusut melilit",
-      "produk": "Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik",
-      "tiktok": "Bongkar ransel cuma buat ngurai kabel kusut yang melilit barang bawaan lain jelas bikin repot. Rapikan isi tas kamu dengan Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik, langsung checkout di keranjang kuning!",
-      "threads": "Manajemen barang di dalam tas kerja jadi jauh lebih ringkas kalau tidak perlu membawa gulungan kabel terpisah ke mana-mana. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik ini bantu isi daya tanpa kabel berserakan. Klik tautan untuk info selengkapnya. (link afiliasi)",
-      "facebook": "Kabel data yang dibiarkan berserakan di dalam tas ransel sering kali melilit barang lain dan berisiko rusak karena tertarik secara tidak sengaja saat terburu-buru. Menyederhanakan barang bawaan saat mobilitas kerja di luar kantor bisa dimulai dari pemilihan perangkat pengisi daya yang praktis. Power bank RAPAtech 10.000mAh PD40W dengan kabel Type-C tarik menawarkan solusi pengisian daya yang ringkas tanpa perlu repot menggulung kabel charger secara terpisah.",
+      "topik": "Solusi mandiri atasi aki drop dan ban kempes saat kendaraan parkir di basement",
+      "produk": "USEMO CI30 jump starter dan pompa ban 12000mAh",
+      "tiktok": "Momen paling bikin panik pas pulang kantor malam-malam: starter mobil mati total di basement parkiran! Selalu sediakan USEMO CI30 jump starter dan pompa ban 12000mAh di bagasi untuk persiapan darurat. Dapatkan produk ini melalui keranjang kuning!",
+      "threads": "Parkir kendaraan di basement yang sepi lalu mendadak aki drop atau ban kempes tentu bikin panik. Membawa USEMO CI30 jump starter dan pompa ban 12000mAh bisa jadi penolong mandiri tanpa perlu bingung mencari bantuan orang lain. (link afiliasi)",
+      "facebook": "Kondisi darurat seperti aki mati atau tekanan ban berkurang saat kendaraan terparkir di basement sepi sering kali menyita waktu dan memicu kecemasan. Menyiapkan perangkat darurat serbaguna di dalam kendaraan menjadi langkah pencegahan yang sangat penting. USEMO CI30 jump starter dan pompa ban 12000mAh dirancang untuk membantu menyalakan mesin kendaraan serta memompa ban secara efisien, sehingga masalah darurat dapat teratasi dengan lebih praktis dan mandiri.",
       "hashtag": [
-       "#powerbankrapatech",
+       "#usemo",
+       "#jumpstarter",
+       "#pompaban",
+       "#peralatandarurat",
+       "#otomotif"
+      ]
+     },
+     {
+      "topik": "Proteksi fisik menyeluruh dan pengisian daya tinggi efisien pasca unboxing perangkat baru",
+      "produk": "Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro",
+      "tiktok": "Jangan sampai HP baru kamu lecet atau pengisian daya lambat gara-gara salah pilih paket aksesoris pasca unboxing! Lengkapi pelindung dan daya ponselmu dengan Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro. Klik keranjang kuning sekarang!",
+      "threads": "Baru selesai unboxing HP tapi bingung mencari aksesoris pelindung sekaligus pengisi daya yang sesuai? Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro ini menyediakan solusi lengkap dalam satu paket. (link afiliasi)",
+      "facebook": "Membeli ponsel baru memerlukan perhatian khusus pada aspek perlindungan bodi dan optimalisasi pengisian daya. Membeli aksesoris secara terpisah sering kali memerlukan biaya dan waktu tambahan. Paket RAPAtech charger ZEN PRO GaN 60W, case bening, dan tempered glass iPhone 18 Pro menyajikan kombinasi perlindungan fisik dari goresan serta pengisi daya GaN 60W yang efisien untuk mendukung aktivitas harian perangkat Anda.",
+      "hashtag": [
        "#rapatech",
-       "#aksesorishp",
-       "#manajementas",
-       "#kabeltypec"
+       "#chargergan",
+       "#casebening",
+       "#temperedglass",
+       "#aksesorishp"
       ]
      },
      {
-      "topik": "Efisiensi multitasking split-screen untuk pengolahan dokumen dan pencatatan data secara simultan",
-      "produk": "Samsung Galaxy S25 Series",
-      "tiktok": "Momen paling menguji kesabaran itu pas bolak-balik buka aplikasi rekap data, layarnya malah terus memuat ulang dari awal. Maksimalkan multitasking dokumen kamu pakai Samsung Galaxy S25 Series, cek unitnya di keranjang kuning ya!",
-      "threads": "Buka spreadsheet sambil menyalin data dari peramban web butuh perangkat yang sanggup menjalankan dua aplikasi sekaligus tanpa hambatan. Samsung Galaxy S25 Series bisa jadi pilihan untuk mendukung efisiensi pengolahan dokumen kamu secara simultan. Detailnya ada di tautan berikut. (link afiliasi)",
-      "facebook": "Pekerjaan input data sering terhambat ketika kita harus berpindah aplikasi secara berulang-ulang, terutama saat sistem operasi menutup aplikasi spreadsheet secara otomatis di latar belakang. Kebutuhan membaca referensi sambil mencatat angka secara bersamaan menuntut perangkat yang mumpuni untuk fitur layar terpisah. Samsung Galaxy S25 Series hadir sebagai perangkat pendukung produktivitas harian untuk memudahkan pengelolaan dokumen kerja tanpa perlu bolak-balik menutup aplikasi.",
+      "topik": "Pangkas waktu tunggu pengisian daya iPhone di waktu kritis sebelum berangkat kerja",
+      "produk": "Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14",
+      "tiktok": "Trik ngecas iPhone dari 10% ke 60% cuma dalam waktu kamu mandi dan siap-siap kerja pagi! Gunakan Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14 agar pengisian daya lebih cepat. Beli sekarang di keranjang kuning!",
+      "threads": "Pernah mendadak terbangun pagi hari dan melihat baterai ponsel belum terisi padahal harus segera berangkat kerja? Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14 bisa bantu mengisi daya dengan lebih singkat saat waktu terbatas. (link afiliasi)",
+      "facebook": "Persiapan di pagi hari sering kali berlangsung singkat, sehingga menghemat waktu pengisian daya ponsel menjadi hal yang sangat penting. Saat baterai berkurang di waktu kritis sebelum beraktivitas, penggunaan pengisi daya yang tepat sangat dibutuhkan. Charger GaN RAPAtech 20W/30W Lightning untuk iPhone X sampai 14 hadir untuk membantu mempercepat proses pengisian daya baterai perangkat Anda agar siap digunakan sepanjang hari.",
       "hashtag": [
-       "#samsunggalaxys25series",
-       "#multitaskingkerja",
-       "#produktivitas",
-       "#splitscreen",
-       "#androidmultitasking"
+       "#chargeriphone",
+       "#rapatech",
+       "#chargergan",
+       "#lightningcable",
+       "#aksesorisiphone"
       ]
      },
      {
-      "topik": "Manajemen durasi fokus kerja dan pengingat jeda fisik saat maraton di depan monitor",
-      "produk": "Smartwatch Infinix GT Watch 5 Pro",
-      "tiktok": "Berapa lama kamu biasanya bertahan duduk di depan meja kerja tanpa berdiri sama sekali? Biar waktu kerja dan jeda fisik tetap terpantau rapi, pakai Smartwatch Infinix GT Watch 5 Pro. Yuk amankan produknya di keranjang kuning!",
-      "threads": "Terlalu fokus menyelesaikan target pekerjaan sering membuat kita lupa meluangkan waktu sejenak untuk peregangan otot. Smartwatch Infinix GT Watch 5 Pro bisa melingkar di tangan untuk bantu memantau manajemen durasi aktivitas kamu. Simak produknya lewat tautan ini. (link afiliasi)",
-      "facebook": "Ketegangan pada area leher dan punggung sering muncul tanpa disadari akibat duduk menatap layar komputer selama berjam-jam tanpa diselingi jeda fisik. Padahal, mengambil jeda singkat untuk berdiri dan melakukan peregangan ringan sangat membantu menjaga ritme kerja tetap optimal sepanjang hari. Smartwatch Infinix GT Watch 5 Pro dapat menjadi pendamping di pergelangan tangan untuk membantu manajemen waktu kerja dan pengingat jeda fisik harian.",
+      "topik": "Pengambilan foto full-body dan rekaman video solo traveling dari sudut tinggi tanpa bantuan orang",
+      "produk": "Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth",
+      "tiktok": "Cara rahasia bikin foto OOTD estetik pas solo traveling tanpa perlu ganggu atau minta tolong orang lewat! Manfaatkan Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth untuk hasil foto maksimal. Langsung check out di keranjang kuning!",
+      "threads": "Bepergian sendirian tapi ingin mengambil foto full-body tanpa rasa canggung? Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth mempermudah proses pengambilan gambar atau video dari sudut tinggi secara mandiri. (link afiliasi)",
+      "facebook": "Saat melakukan perjalanan seorang diri, mendokumentasikan momen dalam bentuk foto atau rekaman video utuh sering kali menjadi kendala jika harus bergantung pada bantuan orang lain. Penggunaan alat bantu pengambilan gambar sangat membantu menjaga kebebasan dalam menentukan sudut pengambilan. Tongsis tripod ZIVOKA ZT17 4in1 180cm dengan remote Bluetooth memungkinkan pengambilan gambar penuh hingga ketinggian 180cm secara praktis dan mudah dikendalikan dari jarak jauh.",
       "hashtag": [
-       "#smartwatchinfinix",
-       "#infinixgtwatch5pro",
-       "#kebiasaankerja",
-       "#produktivitasharian",
-       "#smartwatch"
-      ]
-     },
-     {
-      "topik": "Kenyamanan pengarsipan ratusan dokumen materi pelatihan dan e-book berat tanpa ketergantungan cloud",
-      "produk": "Tablet Pro11 16GB/512GB",
-      "tiktok": "Notifikasi memori penuh sering datang tepat saat file materi penting ukuran raksasa harus segera disimpan offline. Simpan semua berkas dan modul pelatihan kamu dengan Tablet Pro11 16GB/512GB, klik keranjang kuning sekarang!",
-      "threads": "Ketergantungan pada penyimpanan cloud sering kali merepotkan saat kita berada di tempat yang minim koneksi internet dan harus membaca dokumen penting. Tablet Pro11 16GB/512GB menyediakan kapasitas ruang yang leluasa untuk arsip materi pelatihan kamu. Info lengkapnya di sini. (link afiliasi)",
-      "facebook": "Menyimpan ratusan modul pelatihan, presentasi kerja, dan e-book berukuran besar di perangkat kerja memerlukan ruang penyimpanan lokal yang memadai agar materi tetap bisa diakses tanpa kendala jaringan internet. Kendala memori yang lekas penuh sering memaksa kita menghapus berkas-berkas penting lainnya. Tablet Pro11 16GB/512GB dapat dimanfaatkan sebagai media pengarsipan dokumen kerja dalam jumlah banyak sehingga kebutuhan membaca materi dapat dilakukan secara fleksibel di mana saja.",
-      "hashtag": [
-       "#tabletpro11",
-       "#arsipdokumen",
-       "#modulpelatihan",
-       "#tabletpengarsipan",
-       "#tabletkantor"
+       "#tongsistripod",
+       "#zivoka",
+       "#remotebluetooth",
+       "#solotraveling",
+       "#fotografi"
       ]
      }
     ]
@@ -263,56 +263,9 @@
    "divisi": "Sekretariat",
    "peran": "Sekretaris CEO",
    "hasil": {
-    "laporan_ceo": "Selamat malam, Bos Gembi. Seluruh tim (Gendol, Paero, Bonyek, Botak, dan Mahim) telah menuntaskan tugasnya malam ini tanpa ada kendala atau tugas yang gagal. Konten video Shorts berbahasa Inggris dan naskah caption affiliate lokal sudah siap di meja Bos untuk ditinjau dan dieksekusi secara manual.",
-    "perlu_dicek": [
-     "Hasil render video Shorts dari Bonyek dan naskah Paero terkait hook misteri 1888 agar pacing dan visualnya sesuai standar audiens US/EU.",
-     "Kesesuaian 5 copy caption dari Mahim dengan tautan produk affiliate hasil riset Botak sebelum disebarkan."
-    ],
-    "antrean": [
-     {
-      "hari": "Hari 1",
-      "jam_wib": "19:00 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate Lokal)",
-      "isi": "Caption: Optimalisasi alur kerja ekspor video resolusi tinggi langsung di smartphone tanpa hambatan lagging",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 1",
-      "jam_wib": "21:30 WIB",
-      "platform": "YouTube Shorts (Audiens US/EU)",
-      "isi": "Hook Shorts: In 1888, five people sat in the dark. Only four walked out.",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "12:15 WIB",
-      "platform": "Instagram Reels / TikTok (Affiliate Lokal)",
-      "isi": "Caption: Penyederhanaan manajemen kabel charger di dalam tas kerja agar terbebas dari kabel kusut melilit",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 2",
-      "jam_wib": "19:30 WIB",
-      "platform": "TikTok / Shopee Video (Affiliate Lokal)",
-      "isi": "Caption: Efisiensi multitasking split-screen untuk pengolahan dokumen dan pencatatan data secara simultan",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 3",
-      "jam_wib": "12:30 WIB",
-      "platform": "Instagram Reels / TikTok (Affiliate Lokal)",
-      "isi": "Caption: Manajemen durasi fokus kerja dan pengingat jeda fisik saat maraton di depan monitor",
-      "status": "nunggu persetujuan CEO"
-     },
-     {
-      "hari": "Hari 3",
-      "jam_wib": "20:00 WIB",
-      "platform": "Shopee Video / TikTok (Affiliate Lokal)",
-      "isi": "Caption: Kenyamanan pengarsipan ratusan dokumen materi pelatihan dan e-book berat tanpa ketergantungan cloud",
-      "status": "nunggu persetujuan CEO"
-     }
-    ]
-   }
+    "gagal": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
+   },
+   "error": "semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
   }
  },
  "log": [
@@ -321,7 +274,7 @@
   "Bonyek editor video selesai",
   "Botak riset produk selesai",
   "Mahim caption selesai",
-  "Rahma sekretaris ceo selesai"
+  "Rahma gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
  ],
- "error": null
+ "error": "1 agent gagal: semua model gagal; terakhir: HTTP 503 (gemini-3.5-flash)"
 }
